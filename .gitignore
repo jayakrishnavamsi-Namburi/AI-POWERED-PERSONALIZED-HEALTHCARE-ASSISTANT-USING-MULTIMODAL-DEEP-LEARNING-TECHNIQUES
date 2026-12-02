@@ -37,7 +37,6 @@ medicalModel/xray_all_model/yolo_config/
 MRI/dataset/
 MRI/archive (3)/
 MRI/archive (3).zip
-MediScan_AI_Package/
 **/*.zip
 
 # =====================================

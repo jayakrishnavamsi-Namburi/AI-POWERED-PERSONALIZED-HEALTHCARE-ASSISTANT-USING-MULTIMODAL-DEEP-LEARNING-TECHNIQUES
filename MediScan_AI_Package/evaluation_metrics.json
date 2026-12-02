@@ -1,0 +1,9 @@
+{
+  "test_samples": 780,
+  "top1_accuracy": 94.36,
+  "top3_accuracy": 96.92,
+  "top5_accuracy": 97.69,
+  "generic_accuracy": 96.79,
+  "macro_avg_f1": 94.05,
+  "weighted_avg_f1": 94.05
+}

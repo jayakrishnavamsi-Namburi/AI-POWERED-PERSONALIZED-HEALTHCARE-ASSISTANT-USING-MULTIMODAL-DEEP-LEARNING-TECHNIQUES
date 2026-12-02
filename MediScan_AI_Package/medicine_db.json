@@ -1,0 +1,704 @@
+{
+  "Ace": {
+    "medicine_name": "Ace",
+    "generic_name": "Paracetamol",
+    "drug_class": "Analgesic & Antipyretic",
+    "description": "Used to treat mild to moderate pain (headaches, toothaches, backaches) and reduce fever.",
+    "common_dosage": "500mg - 1000mg every 4-6 hours as needed (Max 4000mg/day)",
+    "timing": "After meals or with water",
+    "sample_image": "40.png"
+  },
+  "Aceta": {
+    "medicine_name": "Aceta",
+    "generic_name": "Paracetamol",
+    "drug_class": "Analgesic & Antipyretic",
+    "description": "Used to treat mild to moderate pain (headaches, toothaches, backaches) and reduce fever.",
+    "common_dosage": "500mg - 1000mg every 4-6 hours as needed (Max 4000mg/day)",
+    "timing": "After meals or with water",
+    "sample_image": "0.png"
+  },
+  "Alatrol": {
+    "medicine_name": "Alatrol",
+    "generic_name": "Cetirizine Hydrochloride",
+    "drug_class": "Second-generation Antihistamine",
+    "description": "Used to relieve allergy symptoms such as watery eyes, runny nose, itching, and sneezing.",
+    "common_dosage": "10mg once daily (usually at night)",
+    "timing": "At night or with evening meal",
+    "sample_image": "80.png"
+  },
+  "Amodis": {
+    "medicine_name": "Amodis",
+    "generic_name": "Metronidazole",
+    "drug_class": "Nitroimidazole Antibiotic & Antiprotozoal",
+    "description": "Used to treat bacterial and parasitic infections (amoebiasis, dental infections, GI infections).",
+    "common_dosage": "400mg - 500mg every 8 hours for 5-10 days",
+    "timing": "During or immediately after meals",
+    "sample_image": "120.png"
+  },
+  "Atrizin": {
+    "medicine_name": "Atrizin",
+    "generic_name": "Cetirizine Hydrochloride",
+    "drug_class": "Second-generation Antihistamine",
+    "description": "Used to relieve allergy symptoms such as watery eyes, runny nose, itching, and sneezing.",
+    "common_dosage": "10mg once daily (usually at night)",
+    "timing": "At night or with evening meal",
+    "sample_image": "160.png"
+  },
+  "Axodin": {
+    "medicine_name": "Axodin",
+    "generic_name": "Fexofenadine Hydrochloride",
+    "drug_class": "Non-sedating Antihistamine",
+    "description": "Used for allergic rhinitis, hay fever, and chronic idiopathic urticaria (skin allergy).",
+    "common_dosage": "120mg - 180mg once daily",
+    "timing": "Before meals with water (avoid fruit juice)",
+    "sample_image": "200.png"
+  },
+  "Az": {
+    "medicine_name": "Az",
+    "generic_name": "Azithromycin Dihydrate",
+    "drug_class": "Macrolide Antibiotic",
+    "description": "Used for respiratory tract infections, ear infections, skin infections, and certain STIs.",
+    "common_dosage": "500mg once daily for 3-5 days",
+    "timing": "1 hour before or 2 hours after meals",
+    "sample_image": "320.png"
+  },
+  "Azithrocin": {
+    "medicine_name": "Azithrocin",
+    "generic_name": "Azithromycin Dihydrate",
+    "drug_class": "Macrolide Antibiotic",
+    "description": "Used for respiratory tract infections, ear infections, skin infections, and certain STIs.",
+    "common_dosage": "500mg once daily for 3-5 days",
+    "timing": "1 hour before or 2 hours after meals",
+    "sample_image": "240.png"
+  },
+  "Azyth": {
+    "medicine_name": "Azyth",
+    "generic_name": "Azithromycin Dihydrate",
+    "drug_class": "Macrolide Antibiotic",
+    "description": "Used for respiratory tract infections, ear infections, skin infections, and certain STIs.",
+    "common_dosage": "500mg once daily for 3-5 days",
+    "timing": "1 hour before or 2 hours after meals",
+    "sample_image": "280.png"
+  },
+  "Bacaid": {
+    "medicine_name": "Bacaid",
+    "generic_name": "Baclofen",
+    "drug_class": "Skeletal Muscle Relaxant (GABA-B Agonist)",
+    "description": "Used to relieve muscle spasms, cramping, and tightness caused by multiple sclerosis or spinal injury.",
+    "common_dosage": "5mg - 20mg two to three times daily",
+    "timing": "With meals or milk to reduce stomach upset",
+    "sample_image": "360.png"
+  },
+  "Backtone": {
+    "medicine_name": "Backtone",
+    "generic_name": "Baclofen",
+    "drug_class": "Skeletal Muscle Relaxant (GABA-B Agonist)",
+    "description": "Used to relieve muscle spasms, cramping, and tightness caused by multiple sclerosis or spinal injury.",
+    "common_dosage": "5mg - 20mg two to three times daily",
+    "timing": "With meals or milk to reduce stomach upset",
+    "sample_image": "400.png"
+  },
+  "Baclofen": {
+    "medicine_name": "Baclofen",
+    "generic_name": "Baclofen",
+    "drug_class": "Skeletal Muscle Relaxant (GABA-B Agonist)",
+    "description": "Used to relieve muscle spasms, cramping, and tightness caused by multiple sclerosis or spinal injury.",
+    "common_dosage": "5mg - 20mg two to three times daily",
+    "timing": "With meals or milk to reduce stomach upset",
+    "sample_image": "440.png"
+  },
+  "Baclon": {
+    "medicine_name": "Baclon",
+    "generic_name": "Baclofen",
+    "drug_class": "Skeletal Muscle Relaxant (GABA-B Agonist)",
+    "description": "Used to relieve muscle spasms, cramping, and tightness caused by multiple sclerosis or spinal injury.",
+    "common_dosage": "5mg - 20mg two to three times daily",
+    "timing": "With meals or milk to reduce stomach upset",
+    "sample_image": "480.png"
+  },
+  "Bacmax": {
+    "medicine_name": "Bacmax",
+    "generic_name": "Baclofen",
+    "drug_class": "Skeletal Muscle Relaxant (GABA-B Agonist)",
+    "description": "Used to relieve muscle spasms, cramping, and tightness caused by multiple sclerosis or spinal injury.",
+    "common_dosage": "5mg - 20mg two to three times daily",
+    "timing": "With meals or milk to reduce stomach upset",
+    "sample_image": "520.png"
+  },
+  "Beklo": {
+    "medicine_name": "Beklo",
+    "generic_name": "Baclofen",
+    "drug_class": "Skeletal Muscle Relaxant (GABA-B Agonist)",
+    "description": "Used to relieve muscle spasms, cramping, and tightness caused by multiple sclerosis or spinal injury.",
+    "common_dosage": "5mg - 20mg two to three times daily",
+    "timing": "With meals or milk to reduce stomach upset",
+    "sample_image": "560.png"
+  },
+  "Bicozin": {
+    "medicine_name": "Bicozin",
+    "generic_name": "Vitamin B Complex + Zinc",
+    "drug_class": "Nutritional Supplement / Multivitamin",
+    "description": "Used to treat vitamin deficiencies, support nerve health, boost immunity, and promote recovery.",
+    "common_dosage": "1 tablet / capsule daily",
+    "timing": "Morning after breakfast",
+    "sample_image": "600.png"
+  },
+  "Canazole": {
+    "medicine_name": "Canazole",
+    "generic_name": "Fluconazole",
+    "drug_class": "Triazole Antifungal",
+    "description": "Used to treat fungal or yeast infections (candidiasis, tinea, systemic fungal infections).",
+    "common_dosage": "150mg single dose for yeast infection, or 50mg-200mg daily for systemic infections",
+    "timing": "With or without food",
+    "sample_image": "640.png"
+  },
+  "Candinil": {
+    "medicine_name": "Candinil",
+    "generic_name": "Fluconazole",
+    "drug_class": "Triazole Antifungal",
+    "description": "Used to treat fungal or yeast infections (candidiasis, tinea, systemic fungal infections).",
+    "common_dosage": "150mg single dose for yeast infection, or 50mg-200mg daily for systemic infections",
+    "timing": "With or without food",
+    "sample_image": "680.png"
+  },
+  "Cetisoft": {
+    "medicine_name": "Cetisoft",
+    "generic_name": "Cetirizine Hydrochloride",
+    "drug_class": "Second-generation Antihistamine",
+    "description": "Used to relieve allergy symptoms such as watery eyes, runny nose, itching, and sneezing.",
+    "common_dosage": "10mg once daily (usually at night)",
+    "timing": "At night or with evening meal",
+    "sample_image": "720.png"
+  },
+  "Conaz": {
+    "medicine_name": "Conaz",
+    "generic_name": "Fluconazole",
+    "drug_class": "Triazole Antifungal",
+    "description": "Used to treat fungal or yeast infections (candidiasis, tinea, systemic fungal infections).",
+    "common_dosage": "150mg single dose for yeast infection, or 50mg-200mg daily for systemic infections",
+    "timing": "With or without food",
+    "sample_image": "760.png"
+  },
+  "Dancel": {
+    "medicine_name": "Dancel",
+    "generic_name": "Ketoconazole (Shampoo)",
+    "drug_class": "Topical Antifungal",
+    "description": "Used to treat fungal infections of the scalp, dandruff, and seborrheic dermatitis.",
+    "common_dosage": "Apply twice weekly for 2 to 4 weeks",
+    "timing": "Leave on scalp for 3-5 minutes before rinsing",
+    "sample_image": "800.png"
+  },
+  "Denixil": {
+    "medicine_name": "Denixil",
+    "generic_name": "Clonazepam",
+    "drug_class": "Benzodiazepine (Anxiolytic & Anticonvulsant)",
+    "description": "Used to prevent and control seizures, panic disorder, and severe anxiety.",
+    "common_dosage": "0.5mg - 2mg daily in divided doses or at bedtime",
+    "timing": "At night before bedtime (Caution: Causes drowsiness)",
+    "sample_image": "840.png"
+  },
+  "Diflu": {
+    "medicine_name": "Diflu",
+    "generic_name": "Fluconazole",
+    "drug_class": "Triazole Antifungal",
+    "description": "Used to treat fungal or yeast infections (candidiasis, tinea, systemic fungal infections).",
+    "common_dosage": "150mg single dose for yeast infection, or 50mg-200mg daily for systemic infections",
+    "timing": "With or without food",
+    "sample_image": "880.png"
+  },
+  "Dinafex": {
+    "medicine_name": "Dinafex",
+    "generic_name": "Fexofenadine Hydrochloride",
+    "drug_class": "Non-sedating Antihistamine",
+    "description": "Used for allergic rhinitis, hay fever, and chronic idiopathic urticaria (skin allergy).",
+    "common_dosage": "120mg - 180mg once daily",
+    "timing": "Before meals with water (avoid fruit juice)",
+    "sample_image": "920.png"
+  },
+  "Disopan": {
+    "medicine_name": "Disopan",
+    "generic_name": "Clonazepam",
+    "drug_class": "Benzodiazepine (Anxiolytic & Anticonvulsant)",
+    "description": "Used to prevent and control seizures, panic disorder, and severe anxiety.",
+    "common_dosage": "0.5mg - 2mg daily in divided doses or at bedtime",
+    "timing": "At night before bedtime (Caution: Causes drowsiness)",
+    "sample_image": "960.png"
+  },
+  "Esonix": {
+    "medicine_name": "Esonix",
+    "generic_name": "Esomeprazole",
+    "drug_class": "Proton Pump Inhibitor (PPI)",
+    "description": "Reduces stomach acid to treat GERD, acid reflux, peptic ulcers, and protect stomach lining.",
+    "common_dosage": "20mg - 40mg once daily",
+    "timing": "30-60 minutes before breakfast on an empty stomach",
+    "sample_image": "1000.png"
+  },
+  "Esoral": {
+    "medicine_name": "Esoral",
+    "generic_name": "Esomeprazole",
+    "drug_class": "Proton Pump Inhibitor (PPI)",
+    "description": "Reduces stomach acid to treat GERD, acid reflux, peptic ulcers, and protect stomach lining.",
+    "common_dosage": "20mg - 40mg once daily",
+    "timing": "30-60 minutes before breakfast on an empty stomach",
+    "sample_image": "1040.png"
+  },
+  "Etizin": {
+    "medicine_name": "Etizin",
+    "generic_name": "Cetirizine Hydrochloride",
+    "drug_class": "Second-generation Antihistamine",
+    "description": "Used to relieve allergy symptoms such as watery eyes, runny nose, itching, and sneezing.",
+    "common_dosage": "10mg once daily (usually at night)",
+    "timing": "At night or with evening meal",
+    "sample_image": "1080.png"
+  },
+  "Exium": {
+    "medicine_name": "Exium",
+    "generic_name": "Esomeprazole",
+    "drug_class": "Proton Pump Inhibitor (PPI)",
+    "description": "Reduces stomach acid to treat GERD, acid reflux, peptic ulcers, and protect stomach lining.",
+    "common_dosage": "20mg - 40mg once daily",
+    "timing": "30-60 minutes before breakfast on an empty stomach",
+    "sample_image": "1120.png"
+  },
+  "Fenadin": {
+    "medicine_name": "Fenadin",
+    "generic_name": "Fexofenadine Hydrochloride",
+    "drug_class": "Non-sedating Antihistamine",
+    "description": "Used for allergic rhinitis, hay fever, and chronic idiopathic urticaria (skin allergy).",
+    "common_dosage": "120mg - 180mg once daily",
+    "timing": "Before meals with water (avoid fruit juice)",
+    "sample_image": "1160.png"
+  },
+  "Fexo": {
+    "medicine_name": "Fexo",
+    "generic_name": "Fexofenadine Hydrochloride",
+    "drug_class": "Non-sedating Antihistamine",
+    "description": "Used for allergic rhinitis, hay fever, and chronic idiopathic urticaria (skin allergy).",
+    "common_dosage": "120mg - 180mg once daily",
+    "timing": "Before meals with water (avoid fruit juice)",
+    "sample_image": "1240.png"
+  },
+  "Fexofast": {
+    "medicine_name": "Fexofast",
+    "generic_name": "Fexofenadine Hydrochloride",
+    "drug_class": "Non-sedating Antihistamine",
+    "description": "Used for allergic rhinitis, hay fever, and chronic idiopathic urticaria (skin allergy).",
+    "common_dosage": "120mg - 180mg once daily",
+    "timing": "Before meals with water (avoid fruit juice)",
+    "sample_image": "1200.png"
+  },
+  "Filmet": {
+    "medicine_name": "Filmet",
+    "generic_name": "Metronidazole",
+    "drug_class": "Nitroimidazole Antibiotic & Antiprotozoal",
+    "description": "Used to treat bacterial and parasitic infections (amoebiasis, dental infections, GI infections).",
+    "common_dosage": "400mg - 500mg every 8 hours for 5-10 days",
+    "timing": "During or immediately after meals",
+    "sample_image": "1280.png"
+  },
+  "Fixal": {
+    "medicine_name": "Fixal",
+    "generic_name": "Fexofenadine Hydrochloride",
+    "drug_class": "Non-sedating Antihistamine",
+    "description": "Used for allergic rhinitis, hay fever, and chronic idiopathic urticaria (skin allergy).",
+    "common_dosage": "120mg - 180mg once daily",
+    "timing": "Before meals with water (avoid fruit juice)",
+    "sample_image": "1320.png"
+  },
+  "Flamyd": {
+    "medicine_name": "Flamyd",
+    "generic_name": "Metronidazole",
+    "drug_class": "Nitroimidazole Antibiotic & Antiprotozoal",
+    "description": "Used to treat bacterial and parasitic infections (amoebiasis, dental infections, GI infections).",
+    "common_dosage": "400mg - 500mg every 8 hours for 5-10 days",
+    "timing": "During or immediately after meals",
+    "sample_image": "1360.png"
+  },
+  "Flexibac": {
+    "medicine_name": "Flexibac",
+    "generic_name": "Baclofen",
+    "drug_class": "Skeletal Muscle Relaxant (GABA-B Agonist)",
+    "description": "Used to relieve muscle spasms, cramping, and tightness caused by multiple sclerosis or spinal injury.",
+    "common_dosage": "5mg - 20mg two to three times daily",
+    "timing": "With meals or milk to reduce stomach upset",
+    "sample_image": "1400.png"
+  },
+  "Flexilax": {
+    "medicine_name": "Flexilax",
+    "generic_name": "Baclofen",
+    "drug_class": "Skeletal Muscle Relaxant (GABA-B Agonist)",
+    "description": "Used to relieve muscle spasms, cramping, and tightness caused by multiple sclerosis or spinal injury.",
+    "common_dosage": "5mg - 20mg two to three times daily",
+    "timing": "With meals or milk to reduce stomach upset",
+    "sample_image": "1440.png"
+  },
+  "Flugal": {
+    "medicine_name": "Flugal",
+    "generic_name": "Fluconazole",
+    "drug_class": "Triazole Antifungal",
+    "description": "Used to treat fungal or yeast infections (candidiasis, tinea, systemic fungal infections).",
+    "common_dosage": "150mg single dose for yeast infection, or 50mg-200mg daily for systemic infections",
+    "timing": "With or without food",
+    "sample_image": "1480.png"
+  },
+  "Ketocon": {
+    "medicine_name": "Ketocon",
+    "generic_name": "Ketoconazole (Shampoo)",
+    "drug_class": "Topical Antifungal",
+    "description": "Used to treat fungal infections of the scalp, dandruff, and seborrheic dermatitis.",
+    "common_dosage": "Apply twice weekly for 2 to 4 weeks",
+    "timing": "Leave on scalp for 3-5 minutes before rinsing",
+    "sample_image": "1520.png"
+  },
+  "Ketoral": {
+    "medicine_name": "Ketoral",
+    "generic_name": "Ketoconazole (Tablet)",
+    "drug_class": "Azole Antifungal",
+    "description": "Oral antifungal used for severe chronic resistant fungal infections under supervision.",
+    "common_dosage": "200mg once daily with food",
+    "timing": "Take with acidic beverage or food for absorption",
+    "sample_image": "1560.png"
+  },
+  "Ketotab": {
+    "medicine_name": "Ketotab",
+    "generic_name": "Ketoconazole (Tablet)",
+    "drug_class": "Azole Antifungal",
+    "description": "Oral antifungal used for severe chronic resistant fungal infections under supervision.",
+    "common_dosage": "200mg once daily with food",
+    "timing": "Take with acidic beverage or food for absorption",
+    "sample_image": "1600.png"
+  },
+  "Ketozol": {
+    "medicine_name": "Ketozol",
+    "generic_name": "Ketoconazole (Shampoo)",
+    "drug_class": "Topical Antifungal",
+    "description": "Used to treat fungal infections of the scalp, dandruff, and seborrheic dermatitis.",
+    "common_dosage": "Apply twice weekly for 2 to 4 weeks",
+    "timing": "Leave on scalp for 3-5 minutes before rinsing",
+    "sample_image": "1640.png"
+  },
+  "Leptic": {
+    "medicine_name": "Leptic",
+    "generic_name": "Clonazepam",
+    "drug_class": "Benzodiazepine (Anxiolytic & Anticonvulsant)",
+    "description": "Used to prevent and control seizures, panic disorder, and severe anxiety.",
+    "common_dosage": "0.5mg - 2mg daily in divided doses or at bedtime",
+    "timing": "At night before bedtime (Caution: Causes drowsiness)",
+    "sample_image": "1680.png"
+  },
+  "Lucan-R": {
+    "medicine_name": "Lucan-R",
+    "generic_name": "Fluconazole",
+    "drug_class": "Triazole Antifungal",
+    "description": "Used to treat fungal or yeast infections (candidiasis, tinea, systemic fungal infections).",
+    "common_dosage": "150mg single dose for yeast infection, or 50mg-200mg daily for systemic infections",
+    "timing": "With or without food",
+    "sample_image": "1720.png"
+  },
+  "Lumona": {
+    "medicine_name": "Lumona",
+    "generic_name": "Montelukast Sodium",
+    "drug_class": "Leukotriene Receptor Antagonist",
+    "description": "Used for chronic asthma management, allergic rhinitis prevention, and exercise-induced bronchoconstriction.",
+    "common_dosage": "10mg once daily",
+    "timing": "In the evening / before bedtime",
+    "sample_image": "1760.png"
+  },
+  "M-Kast": {
+    "medicine_name": "M-Kast",
+    "generic_name": "Montelukast Sodium",
+    "drug_class": "Leukotriene Receptor Antagonist",
+    "description": "Used for chronic asthma management, allergic rhinitis prevention, and exercise-induced bronchoconstriction.",
+    "common_dosage": "10mg once daily",
+    "timing": "In the evening / before bedtime",
+    "sample_image": "1800.png"
+  },
+  "Maxima": {
+    "medicine_name": "Maxima",
+    "generic_name": "Esomeprazole",
+    "drug_class": "Proton Pump Inhibitor (PPI)",
+    "description": "Reduces stomach acid to treat GERD, acid reflux, peptic ulcers, and protect stomach lining.",
+    "common_dosage": "20mg - 40mg once daily",
+    "timing": "30-60 minutes before breakfast on an empty stomach",
+    "sample_image": "1840.png"
+  },
+  "Maxpro": {
+    "medicine_name": "Maxpro",
+    "generic_name": "Esomeprazole",
+    "drug_class": "Proton Pump Inhibitor (PPI)",
+    "description": "Reduces stomach acid to treat GERD, acid reflux, peptic ulcers, and protect stomach lining.",
+    "common_dosage": "20mg - 40mg once daily",
+    "timing": "30-60 minutes before breakfast on an empty stomach",
+    "sample_image": "1880.png"
+  },
+  "Metro": {
+    "medicine_name": "Metro",
+    "generic_name": "Metronidazole",
+    "drug_class": "Nitroimidazole Antibiotic & Antiprotozoal",
+    "description": "Used to treat bacterial and parasitic infections (amoebiasis, dental infections, GI infections).",
+    "common_dosage": "400mg - 500mg every 8 hours for 5-10 days",
+    "timing": "During or immediately after meals",
+    "sample_image": "1920.png"
+  },
+  "Metsina": {
+    "medicine_name": "Metsina",
+    "generic_name": "Metronidazole",
+    "drug_class": "Nitroimidazole Antibiotic & Antiprotozoal",
+    "description": "Used to treat bacterial and parasitic infections (amoebiasis, dental infections, GI infections).",
+    "common_dosage": "400mg - 500mg every 8 hours for 5-10 days",
+    "timing": "During or immediately after meals",
+    "sample_image": "1960.png"
+  },
+  "Monas": {
+    "medicine_name": "Monas",
+    "generic_name": "Montelukast Sodium",
+    "drug_class": "Leukotriene Receptor Antagonist",
+    "description": "Used for chronic asthma management, allergic rhinitis prevention, and exercise-induced bronchoconstriction.",
+    "common_dosage": "10mg once daily",
+    "timing": "In the evening / before bedtime",
+    "sample_image": "2000.png"
+  },
+  "Montair": {
+    "medicine_name": "Montair",
+    "generic_name": "Montelukast Sodium",
+    "drug_class": "Leukotriene Receptor Antagonist",
+    "description": "Used for chronic asthma management, allergic rhinitis prevention, and exercise-induced bronchoconstriction.",
+    "common_dosage": "10mg once daily",
+    "timing": "In the evening / before bedtime",
+    "sample_image": "2040.png"
+  },
+  "Montene": {
+    "medicine_name": "Montene",
+    "generic_name": "Montelukast Sodium",
+    "drug_class": "Leukotriene Receptor Antagonist",
+    "description": "Used for chronic asthma management, allergic rhinitis prevention, and exercise-induced bronchoconstriction.",
+    "common_dosage": "10mg once daily",
+    "timing": "In the evening / before bedtime",
+    "sample_image": "2080.png"
+  },
+  "Montex": {
+    "medicine_name": "Montex",
+    "generic_name": "Montelukast Sodium",
+    "drug_class": "Leukotriene Receptor Antagonist",
+    "description": "Used for chronic asthma management, allergic rhinitis prevention, and exercise-induced bronchoconstriction.",
+    "common_dosage": "10mg once daily",
+    "timing": "In the evening / before bedtime",
+    "sample_image": "2120.png"
+  },
+  "Napa": {
+    "medicine_name": "Napa",
+    "generic_name": "Paracetamol",
+    "drug_class": "Analgesic & Antipyretic",
+    "description": "Used to treat mild to moderate pain (headaches, toothaches, backaches) and reduce fever.",
+    "common_dosage": "500mg - 1000mg every 4-6 hours as needed (Max 4000mg/day)",
+    "timing": "After meals or with water",
+    "sample_image": "2200.png"
+  },
+  "Napa Extend": {
+    "medicine_name": "Napa Extend",
+    "generic_name": "Paracetamol",
+    "drug_class": "Analgesic & Antipyretic",
+    "description": "Used to treat mild to moderate pain (headaches, toothaches, backaches) and reduce fever.",
+    "common_dosage": "500mg - 1000mg every 4-6 hours as needed (Max 4000mg/day)",
+    "timing": "After meals or with water",
+    "sample_image": "2160.png"
+  },
+  "Nexcap": {
+    "medicine_name": "Nexcap",
+    "generic_name": "Esomeprazole",
+    "drug_class": "Proton Pump Inhibitor (PPI)",
+    "description": "Reduces stomach acid to treat GERD, acid reflux, peptic ulcers, and protect stomach lining.",
+    "common_dosage": "20mg - 40mg once daily",
+    "timing": "30-60 minutes before breakfast on an empty stomach",
+    "sample_image": "2240.png"
+  },
+  "Nexum": {
+    "medicine_name": "Nexum",
+    "generic_name": "Esomeprazole",
+    "drug_class": "Proton Pump Inhibitor (PPI)",
+    "description": "Reduces stomach acid to treat GERD, acid reflux, peptic ulcers, and protect stomach lining.",
+    "common_dosage": "20mg - 40mg once daily",
+    "timing": "30-60 minutes before breakfast on an empty stomach",
+    "sample_image": "2280.png"
+  },
+  "Nidazyl": {
+    "medicine_name": "Nidazyl",
+    "generic_name": "Metronidazole",
+    "drug_class": "Nitroimidazole Antibiotic & Antiprotozoal",
+    "description": "Used to treat bacterial and parasitic infections (amoebiasis, dental infections, GI infections).",
+    "common_dosage": "400mg - 500mg every 8 hours for 5-10 days",
+    "timing": "During or immediately after meals",
+    "sample_image": "2320.png"
+  },
+  "Nizoder": {
+    "medicine_name": "Nizoder",
+    "generic_name": "Ketoconazole (Cream)",
+    "drug_class": "Topical Antifungal",
+    "description": "Used to treat cutaneous candidiasis, tinea corporis, and athlete's foot.",
+    "common_dosage": "Apply once or twice daily to affected area for 2-4 weeks",
+    "timing": "Apply to clean, dry skin",
+    "sample_image": "2360.png"
+  },
+  "Odmon": {
+    "medicine_name": "Odmon",
+    "generic_name": "Montelukast Sodium",
+    "drug_class": "Leukotriene Receptor Antagonist",
+    "description": "Used for chronic asthma management, allergic rhinitis prevention, and exercise-induced bronchoconstriction.",
+    "common_dosage": "10mg once daily",
+    "timing": "In the evening / before bedtime",
+    "sample_image": "2400.png"
+  },
+  "Omastin": {
+    "medicine_name": "Omastin",
+    "generic_name": "Fluconazole",
+    "drug_class": "Triazole Antifungal",
+    "description": "Used to treat fungal or yeast infections (candidiasis, tinea, systemic fungal infections).",
+    "common_dosage": "150mg single dose for yeast infection, or 50mg-200mg daily for systemic infections",
+    "timing": "With or without food",
+    "sample_image": "2440.png"
+  },
+  "Opton": {
+    "medicine_name": "Opton",
+    "generic_name": "Esomeprazole",
+    "drug_class": "Proton Pump Inhibitor (PPI)",
+    "description": "Reduces stomach acid to treat GERD, acid reflux, peptic ulcers, and protect stomach lining.",
+    "common_dosage": "20mg - 40mg once daily",
+    "timing": "30-60 minutes before breakfast on an empty stomach",
+    "sample_image": "2480.png"
+  },
+  "Progut": {
+    "medicine_name": "Progut",
+    "generic_name": "Esomeprazole",
+    "drug_class": "Proton Pump Inhibitor (PPI)",
+    "description": "Reduces stomach acid to treat GERD, acid reflux, peptic ulcers, and protect stomach lining.",
+    "common_dosage": "20mg - 40mg once daily",
+    "timing": "30-60 minutes before breakfast on an empty stomach",
+    "sample_image": "2520.png"
+  },
+  "Provair": {
+    "medicine_name": "Provair",
+    "generic_name": "Montelukast Sodium",
+    "drug_class": "Leukotriene Receptor Antagonist",
+    "description": "Used for chronic asthma management, allergic rhinitis prevention, and exercise-induced bronchoconstriction.",
+    "common_dosage": "10mg once daily",
+    "timing": "In the evening / before bedtime",
+    "sample_image": "2560.png"
+  },
+  "Renova": {
+    "medicine_name": "Renova",
+    "generic_name": "Paracetamol",
+    "drug_class": "Analgesic & Antipyretic",
+    "description": "Used to treat mild to moderate pain (headaches, toothaches, backaches) and reduce fever.",
+    "common_dosage": "500mg - 1000mg every 4-6 hours as needed (Max 4000mg/day)",
+    "timing": "After meals or with water",
+    "sample_image": "2600.png"
+  },
+  "Rhinil": {
+    "medicine_name": "Rhinil",
+    "generic_name": "Cetirizine Hydrochloride",
+    "drug_class": "Second-generation Antihistamine",
+    "description": "Used to relieve allergy symptoms such as watery eyes, runny nose, itching, and sneezing.",
+    "common_dosage": "10mg once daily (usually at night)",
+    "timing": "At night or with evening meal",
+    "sample_image": "2640.png"
+  },
+  "Ritch": {
+    "medicine_name": "Ritch",
+    "generic_name": "Fexofenadine Hydrochloride",
+    "drug_class": "Non-sedating Antihistamine",
+    "description": "Used for allergic rhinitis, hay fever, and chronic idiopathic urticaria (skin allergy).",
+    "common_dosage": "120mg - 180mg once daily",
+    "timing": "Before meals with water (avoid fruit juice)",
+    "sample_image": "2680.png"
+  },
+  "Rivotril": {
+    "medicine_name": "Rivotril",
+    "generic_name": "Clonazepam",
+    "drug_class": "Benzodiazepine (Anxiolytic & Anticonvulsant)",
+    "description": "Used to prevent and control seizures, panic disorder, and severe anxiety.",
+    "common_dosage": "0.5mg - 2mg daily in divided doses or at bedtime",
+    "timing": "At night before bedtime (Caution: Causes drowsiness)",
+    "sample_image": "2720.png"
+  },
+  "Romycin": {
+    "medicine_name": "Romycin",
+    "generic_name": "Azithromycin Dihydrate (Ophthalmic)",
+    "drug_class": "Ophthalmic Antibiotic",
+    "description": "Topical antibiotic eye drops used for bacterial conjunctivitis.",
+    "common_dosage": "1 drop in affected eye(s) 1-2 times daily",
+    "timing": "As prescribed by ophthalmologist",
+    "sample_image": "2760.png"
+  },
+  "Rozith": {
+    "medicine_name": "Rozith",
+    "generic_name": "Azithromycin Dihydrate",
+    "drug_class": "Macrolide Antibiotic",
+    "description": "Used for respiratory tract infections, ear infections, skin infections, and certain STIs.",
+    "common_dosage": "500mg once daily for 3-5 days",
+    "timing": "1 hour before or 2 hours after meals",
+    "sample_image": "2800.png"
+  },
+  "Sergel": {
+    "medicine_name": "Sergel",
+    "generic_name": "Esomeprazole",
+    "drug_class": "Proton Pump Inhibitor (PPI)",
+    "description": "Reduces stomach acid to treat GERD, acid reflux, peptic ulcers, and protect stomach lining.",
+    "common_dosage": "20mg - 40mg once daily",
+    "timing": "30-60 minutes before breakfast on an empty stomach",
+    "sample_image": "2840.png"
+  },
+  "Tamen": {
+    "medicine_name": "Tamen",
+    "generic_name": "Paracetamol",
+    "drug_class": "Analgesic & Antipyretic",
+    "description": "Used to treat mild to moderate pain (headaches, toothaches, backaches) and reduce fever.",
+    "common_dosage": "500mg - 1000mg every 4-6 hours as needed (Max 4000mg/day)",
+    "timing": "After meals or with water",
+    "sample_image": "2880.png"
+  },
+  "Telfast": {
+    "medicine_name": "Telfast",
+    "generic_name": "Fexofenadine Hydrochloride",
+    "drug_class": "Non-sedating Antihistamine",
+    "description": "Used for allergic rhinitis, hay fever, and chronic idiopathic urticaria (skin allergy).",
+    "common_dosage": "120mg - 180mg once daily",
+    "timing": "Before meals with water (avoid fruit juice)",
+    "sample_image": "2920.png"
+  },
+  "Tridosil": {
+    "medicine_name": "Tridosil",
+    "generic_name": "Azithromycin Dihydrate",
+    "drug_class": "Macrolide Antibiotic",
+    "description": "Used for respiratory tract infections, ear infections, skin infections, and certain STIs.",
+    "common_dosage": "500mg once daily for 3-5 days",
+    "timing": "1 hour before or 2 hours after meals",
+    "sample_image": "2960.png"
+  },
+  "Trilock": {
+    "medicine_name": "Trilock",
+    "generic_name": "Montelukast Sodium",
+    "drug_class": "Leukotriene Receptor Antagonist",
+    "description": "Used for chronic asthma management, allergic rhinitis prevention, and exercise-induced bronchoconstriction.",
+    "common_dosage": "10mg once daily",
+    "timing": "In the evening / before bedtime",
+    "sample_image": "3000.png"
+  },
+  "Vifas": {
+    "medicine_name": "Vifas",
+    "generic_name": "Fexofenadine Hydrochloride",
+    "drug_class": "Non-sedating Antihistamine",
+    "description": "Used for allergic rhinitis, hay fever, and chronic idiopathic urticaria (skin allergy).",
+    "common_dosage": "120mg - 180mg once daily",
+    "timing": "Before meals with water (avoid fruit juice)",
+    "sample_image": "3040.png"
+  },
+  "Zithrin": {
+    "medicine_name": "Zithrin",
+    "generic_name": "Azithromycin Dihydrate",
+    "drug_class": "Macrolide Antibiotic",
+    "description": "Used for respiratory tract infections, ear infections, skin infections, and certain STIs.",
+    "common_dosage": "500mg once daily for 3-5 days",
+    "timing": "1 hour before or 2 hours after meals",
+    "sample_image": "3080.png"
+  }
+}
