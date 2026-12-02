@@ -1,0 +1,15 @@
+{
+    "best_threshold": 0.16999999999999998,
+    "selection_metric": "F1",
+    "validation_images": 829,
+    "accuracy": 0.9951749095295537,
+    "precision": 0.9911504424778761,
+    "recall": 0.9970326409495549,
+    "f1": 0.9940828402366864,
+    "true_positive": 336,
+    "true_negative": 489,
+    "false_positive": 3,
+    "false_negative": 1,
+    "model_path": "models\\fracture_resnet18.pth",
+    "validation_path": "fracture_dataset\\archive (1)\\Bone_Fracture_Binary_Classification\\Bone_Fracture_Binary_Classification\\val"
+}

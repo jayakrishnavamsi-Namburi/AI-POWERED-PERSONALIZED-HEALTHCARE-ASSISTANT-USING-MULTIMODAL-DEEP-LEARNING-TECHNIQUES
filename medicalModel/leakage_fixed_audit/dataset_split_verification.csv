@@ -1,0 +1,5 @@
+split,resnet50_total_images,resnet50_normal_images,resnet50_fractured_images,yolo_images,yolo_ground_truth_boxes,train_val_overlap,train_test_overlap,hash_leakage_count,verification_status
+train,2847,2348,499,499,648,0,0,0,PASSED (ZERO LEAKAGE)
+val,609,503,106,106,139,0,0,0,PASSED (ZERO LEAKAGE)
+test,612,504,108,108,128,0,0,0,PASSED (ZERO LEAKAGE)
+total_deduplicated,4068,3355,713,713,915,0,0,0,PASSED (ZERO LEAKAGE)

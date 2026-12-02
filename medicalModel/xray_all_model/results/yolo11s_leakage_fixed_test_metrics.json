@@ -1,0 +1,16 @@
+{
+    "model": "YOLO11s",
+    "weights": "G:\\capstoreproject\\medicalModel\\xray_all_model\\runs\\fracatlas_localization\\yolo11s_leakage_fixed\\weights\\best.pt",
+    "dataset": "FracAtlas YOLO Unified (108 test images, 128 ground truth fractures)",
+    "precision_b": 0.65,
+    "recall_b": 0.40625,
+    "mAP50_b": 0.32893337666865186,
+    "mAP50_95_b": 0.1302882812084531,
+    "all_metrics": {
+        "metrics/precision(B)": 0.65,
+        "metrics/recall(B)": 0.40625,
+        "metrics/mAP50(B)": 0.32893337666865186,
+        "metrics/mAP50-95(B)": 0.1302882812084531,
+        "fitness": 0.1302882812084531
+    }
+}

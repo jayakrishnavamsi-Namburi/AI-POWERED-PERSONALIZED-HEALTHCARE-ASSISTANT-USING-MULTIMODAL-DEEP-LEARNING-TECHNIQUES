@@ -1,0 +1,4 @@
+Split,Images,Total_Instances,Empty_Label_Files,Invalid_Annotations,Avg_Instances_Per_Image,Images_With_1_Box,Images_With_2_Boxes,Images_With_3_Boxes,Images_With_4+_Boxes,Avg_BBox_Width,Avg_BBox_Height
+Train,501,661,0,0,1.319,368,114,12,7,0.0718,0.0763
+Val,107,131,0,0,1.224,89,13,4,1,0.0759,0.0835
+Test,109,130,0,0,1.193,89,19,1,0,0.0764,0.0807

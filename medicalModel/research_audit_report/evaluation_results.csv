@@ -1,0 +1,5 @@
+Model,Test Images,Accuracy,Precision,Recall,F1,mAP50,mAP50-95,Evaluation Details
+ResNet-18 (Body Part),259,0.9421,0.8675,0.9396,0.8745,N/A,N/A,"Evaluated on UNIFESP test split (259 DICOMs). Macro Precision=0.8675, Weighted Precision=0.9586, Macro Recall=0.9396, Macro F1=0.8745, Weighted F1=0.9433."
+ResNet-50 (FracAtlas Fracture),615,0.8797,0.6549,0.6789,0.6667,N/A,N/A,"Evaluated on complete FracAtlas test split (615 images: 506 normal, 109 fractured). ROC-AUC=0.8923, PR-AUC=0.7434. TN=467, FP=39, FN=35, TP=74."
+ResNet-18 (Kaggle Dataset - Paper Discrepancy),506,0.9881,0.9915,0.9832,0.9873,N/A,N/A,"Evaluated on Kaggle Bone_Fracture_Binary_Classification test set (268 normal, 238 fractured). TN=266, FP=2, FN=4, TP=234. Mistitled as ResNet-50 in paper."
+YOLO11s (Fracture Detection),109,N/A,0.3813,0.3615,0.3711,0.3115,0.1207,"Evaluated on FracAtlas YOLO test split (109 images, 130 ground-truth fracture boxes). 53 predicted instances at conf 0.25. Official Ultralytics test run."

@@ -1,0 +1,507 @@
+image_path,actual,prediction,fracture_probability,confidence
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\0.png,FRACTURED,FRACTURED,0.998441,0.998441
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\00001.png,FRACTURED,NOT FRACTURED,0.142521,0.857479
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\00004541.png,FRACTURED,FRACTURED,0.997721,0.997721
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\000151.png,FRACTURED,FRACTURED,0.997721,0.997721
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\000151594.png,FRACTURED,FRACTURED,0.999114,0.999114
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\0001517989.png,FRACTURED,FRACTURED,0.997721,0.997721
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\000151898.png,FRACTURED,FRACTURED,0.999114,0.999114
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\000151899789.png,FRACTURED,FRACTURED,0.999114,0.999114
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\0005156.png,FRACTURED,FRACTURED,0.999114,0.999114
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\001.png,FRACTURED,NOT FRACTURED,0.142521,0.857479
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\0010.png,FRACTURED,FRACTURED,0.999978,0.999978
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\0012.png,FRACTURED,FRACTURED,0.999978,0.999978
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\0013.png,FRACTURED,FRACTURED,0.998845,0.998845
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\0014.png,FRACTURED,FRACTURED,0.999623,0.999623
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\0015.png,FRACTURED,FRACTURED,0.999623,0.999623
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\00156.png,FRACTURED,FRACTURED,0.998845,0.998845
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\00233.png,FRACTURED,FRACTURED,0.999623,0.999623
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\002555.png,FRACTURED,FRACTURED,0.999978,0.999978
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\0045.png,FRACTURED,FRACTURED,0.999623,0.999623
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\00655154.png,FRACTURED,FRACTURED,0.997721,0.997721
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\007.png,FRACTURED,FRACTURED,0.998845,0.998845
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\0085.png,FRACTURED,FRACTURED,0.999978,0.999978
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\0089.png,FRACTURED,FRACTURED,0.998845,0.998845
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\01.png,FRACTURED,NOT FRACTURED,0.142521,0.857479
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\1-rotated1-rotated2-rotated1.jpg,FRACTURED,FRACTURED,0.999991,0.999991
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\1-rotated1-rotated3-rotated3 - Copy.jpg,FRACTURED,FRACTURED,0.999997,0.999997
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\1-rotated2-rotated1-rotated3.jpg,FRACTURED,FRACTURED,0.999998,0.999998
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\1-rotated2-rotated3-rotated1 - Copy.jpg,FRACTURED,FRACTURED,0.999998,0.999998
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\1-rotated3-rotated1-rotated1.jpg,FRACTURED,FRACTURED,0.999999,0.999999
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\1-rotated3-rotated2-rotated3 - Copy.jpg,FRACTURED,FRACTURED,0.999986,0.999986
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\1.png,FRACTURED,FRACTURED,0.981532,0.981532
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\10.png,FRACTURED,FRACTURED,0.999978,0.999978
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\11.png,FRACTURED,FRACTURED,0.998845,0.998845
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\11111.png,FRACTURED,NOT FRACTURED,0.142521,0.857479
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\15.png,FRACTURED,FRACTURED,0.989736,0.989736
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\2-rotated1-rotated2 - Copy.jpg,FRACTURED,FRACTURED,0.999981,0.999981
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\2-rotated1-rotated3-rotated2 - Copy.jpg,FRACTURED,FRACTURED,0.999998,0.999998
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\2-rotated2-rotated1-rotated2.jpg,FRACTURED,FRACTURED,0.999980,0.999980
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\2-rotated2-rotated3 - Copy.jpg,FRACTURED,FRACTURED,0.999994,0.999994
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\2-rotated3-rotated1.jpg,FRACTURED,FRACTURED,0.999946,0.999946
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\2-rotated3-rotated2-rotated2 - Copy.jpg,FRACTURED,FRACTURED,0.999951,0.999951
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\2-rotated3-rotated3-rotated3.jpg,FRACTURED,FRACTURED,0.999900,0.999900
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\2.jpg,FRACTURED,FRACTURED,0.999215,0.999215
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\2.png,FRACTURED,FRACTURED,0.981532,0.981532
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\3-rotated1-rotated1-rotated3 - Copy.jpg,FRACTURED,FRACTURED,0.999933,0.999933
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\3-rotated1-rotated3.jpg,FRACTURED,FRACTURED,0.999993,0.999993
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\3-rotated2-rotated1-rotated1 - Copy.jpg,FRACTURED,FRACTURED,0.999999,0.999999
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\3-rotated2-rotated2-rotated3 - Copy.jpg,FRACTURED,FRACTURED,0.999973,0.999973
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\3-rotated3-rotated2-rotated1 - Copy.jpg,FRACTURED,FRACTURED,0.999979,0.999979
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\3-rotated3-rotated3-rotated2.jpg,FRACTURED,FRACTURED,0.999875,0.999875
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\3-rotated3.jpg,FRACTURED,FRACTURED,1.000000,1.000000
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\3.png,FRACTURED,FRACTURED,0.985335,0.985335
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\4-rotated1-rotated1-rotated2 - Copy.jpg,FRACTURED,FRACTURED,0.998157,0.998157
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\4-rotated1-rotated2-rotated3.jpg,FRACTURED,FRACTURED,0.999914,0.999914
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\4-rotated2-rotated1 - Copy.jpg,FRACTURED,FRACTURED,0.999940,0.999940
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\4-rotated2-rotated2-rotated1.jpg,FRACTURED,FRACTURED,0.999833,0.999833
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\4-rotated2-rotated3-rotated3 - Copy.jpg,FRACTURED,FRACTURED,0.999940,0.999940
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\4-rotated3-rotated2 - Copy.jpg,FRACTURED,FRACTURED,0.999963,0.999963
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\4-rotated3-rotated3-rotated1.jpg,FRACTURED,FRACTURED,0.999769,0.999769
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\4.png,FRACTURED,FRACTURED,0.985335,0.985335
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\5-rotated1-rotated1-rotated1 - Copy.jpg,FRACTURED,FRACTURED,0.999263,0.999263
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\5-rotated1-rotated2-rotated2.jpg,FRACTURED,FRACTURED,0.999980,0.999980
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\5-rotated2 - Copy.jpg,FRACTURED,FRACTURED,0.999997,0.999997
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\5-rotated2-rotated2.jpg,FRACTURED,FRACTURED,0.999962,0.999962
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\5-rotated2-rotated3-rotated2 - Copy.jpg,FRACTURED,FRACTURED,0.999954,0.999954
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\5-rotated3-rotated1-rotated2.jpg,FRACTURED,FRACTURED,0.999986,0.999986
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\5-rotated3-rotated3 - Copy.jpg,FRACTURED,FRACTURED,0.999960,0.999960
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\5.png,FRACTURED,FRACTURED,0.998441,0.998441
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\6-rotated1-rotated1 - Copy.jpg,FRACTURED,FRACTURED,0.999987,0.999987
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\6-rotated1-rotated2-rotated1.jpg,FRACTURED,FRACTURED,1.000000,1.000000
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\6-rotated1-rotated3-rotated3 - Copy.jpg,FRACTURED,FRACTURED,0.999992,0.999992
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\6-rotated2-rotated1-rotated3.jpg,FRACTURED,FRACTURED,0.999998,0.999998
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\6-rotated2-rotated3-rotated1 - Copy.jpg,FRACTURED,FRACTURED,0.999955,0.999955
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\6-rotated3-rotated1-rotated1.jpg,FRACTURED,FRACTURED,0.999993,0.999993
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\6-rotated3-rotated2-rotated3 - Copy.jpg,FRACTURED,FRACTURED,0.999992,0.999992
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\6.png,FRACTURED,FRACTURED,0.999623,0.999623
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\616156.png,FRACTURED,FRACTURED,0.989736,0.989736
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\65611.png,FRACTURED,FRACTURED,0.989736,0.989736
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\7-rotated1-rotated1 - Copy.jpg,FRACTURED,FRACTURED,0.999943,0.999943
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\7-rotated1-rotated2-rotated1 - Copy.jpg,FRACTURED,FRACTURED,0.999541,0.999541
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\7-rotated1-rotated3-rotated2.jpg,FRACTURED,FRACTURED,0.999522,0.999522
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\7-rotated2-rotated1-rotated3 - Copy.jpg,FRACTURED,FRACTURED,0.999995,0.999995
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\7-rotated2-rotated3.jpg,FRACTURED,FRACTURED,0.999988,0.999988
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\7-rotated3-rotated1-rotated1 - Copy.jpg,FRACTURED,FRACTURED,0.999995,0.999995
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\7-rotated3-rotated2-rotated2.jpg,FRACTURED,FRACTURED,0.999809,0.999809
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\7.png,FRACTURED,FRACTURED,0.998845,0.998845
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\79-rotated2-rotated1-rotated2.jpg,FRACTURED,FRACTURED,0.998105,0.998105
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\79-rotated2-rotated3 - Copy.jpg,FRACTURED,FRACTURED,0.999984,0.999984
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\79-rotated3-rotated1.jpg,FRACTURED,FRACTURED,0.999999,0.999999
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\79-rotated3-rotated2-rotated2 - Copy.jpg,FRACTURED,FRACTURED,0.999026,0.999026
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\79-rotated3-rotated3-rotated3.jpg,FRACTURED,FRACTURED,0.999110,0.999110
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\8 - Copy.jpg,FRACTURED,FRACTURED,0.999842,0.999842
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\8-rotated1-rotated1-rotated3.jpg,FRACTURED,FRACTURED,0.999989,0.999989
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\8-rotated1-rotated3-rotated1.jpg,FRACTURED,FRACTURED,0.999994,0.999994
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\8-rotated2-rotated1-rotated2 - Copy.jpg,FRACTURED,FRACTURED,0.999814,0.999814
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\8-rotated2-rotated2-rotated3.jpg,FRACTURED,FRACTURED,0.999992,0.999992
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\8-rotated3-rotated1 - Copy.jpg,FRACTURED,FRACTURED,0.999999,0.999999
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\8-rotated3-rotated2-rotated1.jpg,FRACTURED,FRACTURED,0.999997,0.999997
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\8-rotated3-rotated3-rotated3 - Copy.jpg,FRACTURED,FRACTURED,0.999999,0.999999
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\8.png,FRACTURED,FRACTURED,0.999623,0.999623
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\80-rotated1-rotated1-rotated3.jpg,FRACTURED,FRACTURED,0.999980,0.999980
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\80-rotated1-rotated3-rotated1 - Copy.jpg,FRACTURED,FRACTURED,0.999986,0.999986
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\80-rotated2-rotated1-rotated1.jpg,FRACTURED,FRACTURED,0.999024,0.999024
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\80-rotated2-rotated2-rotated3 - Copy.jpg,FRACTURED,FRACTURED,0.999662,0.999662
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\80-rotated3-rotated2-rotated1 - Copy.jpg,FRACTURED,FRACTURED,0.999986,0.999986
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\80-rotated3-rotated3-rotated2.jpg,FRACTURED,FRACTURED,0.999590,0.999590
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\80-rotated3.jpg,FRACTURED,FRACTURED,0.999997,0.999997
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\81-rotated1-rotated1-rotated2 - Copy.jpg,FRACTURED,FRACTURED,0.999759,0.999759
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\81-rotated1-rotated2-rotated3.jpg,FRACTURED,FRACTURED,0.999969,0.999969
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\81-rotated2-rotated1.jpg,FRACTURED,FRACTURED,0.999984,0.999984
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\81-rotated2-rotated2-rotated2 - Copy.jpg,FRACTURED,FRACTURED,0.999998,0.999998
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\81-rotated2-rotated3-rotated3.jpg,FRACTURED,FRACTURED,0.999316,0.999316
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\81-rotated3-rotated2 - Copy.jpg,FRACTURED,FRACTURED,0.999725,0.999725
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\81-rotated3-rotated3-rotated1.jpg,FRACTURED,FRACTURED,0.999970,0.999970
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\82-rotated1-rotated1-rotated1 - Copy.jpg,FRACTURED,FRACTURED,0.999942,0.999942
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\82-rotated1-rotated2-rotated2.jpg,FRACTURED,FRACTURED,0.996390,0.996390
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\82-rotated1-rotated3-rotated3.jpg,FRACTURED,FRACTURED,1.000000,1.000000
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\82-rotated2-rotated1-rotated3.jpg,FRACTURED,FRACTURED,0.999986,0.999986
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\82-rotated2-rotated3.jpg,FRACTURED,FRACTURED,0.999955,0.999955
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\82-rotated3-rotated1.jpg,FRACTURED,FRACTURED,0.999986,0.999986
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\82-rotated3-rotated2-rotated1.jpg,FRACTURED,FRACTURED,0.999976,0.999976
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\82-rotated3-rotated3-rotated2.jpg,FRACTURED,FRACTURED,0.999982,0.999982
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\83-rotated1-rotated1-rotated1.jpg,FRACTURED,FRACTURED,0.999987,0.999987
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\83-rotated1-rotated2-rotated2.jpg,FRACTURED,FRACTURED,0.999498,0.999498
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\83-rotated1-rotated3-rotated3.jpg,FRACTURED,FRACTURED,0.999659,0.999659
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\83-rotated2-rotated1-rotated3.jpg,FRACTURED,FRACTURED,0.999993,0.999993
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\83-rotated2-rotated3.jpg,FRACTURED,FRACTURED,0.999990,0.999990
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\83-rotated3-rotated1.jpg,FRACTURED,FRACTURED,0.999786,0.999786
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\83-rotated3-rotated2-rotated1.jpg,FRACTURED,FRACTURED,0.999907,0.999907
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\83-rotated3-rotated3-rotated2.jpg,FRACTURED,FRACTURED,0.999993,0.999993
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\84-rotated1-rotated1-rotated1.jpg,FRACTURED,FRACTURED,0.999970,0.999970
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\84-rotated1-rotated2-rotated2.jpg,FRACTURED,FRACTURED,0.999822,0.999822
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\84-rotated1-rotated3-rotated3.jpg,FRACTURED,FRACTURED,0.999989,0.999989
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\84-rotated2-rotated1-rotated3.jpg,FRACTURED,FRACTURED,0.999955,0.999955
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\84-rotated2-rotated3.jpg,FRACTURED,FRACTURED,0.999999,0.999999
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\84-rotated3-rotated1.jpg,FRACTURED,FRACTURED,0.999987,0.999987
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\84-rotated3-rotated2-rotated1.jpg,FRACTURED,FRACTURED,0.999998,0.999998
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\84-rotated3-rotated3-rotated2.jpg,FRACTURED,FRACTURED,0.997381,0.997381
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\85-rotated1-rotated1-rotated1.jpg,FRACTURED,FRACTURED,0.999969,0.999969
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\85-rotated1-rotated2-rotated2.jpg,FRACTURED,FRACTURED,0.999966,0.999966
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\85-rotated1-rotated3-rotated3.jpg,FRACTURED,FRACTURED,0.999992,0.999992
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\85-rotated2-rotated1-rotated3.jpg,FRACTURED,FRACTURED,0.997121,0.997121
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\85-rotated2-rotated3.jpg,FRACTURED,FRACTURED,0.999876,0.999876
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\85-rotated3-rotated1.jpg,FRACTURED,FRACTURED,0.999852,0.999852
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\85-rotated3-rotated2-rotated1.jpg,FRACTURED,FRACTURED,0.999998,0.999998
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\85-rotated3-rotated3-rotated2.jpg,FRACTURED,FRACTURED,0.999965,0.999965
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\86-rotated1-rotated1-rotated1.jpg,FRACTURED,FRACTURED,0.999983,0.999983
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\86-rotated1-rotated2-rotated2.jpg,FRACTURED,FRACTURED,0.999821,0.999821
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\86-rotated1-rotated3-rotated3.jpg,FRACTURED,FRACTURED,0.997396,0.997396
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\86-rotated2-rotated1-rotated3.jpg,FRACTURED,FRACTURED,0.999903,0.999903
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\86-rotated2-rotated3.jpg,FRACTURED,FRACTURED,0.999872,0.999872
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\86-rotated3-rotated1.jpg,FRACTURED,FRACTURED,0.999994,0.999994
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\86-rotated3-rotated2-rotated1.jpg,FRACTURED,FRACTURED,0.999995,0.999995
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\86-rotated3-rotated3-rotated2.jpg,FRACTURED,FRACTURED,0.999933,0.999933
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\87-rotated1-rotated1-rotated1.jpg,FRACTURED,FRACTURED,1.000000,1.000000
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\87-rotated1-rotated2-rotated2.jpg,FRACTURED,FRACTURED,0.999992,0.999992
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\87-rotated1-rotated3-rotated3.jpg,FRACTURED,FRACTURED,0.999986,0.999986
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\87-rotated2-rotated1-rotated3.jpg,FRACTURED,FRACTURED,0.999997,0.999997
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\87-rotated2-rotated3.jpg,FRACTURED,FRACTURED,0.999999,0.999999
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\87-rotated3-rotated1.jpg,FRACTURED,FRACTURED,0.999999,0.999999
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\87-rotated3-rotated2-rotated1.jpg,FRACTURED,FRACTURED,0.999989,0.999989
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\87-rotated3-rotated3-rotated2.jpg,FRACTURED,FRACTURED,0.999979,0.999979
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\88-rotated1-rotated1-rotated1.jpg,FRACTURED,FRACTURED,0.999715,0.999715
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\88-rotated1-rotated2-rotated2.jpg,FRACTURED,FRACTURED,0.999961,0.999961
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\88-rotated1-rotated3-rotated3.jpg,FRACTURED,FRACTURED,0.999999,0.999999
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\88-rotated2-rotated1-rotated3.jpg,FRACTURED,FRACTURED,0.999997,0.999997
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\88-rotated2-rotated3.jpg,FRACTURED,FRACTURED,0.999783,0.999783
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\88-rotated3-rotated1.jpg,FRACTURED,FRACTURED,0.999917,0.999917
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\88-rotated3-rotated2-rotated1.jpg,FRACTURED,FRACTURED,0.999985,0.999985
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\88-rotated3-rotated3-rotated2.jpg,FRACTURED,FRACTURED,0.999938,0.999938
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\89-rotated1-rotated1-rotated1.jpg,FRACTURED,FRACTURED,0.999978,0.999978
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\89-rotated1-rotated2-rotated2.jpg,FRACTURED,FRACTURED,0.999988,0.999988
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\89-rotated1-rotated3-rotated3.jpg,FRACTURED,FRACTURED,0.999986,0.999986
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\89-rotated2-rotated1-rotated3.jpg,FRACTURED,FRACTURED,0.999757,0.999757
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\89-rotated2-rotated3.jpg,FRACTURED,FRACTURED,0.999989,0.999989
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\89-rotated3-rotated1.jpg,FRACTURED,FRACTURED,0.999922,0.999922
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\89-rotated3-rotated2-rotated1.jpg,FRACTURED,FRACTURED,0.999920,0.999920
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\89-rotated3-rotated3-rotated2.jpg,FRACTURED,FRACTURED,0.999964,0.999964
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\9-rotated1-rotated1-rotated2.jpg,FRACTURED,FRACTURED,0.999982,0.999982
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\9-rotated1-rotated3 - Copy.jpg,FRACTURED,FRACTURED,0.999833,0.999833
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\9-rotated2-rotated1.jpg,FRACTURED,FRACTURED,0.999703,0.999703
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\9-rotated2-rotated2-rotated2.jpg,FRACTURED,FRACTURED,0.999993,0.999993
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\9-rotated3 - Copy.jpg,FRACTURED,FRACTURED,0.999840,0.999840
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\9-rotated3-rotated2.jpg,FRACTURED,FRACTURED,0.999995,0.999995
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\9-rotated3-rotated3-rotated2 - Copy.jpg,FRACTURED,FRACTURED,0.999852,0.999852
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\9.png,FRACTURED,FRACTURED,0.999623,0.999623
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\90-rotated1-rotated1-rotated1.jpg,FRACTURED,FRACTURED,0.999921,0.999921
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\90-rotated1-rotated2-rotated2.jpg,FRACTURED,FRACTURED,0.999839,0.999839
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\90-rotated1-rotated3-rotated3.jpg,FRACTURED,FRACTURED,0.999999,0.999999
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\90-rotated2-rotated1-rotated3.jpg,FRACTURED,FRACTURED,0.999954,0.999954
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\90-rotated2-rotated3.jpg,FRACTURED,FRACTURED,0.999999,0.999999
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\90-rotated3-rotated1.jpg,FRACTURED,FRACTURED,0.999964,0.999964
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\90-rotated3-rotated2-rotated1.jpg,FRACTURED,FRACTURED,0.999312,0.999312
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\90-rotated3-rotated3-rotated2.jpg,FRACTURED,FRACTURED,0.999942,0.999942
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\91-rotated1-rotated1-rotated1.jpg,FRACTURED,FRACTURED,0.999916,0.999916
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\91-rotated1-rotated2-rotated2.jpg,FRACTURED,FRACTURED,0.999943,0.999943
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\91-rotated1-rotated3-rotated3.jpg,FRACTURED,FRACTURED,0.994326,0.994326
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\91-rotated2-rotated1-rotated3.jpg,FRACTURED,FRACTURED,0.999968,0.999968
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\91-rotated2-rotated3.jpg,FRACTURED,FRACTURED,0.999886,0.999886
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\91-rotated3-rotated1.jpg,FRACTURED,FRACTURED,0.999947,0.999947
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\91-rotated3-rotated2-rotated1.jpg,FRACTURED,FRACTURED,0.999957,0.999957
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\91-rotated3-rotated3-rotated2.jpg,FRACTURED,FRACTURED,0.999241,0.999241
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\92-rotated1-rotated1-rotated1.jpg,FRACTURED,FRACTURED,0.999993,0.999993
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\92-rotated1-rotated2-rotated2.jpg,FRACTURED,FRACTURED,0.999855,0.999855
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\92-rotated1-rotated3-rotated3.jpg,FRACTURED,FRACTURED,0.999991,0.999991
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\92-rotated2-rotated1-rotated3.jpg,FRACTURED,FRACTURED,0.999998,0.999998
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\92-rotated2-rotated3.jpg,FRACTURED,FRACTURED,0.999994,0.999994
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\92-rotated3-rotated1.jpg,FRACTURED,FRACTURED,0.999988,0.999988
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\92-rotated3-rotated2-rotated1.jpg,FRACTURED,FRACTURED,0.999947,0.999947
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\92-rotated3-rotated3-rotated2.jpg,FRACTURED,FRACTURED,0.999805,0.999805
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\93-rotated1-rotated1-rotated1.jpg,FRACTURED,FRACTURED,0.999996,0.999996
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\93-rotated1-rotated2-rotated2.jpg,FRACTURED,FRACTURED,0.999994,0.999994
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\93-rotated1-rotated3-rotated3.jpg,FRACTURED,FRACTURED,0.999997,0.999997
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\93-rotated2-rotated1-rotated3.jpg,FRACTURED,FRACTURED,0.999998,0.999998
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\93-rotated2-rotated3.jpg,FRACTURED,FRACTURED,0.999991,0.999991
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\93-rotated3-rotated1.jpg,FRACTURED,FRACTURED,0.999986,0.999986
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\93-rotated3-rotated2-rotated1.jpg,FRACTURED,FRACTURED,0.999981,0.999981
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\93-rotated3-rotated3-rotated2.jpg,FRACTURED,FRACTURED,0.999916,0.999916
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\94-rotated1-rotated1-rotated1.jpg,FRACTURED,FRACTURED,0.999821,0.999821
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\94-rotated1-rotated2-rotated2.jpg,FRACTURED,FRACTURED,0.999871,0.999871
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\94-rotated1-rotated3-rotated3.jpg,FRACTURED,FRACTURED,0.999880,0.999880
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\94-rotated2-rotated1-rotated3.jpg,FRACTURED,FRACTURED,0.999971,0.999971
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\94-rotated2-rotated3.jpg,FRACTURED,FRACTURED,0.999991,0.999991
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\94-rotated3-rotated1.jpg,FRACTURED,FRACTURED,0.999942,0.999942
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\94-rotated3-rotated2-rotated1.jpg,FRACTURED,FRACTURED,0.999592,0.999592
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\94-rotated3-rotated3-rotated2.jpg,FRACTURED,FRACTURED,0.999999,0.999999
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\95-rotated1-rotated1-rotated1.jpg,FRACTURED,FRACTURED,1.000000,1.000000
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\95-rotated1-rotated2-rotated2.jpg,FRACTURED,FRACTURED,0.999981,0.999981
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\95-rotated1-rotated3-rotated3.jpg,FRACTURED,FRACTURED,0.999838,0.999838
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\95-rotated2-rotated1-rotated3.jpg,FRACTURED,FRACTURED,0.999917,0.999917
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\95-rotated2-rotated3.jpg,FRACTURED,FRACTURED,1.000000,1.000000
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\95-rotated3-rotated1.jpg,FRACTURED,FRACTURED,0.999999,0.999999
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\95-rotated3-rotated2-rotated1.jpg,FRACTURED,FRACTURED,0.999996,0.999996
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\95-rotated3-rotated3-rotated2.jpg,FRACTURED,FRACTURED,0.999616,0.999616
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\96-rotated1-rotated1-rotated1.jpg,FRACTURED,FRACTURED,0.999995,0.999995
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\96-rotated1-rotated2-rotated2.jpg,FRACTURED,FRACTURED,0.999976,0.999976
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\96-rotated1-rotated3-rotated3.jpg,FRACTURED,FRACTURED,0.999994,0.999994
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\fractured\96-rotated2-rotated1-rotated3.jpg,FRACTURED,FRACTURED,0.999987,0.999987
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\0.png,NOT FRACTURED,NOT FRACTURED,0.000228,0.999772
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\001.png,NOT FRACTURED,NOT FRACTURED,0.010247,0.989753
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\0013.png,NOT FRACTURED,NOT FRACTURED,0.004218,0.995782
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\004.png,NOT FRACTURED,NOT FRACTURED,0.010247,0.989753
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\0047.png,NOT FRACTURED,NOT FRACTURED,0.004240,0.995760
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\00755.png,NOT FRACTURED,NOT FRACTURED,0.026219,0.973781
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\1-rotated1-rotated2-rotated3-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000111,0.999889
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\1-rotated2-rotated1-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000080,0.999920
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\1-rotated2-rotated2-rotated2-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000015,0.999985
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\1-rotated3-rotated2-rotated1-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000101,0.999899
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\1-rotated3-rotated3-rotated3.jpg,NOT FRACTURED,NOT FRACTURED,0.000012,0.999988
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\1-rotated3.jpg,NOT FRACTURED,NOT FRACTURED,0.000088,0.999912
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\1.png,NOT FRACTURED,NOT FRACTURED,0.006636,0.993364
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\10-rotated1-rotated2-rotated2.jpg,NOT FRACTURED,NOT FRACTURED,0.000034,0.999966
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\10-rotated2-rotated2.jpg,NOT FRACTURED,NOT FRACTURED,0.000052,0.999948
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\10-rotated3-rotated3-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000077,0.999923
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\10-rotated3.jpg,NOT FRACTURED,NOT FRACTURED,0.000006,0.999994
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\10.png,NOT FRACTURED,NOT FRACTURED,0.006636,0.993364
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\11.png,NOT FRACTURED,NOT FRACTURED,0.006636,0.993364
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\113.png,NOT FRACTURED,NOT FRACTURED,0.010247,0.989753
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\12-rotated1-rotated2-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000475,0.999525
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\12-rotated2-rotated1-rotated3.jpg,NOT FRACTURED,NOT FRACTURED,0.000383,0.999617
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\12-rotated3-rotated3-rotated2-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000066,0.999934
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\12-rotated3.jpg,NOT FRACTURED,NOT FRACTURED,0.000355,0.999645
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\13-rotated1-rotated1-rotated3-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000147,0.999853
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\13-rotated2-rotated1-rotated2.jpg,NOT FRACTURED,NOT FRACTURED,0.000010,0.999990
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\13-rotated2-rotated3-rotated2-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000027,0.999973
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\13-rotated3-rotated3-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.001675,0.998325
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\14-rotated1-rotated2-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000014,0.999986
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\14-rotated2-rotated1-rotated1-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000113,0.999887
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\14-rotated2-rotated3-rotated2.jpg,NOT FRACTURED,NOT FRACTURED,0.000006,0.999994
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\14-rotated3-rotated2-rotated3-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000024,0.999976
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\15-rotated1-rotated1-rotated3-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000013,0.999987
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\15-rotated2-rotated1-rotated2.jpg,NOT FRACTURED,NOT FRACTURED,0.000109,0.999891
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\15-rotated2-rotated3-rotated3.jpg,NOT FRACTURED,NOT FRACTURED,0.000073,0.999927
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\15-rotated3-rotated2-rotated3-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000048,0.999952
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\16-rotated1-rotated1-rotated3.jpg,NOT FRACTURED,NOT FRACTURED,0.000005,0.999995
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\16-rotated2-rotated1-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000013,0.999987
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\16-rotated2-rotated3-rotated2.jpg,NOT FRACTURED,NOT FRACTURED,0.000452,0.999548
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\16-rotated3-rotated2-rotated2-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.001683,0.998317
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\17-rotated1-rotated2.jpg,NOT FRACTURED,NOT FRACTURED,0.000012,0.999988
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\17-rotated2-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000101,0.999899
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\17-rotated2-rotated3-rotated1-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000217,0.999783
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\17-rotated3-rotated2-rotated2-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000207,0.999793
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\18-rotated1-rotated1-rotated2-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000052,0.999948
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\18-rotated2-rotated3-rotated2.jpg,NOT FRACTURED,NOT FRACTURED,0.000049,0.999951
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\18-rotated2.jpg,NOT FRACTURED,NOT FRACTURED,0.000395,0.999605
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\18-rotated3-rotated2-rotated2-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000001,0.999999
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\19-rotated1-rotated1-rotated2-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000003,0.999997
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\19-rotated2-rotated3-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000015,0.999985
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\19-rotated2.jpg,NOT FRACTURED,NOT FRACTURED,0.000285,0.999715
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\19-rotated3-rotated2-rotated2.jpg,NOT FRACTURED,NOT FRACTURED,0.000019,0.999981
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\2-rotated1-rotated1-rotated3-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000268,0.999732
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\2-rotated1-rotated3-rotated1-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000134,0.999866
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\2-rotated2-rotated1-rotated2-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000032,0.999968
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\2-rotated2-rotated3.jpg,NOT FRACTURED,NOT FRACTURED,0.000208,0.999792
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\2-rotated3-rotated1-rotated1-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000030,0.999970
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\2-rotated3-rotated2-rotated3.jpg,NOT FRACTURED,NOT FRACTURED,0.002557,0.997443
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\2.png,NOT FRACTURED,NOT FRACTURED,0.000228,0.999772
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\20-rotated1-rotated1-rotated3.jpg,NOT FRACTURED,NOT FRACTURED,0.000002,0.999998
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\20-rotated2-rotated3-rotated3-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000001,0.999999
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\20-rotated2.jpg,NOT FRACTURED,NOT FRACTURED,0.000007,0.999993
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\21-rotated2-rotated1-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.001309,0.998691
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\21-rotated3-rotated1-rotated2.jpg,NOT FRACTURED,NOT FRACTURED,0.000040,0.999960
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\21.jpg,NOT FRACTURED,NOT FRACTURED,0.000107,0.999893
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\22-rotated1-rotated2.jpg,NOT FRACTURED,NOT FRACTURED,0.000000,1.000000
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\22-rotated2-rotated2-rotated1-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000033,0.999967
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\22-rotated3-rotated2-rotated3.jpg,NOT FRACTURED,NOT FRACTURED,0.000001,0.999999
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\23-rotated1-rotated2-rotated1-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.001082,0.998918
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\23-rotated2-rotated3-rotated2-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000024,0.999976
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\23-rotated3-rotated3-rotated3.jpg,NOT FRACTURED,NOT FRACTURED,0.000053,0.999947
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\24-rotated1-rotated3-rotated1-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000021,0.999979
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\24-rotated2-rotated3-rotated3-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000074,0.999926
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\25-rotated1-rotated1-rotated3.jpg,NOT FRACTURED,NOT FRACTURED,0.000000,1.000000
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\25-rotated2-rotated2.jpg,NOT FRACTURED,NOT FRACTURED,0.000002,0.999998
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\25-rotated3-rotated1-rotated3.jpg,NOT FRACTURED,NOT FRACTURED,0.000001,0.999999
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\26-rotated1-rotated2.jpg,NOT FRACTURED,NOT FRACTURED,0.000044,0.999956
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\26-rotated2-rotated3-rotated1-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000017,0.999983
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\26-rotated3-rotated3.jpg,NOT FRACTURED,NOT FRACTURED,0.000158,0.999842
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\27-rotated1-rotated3-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000005,0.999995
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\27-rotated2-rotated3-rotated2-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000014,0.999986
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\28-rotated2-rotated1-rotated1-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000046,0.999954
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\28-rotated3-rotated1-rotated2.jpg,NOT FRACTURED,NOT FRACTURED,0.000040,0.999960
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\28.jpg,NOT FRACTURED,NOT FRACTURED,0.001052,0.998948
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\29-rotated1-rotated1-rotated3.jpg,NOT FRACTURED,NOT FRACTURED,0.000016,0.999984
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\29-rotated2-rotated2-rotated1-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000084,0.999916
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\29-rotated3-rotated2-rotated3.jpg,NOT FRACTURED,NOT FRACTURED,0.000015,0.999985
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\3-rotated1-rotated2-rotated1-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000005,0.999995
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\3-rotated1-rotated3-rotated3.jpg,NOT FRACTURED,NOT FRACTURED,0.000012,0.999988
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\3-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000016,0.999984
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\3-rotated2-rotated2.jpg,NOT FRACTURED,NOT FRACTURED,0.000003,0.999997
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\3-rotated2-rotated3-rotated2.jpg,NOT FRACTURED,NOT FRACTURED,0.000025,0.999975
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\3-rotated3-rotated1-rotated3.jpg,NOT FRACTURED,NOT FRACTURED,0.000028,0.999972
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\3-rotated3-rotated3-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000091,0.999909
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\3.png,NOT FRACTURED,NOT FRACTURED,0.000599,0.999401
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\30-rotated1-rotated2-rotated3-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000212,0.999788
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\30-rotated2-rotated3-rotated1-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000103,0.999897
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\30-rotated3-rotated3-rotated3-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000078,0.999922
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\31-rotated2-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000004,0.999996
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\31-rotated3-rotated1-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000000,1.000000
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\32-rotated1-rotated1-rotated2-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000005,0.999995
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\32-rotated2-rotated2.jpg,NOT FRACTURED,NOT FRACTURED,0.000071,0.999929
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\32-rotated3-rotated2-rotated2.jpg,NOT FRACTURED,NOT FRACTURED,0.000235,0.999765
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\33-rotated1-rotated2-rotated2-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000000,1.000000
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\33-rotated2-rotated2-rotated3.jpg,NOT FRACTURED,NOT FRACTURED,0.000001,0.999999
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\33-rotated3-rotated3-rotated2-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000000,1.000000
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\34-rotated1-rotated3-rotated3-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000167,0.999833
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\34-rotated3.jpg,NOT FRACTURED,NOT FRACTURED,0.000486,0.999514
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\35-rotated1-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000186,0.999814
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\35-rotated2-rotated1-rotated3.jpg,NOT FRACTURED,NOT FRACTURED,0.000269,0.999731
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\35-rotated3-rotated2-rotated1-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000044,0.999956
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\36-rotated1-rotated2-rotated1-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000001,0.999999
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\36-rotated2-rotated2-rotated2.jpg,NOT FRACTURED,NOT FRACTURED,0.000021,0.999979
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\36-rotated3-rotated3-rotated1-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000000,1.000000
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\37-rotated1-rotated3-rotated1-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000002,0.999998
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\37-rotated2-rotated3-rotated3.jpg,NOT FRACTURED,NOT FRACTURED,0.000001,0.999999
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\38-rotated2-rotated1-rotated2.jpg,NOT FRACTURED,NOT FRACTURED,0.000387,0.999613
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\38-rotated3-rotated1-rotated3.jpg,NOT FRACTURED,NOT FRACTURED,0.001623,0.998377
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\38.jpg,NOT FRACTURED,NOT FRACTURED,0.001056,0.998944
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\39-rotated1-rotated2.jpg,NOT FRACTURED,NOT FRACTURED,0.000286,0.999714
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\39-rotated2-rotated2-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000006,0.999994
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\39-rotated3-rotated3.jpg,NOT FRACTURED,NOT FRACTURED,0.000112,0.999888
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\4-rotated1-rotated1-rotated1-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.001753,0.998247
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\4-rotated1-rotated2-rotated3.jpg,NOT FRACTURED,NOT FRACTURED,0.000004,0.999996
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\4-rotated2-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000310,0.999690
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\4-rotated2-rotated2-rotated2.jpg,NOT FRACTURED,NOT FRACTURED,0.000030,0.999970
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\4-rotated3-rotated1-rotated1-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.002607,0.997393
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\4-rotated3-rotated3-rotated2-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000190,0.999810
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\4.png,NOT FRACTURED,NOT FRACTURED,0.000228,0.999772
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\40-rotated1-rotated3.jpg,NOT FRACTURED,NOT FRACTURED,0.000439,0.999561
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\40-rotated2-rotated3-rotated2-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000024,0.999976
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\40-rotated3-rotated3-rotated3.jpg,NOT FRACTURED,NOT FRACTURED,0.002120,0.997880
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\41-rotated2-rotated1-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.051436,0.948564
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\41-rotated3-rotated1-rotated2.jpg,NOT FRACTURED,NOT FRACTURED,0.000146,0.999854
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\42-rotated1-rotated1-rotated3.jpg,NOT FRACTURED,NOT FRACTURED,0.000002,0.999998
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\42-rotated2-rotated1-rotated3-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000018,0.999982
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\42-rotated3-rotated2-rotated3.jpg,NOT FRACTURED,NOT FRACTURED,0.000000,1.000000
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\43-rotated1-rotated2-rotated3.jpg,NOT FRACTURED,NOT FRACTURED,0.000078,0.999922
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\43-rotated2-rotated3-rotated1-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000015,0.999985
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\43-rotated3-rotated3-rotated2.jpg,NOT FRACTURED,NOT FRACTURED,0.000099,0.999901
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\44-rotated2-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000246,0.999754
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\44-rotated3-rotated1-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000011,0.999989
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\45-rotated1-rotated1-rotated2.jpg,NOT FRACTURED,NOT FRACTURED,0.000086,0.999914
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\45-rotated2-rotated1-rotated3.jpg,NOT FRACTURED,NOT FRACTURED,0.000146,0.999854
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\45-rotated3-rotated2-rotated2.jpg,NOT FRACTURED,NOT FRACTURED,0.000469,0.999531
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\46-rotated1-rotated2-rotated2.jpg,NOT FRACTURED,NOT FRACTURED,0.000200,0.999800
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\46-rotated2-rotated3.jpg,NOT FRACTURED,NOT FRACTURED,0.000006,0.999994
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\46-rotated3-rotated2-rotated3.jpg,NOT FRACTURED,NOT FRACTURED,0.000006,0.999994
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\47-rotated1-rotated3-rotated3-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000016,0.999984
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\47-rotated3-rotated3-rotated3.jpg,NOT FRACTURED,NOT FRACTURED,0.000156,0.999844
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\47-rotated3.jpg,NOT FRACTURED,NOT FRACTURED,0.000023,0.999977
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\48-rotated2-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000003,0.999997
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\48-rotated3-rotated2-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000002,0.999998
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\49-rotated1-rotated2-rotated1-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000007,0.999993
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\49-rotated2-rotated2.jpg,NOT FRACTURED,NOT FRACTURED,0.003530,0.996470
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\49-rotated3-rotated2-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000090,0.999910
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\5-rotated1-rotated3-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000088,0.999912
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\5-rotated2-rotated2-rotated1-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000119,0.999881
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\5-rotated3-rotated1-rotated1-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000082,0.999918
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\5.png,NOT FRACTURED,NOT FRACTURED,0.006636,0.993364
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\50-rotated1-rotated3-rotated2-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000000,1.000000
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\50-rotated2-rotated3-rotated1-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000000,1.000000
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\50-rotated3-rotated3-rotated2.jpg,NOT FRACTURED,NOT FRACTURED,0.000000,1.000000
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\51-rotated1-rotated3-rotated2-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000198,0.999802
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\51-rotated3-rotated1-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000038,0.999962
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\52-rotated1-rotated1-rotated2-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000018,0.999982
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\52-rotated2-rotated1-rotated3.jpg,NOT FRACTURED,NOT FRACTURED,0.000002,0.999998
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\52-rotated3-rotated1-rotated3-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000111,0.999889
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\53-rotated1-rotated2-rotated2-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000009,0.999991
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\53-rotated2-rotated2-rotated3.jpg,NOT FRACTURED,NOT FRACTURED,0.000031,0.999969
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\53-rotated3-rotated3-rotated1-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.001328,0.998672
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\54-rotated1-rotated3-rotated1-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.001208,0.998792
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\54-rotated3.jpg,NOT FRACTURED,NOT FRACTURED,0.003733,0.996267
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\55-rotated1-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000011,0.999989
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\55-rotated2-rotated1-rotated2.jpg,NOT FRACTURED,NOT FRACTURED,0.000166,0.999834
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\55-rotated3-rotated1-rotated2-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000104,0.999896
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\56-rotated1-rotated2-rotated1-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000021,0.999979
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\56-rotated2-rotated2-rotated2.jpg,NOT FRACTURED,NOT FRACTURED,0.000004,0.999996
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\56-rotated3-rotated3.jpg,NOT FRACTURED,NOT FRACTURED,0.000098,0.999902
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\57-rotated1-rotated3.jpg,NOT FRACTURED,NOT FRACTURED,0.000104,0.999896
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\57-rotated2-rotated3-rotated3-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000001,0.999999
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\58-rotated2-rotated1-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000193,0.999807
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\58-rotated3-rotated1-rotated2.jpg,NOT FRACTURED,NOT FRACTURED,0.000745,0.999255
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\58.jpg,NOT FRACTURED,NOT FRACTURED,0.000825,0.999175
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\59-rotated1-rotated2.jpg,NOT FRACTURED,NOT FRACTURED,0.000655,0.999345
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\59-rotated2-rotated2-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000016,0.999984
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\59-rotated3-rotated2-rotated3.jpg,NOT FRACTURED,NOT FRACTURED,0.000734,0.999266
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\6-rotated1-rotated2-rotated3.jpg,NOT FRACTURED,NOT FRACTURED,0.000072,0.999928
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\6-rotated2-rotated1-rotated3-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000001,0.999999
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\6-rotated3-rotated1-rotated2.jpg,NOT FRACTURED,NOT FRACTURED,0.000004,0.999996
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\6-rotated3-rotated3-rotated3.jpg,NOT FRACTURED,NOT FRACTURED,0.000000,1.000000
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\6.jpg,NOT FRACTURED,NOT FRACTURED,0.000152,0.999848
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\6.png,NOT FRACTURED,NOT FRACTURED,0.000599,0.999401
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\60-rotated1-rotated2-rotated3.jpg,NOT FRACTURED,NOT FRACTURED,0.000012,0.999988
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\60-rotated2-rotated3-rotated2-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000189,0.999811
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\60-rotated3-rotated3-rotated3.jpg,NOT FRACTURED,NOT FRACTURED,0.000008,0.999992
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\61-rotated2.jpg,NOT FRACTURED,NOT FRACTURED,0.000005,0.999995
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\61-rotated3-rotated1-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000040,0.999960
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\62-rotated1-rotated1-rotated3.jpg,NOT FRACTURED,NOT FRACTURED,0.000028,0.999972
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\62-rotated2-rotated2.jpg,NOT FRACTURED,NOT FRACTURED,0.000062,0.999938
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\62-rotated3-rotated2-rotated2.jpg,NOT FRACTURED,NOT FRACTURED,0.001938,0.998062
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\63-rotated1-rotated2-rotated2.jpg,NOT FRACTURED,NOT FRACTURED,0.000013,0.999987
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\63-rotated2-rotated3-rotated1-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000027,0.999973
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\7-rotated1-rotated2-rotated3.jpg,NOT FRACTURED,NOT FRACTURED,0.000019,0.999981
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\7-rotated2-rotated2-rotated1-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000080,0.999920
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\7-rotated3-rotated1-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000111,0.999889
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\7-rotated3-rotated3-rotated2.jpg,NOT FRACTURED,NOT FRACTURED,0.000061,0.999939
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\7.png,NOT FRACTURED,NOT FRACTURED,0.000228,0.999772
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\8-rotated1-rotated2-rotated3-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000084,0.999916
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\8-rotated2-rotated2.jpg,NOT FRACTURED,NOT FRACTURED,0.000032,0.999968
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\8-rotated3-rotated1-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.006110,0.993890
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\8-rotated3-rotated3-rotated3-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000805,0.999195
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\8.png,NOT FRACTURED,NOT FRACTURED,0.000599,0.999401
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\9-rotated1-rotated2-rotated2.jpg,NOT FRACTURED,NOT FRACTURED,0.001669,0.998331
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\9-rotated2-rotated1-rotated2-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000079,0.999921
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\9-rotated2-rotated3-rotated3-rotated1.jpg,NOT FRACTURED,NOT FRACTURED,0.000003,0.999997
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\9-rotated3-rotated3-rotated2.jpg,NOT FRACTURED,NOT FRACTURED,0.000019,0.999981
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\9.png,NOT FRACTURED,NOT FRACTURED,0.000599,0.999401
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\IMG0000013.jpg,NOT FRACTURED,NOT FRACTURED,0.013535,0.986465
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\IMG0000014.jpg,NOT FRACTURED,NOT FRACTURED,0.000334,0.999666
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\IMG0000181.jpg,NOT FRACTURED,NOT FRACTURED,0.007522,0.992478
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\IMG0000182.jpg,NOT FRACTURED,NOT FRACTURED,0.002563,0.997437
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\IMG0000183.jpg,NOT FRACTURED,NOT FRACTURED,0.005740,0.994260
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\IMG0000184.jpg,NOT FRACTURED,NOT FRACTURED,0.008375,0.991625
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\IMG0000185.jpg,NOT FRACTURED,NOT FRACTURED,0.000603,0.999397
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\IMG0000186.jpg,NOT FRACTURED,NOT FRACTURED,0.000240,0.999760
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\IMG0000187.jpg,NOT FRACTURED,NOT FRACTURED,0.007730,0.992270
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\IMG0000191.jpg,NOT FRACTURED,NOT FRACTURED,0.002081,0.997919
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\IMG0000192.jpg,NOT FRACTURED,NOT FRACTURED,0.002986,0.997014
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\IMG0000193.jpg,NOT FRACTURED,NOT FRACTURED,0.022018,0.977982
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\IMG0000194.jpg,NOT FRACTURED,NOT FRACTURED,0.000115,0.999885
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\IMG0000195.jpg,NOT FRACTURED,NOT FRACTURED,0.005537,0.994463
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\IMG0000196.jpg,NOT FRACTURED,NOT FRACTURED,0.000990,0.999010
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\IMG0000208.jpg,NOT FRACTURED,NOT FRACTURED,0.000069,0.999931
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\IMG0000209.jpg,NOT FRACTURED,NOT FRACTURED,0.010006,0.989994
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\IMG0000210.jpg,NOT FRACTURED,NOT FRACTURED,0.000082,0.999918
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\IMG0000244.jpg,NOT FRACTURED,NOT FRACTURED,0.000299,0.999701
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\IMG0000245.jpg,NOT FRACTURED,NOT FRACTURED,0.001561,0.998439
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\IMG0000246.jpg,NOT FRACTURED,FRACTURED,0.649745,0.649745
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\IMG0000247.jpg,NOT FRACTURED,NOT FRACTURED,0.462148,0.537852
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\IMG0000248.jpg,NOT FRACTURED,NOT FRACTURED,0.031498,0.968502
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\IMG0000249.jpg,NOT FRACTURED,NOT FRACTURED,0.003684,0.996316
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\IMG0000505.jpg,NOT FRACTURED,NOT FRACTURED,0.163080,0.836920
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\IMG0000507.jpg,NOT FRACTURED,NOT FRACTURED,0.022534,0.977466
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\IMG0000508.jpg,NOT FRACTURED,NOT FRACTURED,0.003037,0.996963
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\IMG0000517.jpg,NOT FRACTURED,NOT FRACTURED,0.000368,0.999632
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\IMG0000518.jpg,NOT FRACTURED,NOT FRACTURED,0.004446,0.995554
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\IMG0003889.jpg,NOT FRACTURED,NOT FRACTURED,0.002037,0.997963
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\IMG0003895.jpg,NOT FRACTURED,NOT FRACTURED,0.045068,0.954932
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\IMG0003941.jpg,NOT FRACTURED,NOT FRACTURED,0.000379,0.999621
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\IMG0004134.jpg,NOT FRACTURED,NOT FRACTURED,0.086319,0.913681
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\IMG0004143.jpg,NOT FRACTURED,NOT FRACTURED,0.000773,0.999227
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\IMG0004148.jpg,NOT FRACTURED,NOT FRACTURED,0.000823,0.999177
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\IMG0004149.jpg,NOT FRACTURED,NOT FRACTURED,0.001179,0.998821
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\IMG0004178.jpg,NOT FRACTURED,FRACTURED,0.583135,0.583135
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\IMG0004179.jpg,NOT FRACTURED,NOT FRACTURED,0.015202,0.984798
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\IMG0004307.jpg,NOT FRACTURED,NOT FRACTURED,0.067919,0.932081
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\IMG0004308.jpg,NOT FRACTURED,NOT FRACTURED,0.005867,0.994133
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\IMG0004310.jpg,NOT FRACTURED,NOT FRACTURED,0.000303,0.999697
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\IMG0004314.jpg,NOT FRACTURED,NOT FRACTURED,0.001456,0.998544
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\IMG0004341.jpg,NOT FRACTURED,NOT FRACTURED,0.001456,0.998544
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\IMG0004346.jpg,NOT FRACTURED,NOT FRACTURED,0.000303,0.999697
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\IMG0004347.jpg,NOT FRACTURED,NOT FRACTURED,0.005867,0.994133
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\IMG0004371.jpg,NOT FRACTURED,NOT FRACTURED,0.000456,0.999544
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\IMG0004372.jpg,NOT FRACTURED,NOT FRACTURED,0.000294,0.999706
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\IMG0004383.jpg,NOT FRACTURED,NOT FRACTURED,0.000262,0.999738
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\IMG0004388.jpg,NOT FRACTURED,NOT FRACTURED,0.002517,0.997483
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\IMG0004389.jpg,NOT FRACTURED,NOT FRACTURED,0.000990,0.999010

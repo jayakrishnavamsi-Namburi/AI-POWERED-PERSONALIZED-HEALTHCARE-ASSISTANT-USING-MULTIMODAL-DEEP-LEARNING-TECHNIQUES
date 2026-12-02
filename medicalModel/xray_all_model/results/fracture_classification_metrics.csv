@@ -1,0 +1,11 @@
+Metric,Value
+Accuracy,0.9881422924901185
+Precision,0.9915254237288136
+Recall,0.9831932773109243
+F1-Score,0.9873417721518988
+Error Rate,0.011857707509881465
+True Positive,234.0
+True Negative,266.0
+False Positive,2.0
+False Negative,4.0
+Total Test Images,506.0

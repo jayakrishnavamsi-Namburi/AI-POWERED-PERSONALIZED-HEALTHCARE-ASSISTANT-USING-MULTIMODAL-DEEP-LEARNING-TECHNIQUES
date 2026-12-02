@@ -1,0 +1,27 @@
+{
+    "model": "ResNet50",
+    "version": "FracAtlas Model 2-v3",
+    "dataset": "FracAtlas",
+    "image_size": 320,
+    "batch_size": 16,
+    "best_epoch": 13,
+    "validation_best_f1": 0.6481481481481481,
+    "validation_threshold": 0.4999999999999998,
+    "test_accuracy": 0.8796747967479674,
+    "test_precision": 0.6548672566371682,
+    "test_recall": 0.6788990825688074,
+    "test_f1": 0.6666666666666666,
+    "test_roc_auc": 0.8923196866954347,
+    "test_pr_auc": 0.7434073587710548,
+    "confusion_matrix": [
+        [
+            467,
+            39
+        ],
+        [
+            35,
+            74
+        ]
+    ],
+    "model_path": "models\\fracture_fracatlas_resnet50_v3_best.pth"
+}

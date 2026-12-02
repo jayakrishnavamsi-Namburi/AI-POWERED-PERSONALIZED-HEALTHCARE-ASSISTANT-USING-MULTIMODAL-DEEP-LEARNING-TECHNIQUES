@@ -1,0 +1,18 @@
+{
+    "model": "EfficientNetB0",
+    "test_images": 1600,
+    "roc_auc": {
+        "glioma": 0.9588625000000001,
+        "meningioma": 0.9809708333333333,
+        "notumor": 0.99839375,
+        "pituitary": 0.9996625
+    },
+    "macro_auc": 0.9848296875,
+    "average_precision": {
+        "glioma": 0.9352488367917333,
+        "meningioma": 0.934476914584953,
+        "notumor": 0.9946816318506365,
+        "pituitary": 0.9989902189802673
+    },
+    "macro_average_precision": 0.9658494005518975
+}

@@ -1,0 +1,612 @@
+image_id,image_path,body_part,hand,leg,hip,shoulder,mixed,fractured,fracture_count,frontal,lateral,oblique,boxes,fracture_probability,prediction_050,actual
+IMG0003130.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0003130.jpg,leg,0,1,0,0,0,1,1,1,0,0,"[{'label': 'fractured', 'xmin': 170, 'ymin': 118, 'xmax': 190, 'ymax': 152}]",0.624383,1,1
+IMG0000251.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000251.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.0865096,0,0
+IMG0003812.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0003812.jpg,hand,1,0,0,0,0,1,1,1,0,0,"[{'label': 'fractured', 'xmin': 192, 'ymin': 157, 'xmax': 215, 'ymax': 170}]",0.57093775,1,1
+IMG0003450.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003450.jpg,hand,1,0,0,0,0,0,0,0,1,0,[],0.26818112,0,0
+IMG0000114.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000114.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.017530642,0,0
+IMG0001697.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001697.jpg,hip,0,0,1,0,0,0,0,1,0,0,[],0.019098146,0,0
+IMG0002936.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002936.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.096801974,0,0
+IMG0000491.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000491.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.32341418,0,0
+IMG0002983.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002983.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.024855305,0,0
+IMG0001858.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001858.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.034779835,0,0
+IMG0002962.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002962.jpg,hand,1,0,0,0,0,0,0,0,1,0,[],0.23432,0,0
+IMG0000571.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000571.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.19239447,0,0
+IMG0003081.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003081.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.088334285,0,0
+IMG0001995.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001995.jpg,hip,0,0,1,0,0,0,0,1,0,0,[],0.045141194,0,0
+IMG0000302.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000302.jpg,leg,0,1,0,0,0,0,0,1,1,0,[],0.016811527,0,0
+IMG0002196.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002196.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.53590405,1,0
+IMG0001208.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001208.jpg,leg,0,1,0,0,0,0,0,1,1,0,[],0.23894495,0,0
+IMG0003504.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003504.jpg,hand,1,0,0,0,0,0,0,0,1,0,[],0.555987,1,0
+IMG0002495.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0002495.jpg,hand,1,0,0,0,0,1,1,1,0,0,"[{'label': 'fractured', 'xmin': 158, 'ymin': 190, 'xmax': 169, 'ymax': 205}]",0.9515374,1,1
+IMG0003733.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0003733.jpg,hand,1,0,0,0,0,1,1,1,0,0,"[{'label': 'fractured', 'xmin': 171, 'ymin': 133, 'xmax': 182, 'ymax': 152}]",0.58927965,1,1
+IMG0000263.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000263.jpg,hand|shoulder|mixed,1,0,0,1,1,0,0,1,0,0,[],0.39929226,0,0
+IMG0003422.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003422.jpg,hand,1,0,0,0,0,0,0,0,0,1,[],0.055143412,0,0
+IMG0001338.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001338.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.0847353,0,0
+IMG0001582.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001582.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.046807457,0,0
+IMG0001204.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001204.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.072010845,0,0
+IMG0000242.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000242.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.008949248,0,0
+IMG0001984.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001984.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.009434374,0,0
+IMG0000577.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000577.jpg,hand,1,0,0,0,0,0,0,0,1,0,[],0.1604717,0,0
+IMG0003605.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003605.jpg,hand,1,0,0,0,0,0,0,0,1,0,[],0.1476437,0,0
+IMG0001378.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001378.jpg,leg,0,1,0,0,0,0,0,0,1,1,[],0.37164953,0,0
+IMG0002832.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0002832.jpg,hand,1,0,0,0,0,1,1,0,1,0,"[{'label': 'fractured', 'xmin': 185, 'ymin': 160, 'xmax': 200, 'ymax': 199}]",0.8835467,1,1
+IMG0000672.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000672.jpg,hip,0,0,1,0,0,0,0,1,0,0,[],0.0460928,0,0
+IMG0002386.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0002386.jpg,hand,1,0,0,0,0,1,1,1,0,0,"[{'label': 'fractured', 'xmin': 282, 'ymin': 0, 'xmax': 311, 'ymax': 19}]",0.4234123,0,1
+IMG0001328.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001328.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.02726728,0,0
+IMG0003518.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003518.jpg,hand,1,0,0,0,0,0,0,0,1,0,[],0.080771506,0,0
+IMG0001673.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001673.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.020845834,0,0
+IMG0003486.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003486.jpg,hand,1,0,0,0,0,0,0,0,0,1,[],0.1586127,0,0
+IMG0003236.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003236.jpg,shoulder,0,0,0,1,0,0,0,1,0,0,[],0.11600274,0,0
+IMG0001255.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001255.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.031084428,0,0
+IMG0002346.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0002346.jpg,leg,0,1,0,0,0,1,1,0,1,0,"[{'label': 'fractured', 'xmin': 1092, 'ymin': 2182, 'xmax': 1331, 'ymax': 2849}]",0.32398716,0,1
+IMG0003853.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003853.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.20646974,0,0
+IMG0002173.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002173.jpg,leg|hip|mixed,0,1,1,0,1,0,0,1,0,0,[],0.17064624,0,0
+IMG0003772.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003772.jpg,hand|shoulder|mixed,1,0,0,1,1,0,0,1,0,0,[],0.092126004,0,0
+IMG0000773.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000773.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.011765257,0,0
+IMG0001570.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0001570.jpg,hand,1,0,0,0,0,1,1,1,0,0,"[{'label': 'fractured', 'xmin': 223, 'ymin': 213, 'xmax': 250, 'ymax': 249}]",0.9923018,1,1
+IMG0001418.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001418.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.06019427,0,0
+IMG0003461.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003461.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.19933635,0,0
+IMG0001444.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001444.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.04366431,0,0
+IMG0004267.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0004267.jpg,leg,0,1,0,0,0,1,1,0,1,0,"[{'label': 'fractured', 'xmin': 184, 'ymin': 280, 'xmax': 208, 'ymax': 310}]",0.80320585,1,1
+IMG0003674.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003674.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.12815271,0,0
+IMG0001142.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001142.jpg,hip,0,0,1,0,0,0,0,1,0,0,[],0.025989639,0,0
+IMG0002080.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002080.jpg,hip,0,0,1,0,0,0,0,1,0,0,[],0.06707669,0,0
+IMG0000741.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000741.jpg,leg,0,1,0,0,0,0,0,0,0,1,[],0.031870786,0,0
+IMG0002314.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0002314.jpg,hand,1,0,0,0,0,1,1,0,1,0,"[{'label': 'fractured', 'xmin': 701, 'ymin': 1168, 'xmax': 959, 'ymax': 1434}]",0.88408285,1,1
+IMG0001662.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001662.jpg,hand,1,0,0,0,0,0,0,0,1,0,[],0.91396594,1,0
+IMG0002256.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002256.jpg,leg,0,1,0,0,0,0,0,1,1,0,[],0.3145258,0,0
+IMG0003948.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003948.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.045405503,0,0
+IMG0002794.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002794.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.053755738,0,0
+IMG0002327.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0002327.jpg,hand,1,0,0,0,0,1,2,1,0,0,"[{'label': 'fractured', 'xmin': 1222, 'ymin': 1450, 'xmax': 1367, 'ymax': 1599}, {'label': 'fractured', 'xmin': 1336, 'ymin': 1557, 'xmax': 1419, 'ymax': 1642}]",0.8504567,1,1
+IMG0000918.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000918.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.013394096,0,0
+IMG0004347.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0004347.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.021972772,0,0
+IMG0002341.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0002341.jpg,leg|hip|mixed,0,1,1,0,1,1,1,1,0,0,"[{'label': 'fractured', 'xmin': 0, 'ymin': 1251, 'xmax': 397, 'ymax': 1798}]",0.6936698,1,1
+IMG0000782.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000782.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.2073076,0,0
+IMG0001764.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001764.jpg,hip,0,0,1,0,0,0,0,1,0,0,[],0.33716932,0,0
+IMG0001243.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001243.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.007888505,0,0
+IMG0003366.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003366.jpg,leg|hip|mixed,0,1,1,0,1,0,0,1,0,0,[],0.18403734,0,0
+IMG0002141.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002141.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.1202672,0,0
+IMG0000080.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000080.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.58264,1,0
+IMG0003122.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003122.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.06013957,0,0
+IMG0000042.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000042.jpg,leg,0,1,0,0,0,0,0,0,0,1,[],0.32774046,0,0
+IMG0001380.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0001380.jpg,hand,1,0,0,0,0,1,1,1,0,0,"[{'label': 'fractured', 'xmin': 179, 'ymin': 235, 'xmax': 217, 'ymax': 261}]",0.728494,1,1
+IMG0001786.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001786.jpg,hand,1,0,0,0,0,0,0,0,0,1,[],0.051825054,0,0
+IMG0002528.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0002528.jpg,leg,0,1,0,0,0,1,1,1,0,0,"[{'label': 'fractured', 'xmin': 189, 'ymin': 188, 'xmax': 218, 'ymax': 238}]",0.99945945,1,1
+IMG0001182.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001182.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.009053981,0,0
+IMG0003797.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0003797.jpg,leg,0,1,0,0,0,1,1,1,0,0,"[{'label': 'fractured', 'xmin': 209, 'ymin': 207, 'xmax': 236, 'ymax': 237}]",0.06139133,0,1
+IMG0002131.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002131.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.087186575,0,0
+IMG0002303.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0002303.jpg,shoulder,0,0,0,1,0,1,1,1,0,0,"[{'label': 'fractured', 'xmin': 1071, 'ymin': 825, 'xmax': 1303, 'ymax': 1012}]",0.83913887,1,1
+IMG0003005.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003005.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.023689136,0,0
+IMG0000493.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000493.jpg,hip,0,0,1,0,0,0,0,1,0,0,[],0.025171336,0,0
+IMG0003412.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003412.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.13564035,0,0
+IMG0000521.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000521.jpg,hip,0,0,1,0,0,0,0,1,0,0,[],0.010933939,0,0
+IMG0003425.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003425.jpg,leg|hip|mixed,0,1,1,0,1,0,0,1,0,0,[],0.0250773,0,0
+IMG0002698.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002698.jpg,hand|shoulder|mixed,1,0,0,1,1,0,0,1,0,0,[],0.27817914,0,0
+IMG0002562.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0002562.jpg,leg,0,1,0,0,0,1,2,1,1,0,"[{'label': 'fractured', 'xmin': 262, 'ymin': 140, 'xmax': 298, 'ymax': 171}, {'label': 'fractured', 'xmin': 79, 'ymin': 45, 'xmax': 110, 'ymax': 61}]",0.73319614,1,1
+IMG0003884.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003884.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.14823776,0,0
+IMG0000563.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000563.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.08358106,0,0
+IMG0001500.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001500.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.075354494,0,0
+IMG0003961.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003961.jpg,hand,1,0,0,0,0,0,0,0,1,0,[],0.2917509,0,0
+IMG0001312.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001312.jpg,leg,0,1,0,0,0,0,0,0,0,1,[],0.05776598,0,0
+IMG0001494.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0001494.jpg,hand,1,0,0,0,0,1,1,1,0,0,"[{'label': 'fractured', 'xmin': 161, 'ymin': 165, 'xmax': 208, 'ymax': 201}]",0.5325688,1,1
+IMG0000139.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000139.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.28489178,0,0
+IMG0002949.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002949.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.41869727,0,0
+IMG0001637.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001637.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.06034378,0,0
+IMG0002177.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002177.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.36799034,0,0
+IMG0000696.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000696.jpg,hand,1,0,0,0,0,0,0,0,1,0,[],0.19051322,0,0
+IMG0000281.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000281.jpg,leg,0,1,0,0,0,0,0,1,1,0,[],0.12982607,0,0
+IMG0000253.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000253.jpg,hand,1,0,0,0,0,0,0,0,1,0,[],0.08239757,0,0
+IMG0002014.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002014.jpg,hand,1,0,0,0,0,0,0,0,1,0,[],0.7011295,1,0
+IMG0003520.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0003520.jpg,leg,0,1,0,0,0,1,1,0,1,0,"[{'label': 'fractured', 'xmin': 170, 'ymin': 152, 'xmax': 193, 'ymax': 196}]",0.063699946,0,1
+IMG0002363.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0002363.jpg,hand,1,0,0,0,0,1,1,0,1,0,"[{'label': 'fractured', 'xmin': 1166, 'ymin': 870, 'xmax': 1360, 'ymax': 1022}]",0.30393457,0,1
+IMG0002294.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002294.jpg,hand,1,0,0,0,0,0,0,1,1,0,[],0.36290598,0,0
+IMG0001226.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001226.jpg,hand,1,0,0,0,0,0,0,0,1,0,[],0.23889345,0,0
+IMG0003332.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0003332.jpg,leg,0,1,0,0,0,1,1,0,0,1,"[{'label': 'fractured', 'xmin': 164, 'ymin': 247, 'xmax': 187, 'ymax': 263}]",0.9414061,1,1
+IMG0000596.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000596.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.018827897,0,0
+IMG0002924.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002924.jpg,leg,0,1,0,0,0,0,0,0,0,1,[],0.048716623,0,0
+IMG0000029.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000029.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.099613674,0,0
+IMG0000665.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000665.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.04573993,0,0
+IMG0002402.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0002402.jpg,hand,1,0,0,0,0,1,2,1,1,0,"[{'label': 'fractured', 'xmin': 65, 'ymin': 170, 'xmax': 107, 'ymax': 198}, {'label': 'fractured', 'xmin': 255, 'ymin': 183, 'xmax': 288, 'ymax': 210}]",0.4208054,0,1
+IMG0004223.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0004223.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.0634601,0,0
+IMG0002278.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002278.jpg,hip,0,0,1,0,0,0,0,1,0,0,[],0.047402374,0,0
+IMG0000723.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000723.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.04396274,0,0
+IMG0003069.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003069.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.06782526,0,0
+IMG0002181.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0002181.jpg,hand,1,0,0,0,0,1,2,1,0,1,"[{'label': 'fractured', 'xmin': 86, 'ymin': 230, 'xmax': 104, 'ymax': 256}, {'label': 'fractured', 'xmin': 248, 'ymin': 217, 'xmax': 271, 'ymax': 245}]",0.23383372,0,1
+IMG0001352.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001352.jpg,hand,1,0,0,0,0,0,0,0,1,0,[],0.08804406,0,0
+IMG0003524.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0003524.jpg,leg,0,1,0,0,0,1,1,0,1,0,"[{'label': 'fractured', 'xmin': 177, 'ymin': 120, 'xmax': 191, 'ymax': 159}]",0.50446796,1,1
+IMG0002606.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0002606.jpg,hand,1,0,0,0,0,1,1,0,1,0,"[{'label': 'fractured', 'xmin': 180, 'ymin': 136, 'xmax': 203, 'ymax': 160}]",0.980942,1,1
+IMG0000652.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000652.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.027487397,0,0
+IMG0003330.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003330.jpg,hand,1,0,0,0,0,0,0,0,1,0,[],0.13467322,0,0
+IMG0003443.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003443.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.013539433,0,0
+IMG0001475.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001475.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.128717,0,0
+IMG0003424.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003424.jpg,shoulder,0,0,0,1,0,0,0,1,0,0,[],0.17639542,0,0
+IMG0002999.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0002999.jpg,hand,1,0,0,0,0,1,1,0,1,0,"[{'label': 'fractured', 'xmin': 232, 'ymin': 83, 'xmax': 242, 'ymax': 98}]",0.9599885,1,1
+IMG0004044.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0004044.jpg,hand,1,0,0,0,0,1,1,0,1,0,"[{'label': 'fractured', 'xmin': 201, 'ymin': 186, 'xmax': 219, 'ymax': 207}]",0.87797767,1,1
+IMG0001756.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001756.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.2302856,0,0
+IMG0000099.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000099.jpg,hip,0,0,1,0,0,0,0,1,0,0,[],0.04594568,0,0
+IMG0003047.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003047.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.058325812,0,0
+IMG0004389.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0004389.jpg,hip,0,0,1,0,0,0,0,1,0,0,[],0.023148611,0,0
+IMG0000914.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000914.jpg,hand|shoulder|mixed,1,0,0,1,1,0,0,1,1,0,[],0.11433467,0,0
+IMG0003582.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003582.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.14902332,0,0
+IMG0001017.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001017.jpg,leg,0,1,0,0,0,0,0,0,0,1,[],0.08847368,0,0
+IMG0002649.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002649.jpg,hand,1,0,0,0,0,0,0,0,1,0,[],0.27506822,0,0
+IMG0001452.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001452.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.07185332,0,0
+IMG0000276.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000276.jpg,leg,0,1,0,0,0,0,0,1,1,0,[],0.0133020645,0,0
+IMG0002342.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0002342.jpg,leg,0,1,0,0,0,1,1,1,0,0,"[{'label': 'fractured', 'xmin': 943, 'ymin': 2669, 'xmax': 1218, 'ymax': 2879}]",0.45192868,0,1
+IMG0000011.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000011.jpg,hand|shoulder|mixed,1,0,0,1,1,0,0,1,0,0,[],0.84149754,1,0
+IMG0001278.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001278.jpg,hand,1,0,0,0,0,0,0,0,1,0,[],0.49652886,0,0
+IMG0002284.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002284.jpg,hand,1,0,0,0,0,0,0,0,1,0,[],0.6219723,1,0
+IMG0003860.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003860.jpg,hand,1,0,0,0,0,0,0,0,1,0,[],0.3394139,0,0
+IMG0002635.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002635.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.11991619,0,0
+IMG0003466.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0003466.jpg,leg,0,1,0,0,0,1,1,1,0,0,"[{'label': 'fractured', 'xmin': 151, 'ymin': 189, 'xmax': 174, 'ymax': 227}]",0.99792504,1,1
+IMG0001334.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001334.jpg,leg|hip|mixed,0,1,1,0,1,0,0,1,0,0,[],0.16206338,0,0
+IMG0003825.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003825.jpg,hand|shoulder|mixed,1,0,0,1,1,0,0,1,0,0,[],0.065201476,0,0
+IMG0001661.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001661.jpg,leg,0,1,0,0,0,0,0,0,0,1,[],0.041862056,0,0
+IMG0001931.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001931.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.035570264,0,0
+IMG0001660.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001660.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.28954014,0,0
+IMG0002030.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002030.jpg,leg,0,1,0,0,0,0,0,0,0,1,[],0.271981,0,0
+IMG0003213.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0003213.jpg,hand,1,0,0,0,0,1,1,1,0,0,"[{'label': 'fractured', 'xmin': 202, 'ymin': 164, 'xmax': 217, 'ymax': 188}]",0.66481215,1,1
+IMG0003654.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0003654.jpg,hand,1,0,0,0,0,1,1,0,1,0,"[{'label': 'fractured', 'xmin': 167, 'ymin': 182, 'xmax': 200, 'ymax': 204}]",0.99939907,1,1
+IMG0000223.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000223.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.01074262,0,0
+IMG0002491.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0002491.jpg,hand,1,0,0,0,0,1,1,0,1,0,"[{'label': 'fractured', 'xmin': 126, 'ymin': 104, 'xmax': 144, 'ymax': 122}]",0.69289094,1,1
+IMG0003111.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0003111.jpg,hand,1,0,0,0,0,1,1,1,0,0,"[{'label': 'fractured', 'xmin': 177, 'ymin': 146, 'xmax': 209, 'ymax': 212}]",0.82734823,1,1
+IMG0000815.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000815.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.60411304,1,0
+IMG0002729.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002729.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.04223329,0,0
+IMG0002384.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0002384.jpg,leg,0,1,0,0,0,1,2,1,0,0,"[{'label': 'fractured', 'xmin': 49, 'ymin': 307, 'xmax': 88, 'ymax': 338}, {'label': 'fractured', 'xmin': 276, 'ymin': 96, 'xmax': 317, 'ymax': 126}]",0.93198526,1,1
+IMG0001610.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001610.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.4877721,0,0
+IMG0003160.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003160.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.08785358,0,0
+IMG0002113.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002113.jpg,leg,0,1,0,0,0,0,0,0,0,1,[],0.17476612,0,0
+IMG0000384.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000384.jpg,hand,1,0,0,0,0,0,0,0,1,0,[],0.44125667,0,0
+IMG0002561.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0002561.jpg,hand,1,0,0,0,0,1,2,1,1,0,"[{'label': 'fractured', 'xmin': 80, 'ymin': 267, 'xmax': 95, 'ymax': 285}, {'label': 'fractured', 'xmin': 258, 'ymin': 239, 'xmax': 272, 'ymax': 255}]",0.96345115,1,1
+IMG0003625.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0003625.jpg,leg,0,1,0,0,0,1,1,0,0,1,"[{'label': 'fractured', 'xmin': 207, 'ymin': 262, 'xmax': 227, 'ymax': 294}]",0.13623519,0,1
+IMG0002251.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002251.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.3431701,0,0
+IMG0000097.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000097.jpg,hip,0,0,1,0,0,0,0,1,0,0,[],0.029806087,0,0
+IMG0001587.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001587.jpg,hand,1,0,0,0,0,0,0,0,1,0,[],0.1197744,0,0
+IMG0000289.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000289.jpg,hand,1,0,0,0,0,0,0,1,1,0,[],0.22656345,0,0
+IMG0000519.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000519.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.15753514,0,0
+IMG0003623.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003623.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.5144349,1,0
+IMG0002126.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0002126.jpg,hand,1,0,0,0,0,1,1,1,0,0,"[{'label': 'fractured', 'xmin': 171, 'ymin': 150, 'xmax': 211, 'ymax': 172}]",0.2735165,0,1
+IMG0003547.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003547.jpg,leg|hip|mixed,0,1,1,0,1,0,0,1,0,0,[],0.44737428,0,0
+IMG0004138.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0004138.jpg,hand|shoulder|mixed,1,0,0,1,1,0,0,1,0,0,[],0.43117306,0,0
+IMG0003297.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0003297.jpg,leg,0,1,0,0,0,1,1,1,0,0,"[{'label': 'fractured', 'xmin': 217, 'ymin': 272, 'xmax': 245, 'ymax': 287}]",0.30964205,0,1
+IMG0001111.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001111.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.009349679,0,0
+IMG0003181.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003181.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.13513951,0,0
+IMG0002469.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0002469.jpg,hand,1,0,0,0,0,1,1,0,1,0,"[{'label': 'fractured', 'xmin': 256, 'ymin': 148, 'xmax': 291, 'ymax': 174}]",0.78478473,1,1
+IMG0001611.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001611.jpg,hand,1,0,0,0,0,0,0,0,1,0,[],0.22104052,0,0
+IMG0000475.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000475.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.082940474,0,0
+IMG0002111.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002111.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.029828172,0,0
+IMG0000863.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000863.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.31566316,0,0
+IMG0003681.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003681.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.03960025,0,0
+IMG0002055.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002055.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.031206364,0,0
+IMG0000431.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000431.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.06880345,0,0
+IMG0002236.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002236.jpg,shoulder,0,0,0,1,0,0,0,1,0,0,[],0.1648404,0,0
+IMG0002691.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002691.jpg,leg,0,1,0,0,0,0,0,0,0,1,[],0.21015678,0,0
+IMG0002151.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002151.jpg,hand,1,0,0,0,0,0,0,0,1,0,[],0.08788118,0,0
+IMG0001481.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001481.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.020835174,0,0
+IMG0003538.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003538.jpg,hand,1,0,0,0,0,0,0,0,1,0,[],0.28599194,0,0
+IMG0002377.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0002377.jpg,hand,1,0,0,0,0,1,1,0,1,0,"[{'label': 'fractured', 'xmin': 1386, 'ymin': 1348, 'xmax': 1450, 'ymax': 1426}]",0.82349527,1,1
+IMG0003599.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003599.jpg,hand|shoulder|mixed,1,0,0,1,1,0,0,1,0,0,[],0.17863989,0,0
+IMG0002849.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0002849.jpg,hand,1,0,0,0,0,1,1,0,1,0,"[{'label': 'fractured', 'xmin': 174, 'ymin': 214, 'xmax': 203, 'ymax': 236}]",0.74579227,1,1
+IMG0002350.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0002350.jpg,hand,1,0,0,0,0,1,1,0,1,0,"[{'label': 'fractured', 'xmin': 1232, 'ymin': 981, 'xmax': 1457, 'ymax': 1185}]",0.978686,1,1
+IMG0001051.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001051.jpg,hip,0,0,1,0,0,0,0,1,0,0,[],0.039859008,0,0
+IMG0001918.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001918.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.29803336,0,0
+IMG0002815.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002815.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.027878925,0,0
+IMG0002938.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002938.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.25833473,0,0
+IMG0001285.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001285.jpg,hand|shoulder|mixed,1,0,0,1,1,0,0,1,0,0,[],0.15698877,0,0
+IMG0002947.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002947.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.61436975,1,0
+IMG0001293.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001293.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.0763772,0,0
+IMG0003057.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003057.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.0419764,0,0
+IMG0002676.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002676.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.05389529,0,0
+IMG0003845.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003845.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.1931532,0,0
+IMG0002835.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002835.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.050969828,0,0
+IMG0002262.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002262.jpg,leg,0,1,0,0,0,0,0,1,1,0,[],0.08750549,0,0
+IMG0002257.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002257.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.30163005,0,0
+IMG0002840.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0002840.jpg,leg,0,1,0,0,0,1,1,0,0,1,"[{'label': 'fractured', 'xmin': 219, 'ymin': 183, 'xmax': 228, 'ymax': 201}]",0.15676337,0,1
+IMG0001553.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001553.jpg,hand,1,0,0,0,0,0,0,0,1,0,[],0.30004007,0,0
+IMG0000399.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000399.jpg,hip,0,0,1,0,0,0,0,1,0,0,[],0.007517217,0,0
+IMG0000066.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000066.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.03038399,0,0
+IMG0002870.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002870.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.04067197,0,0
+IMG0001409.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001409.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.12104533,0,0
+IMG0001126.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001126.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.007078891,0,0
+IMG0000969.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000969.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.047261156,0,0
+IMG0000402.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000402.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.56387675,1,0
+IMG0001496.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001496.jpg,hand|shoulder|mixed,1,0,0,1,1,0,0,1,0,0,[],0.044616133,0,0
+IMG0003415.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003415.jpg,hand,1,0,0,0,0,0,0,0,0,1,[],0.09889743,0,0
+IMG0001900.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001900.jpg,hip,0,0,1,0,0,0,0,1,0,0,[],0.0863447,0,0
+IMG0001767.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001767.jpg,leg,0,1,0,0,0,0,0,1,1,0,[],0.0036825219,0,0
+IMG0003805.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003805.jpg,leg,0,1,0,0,0,0,0,0,0,1,[],0.21358293,0,0
+IMG0000963.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000963.jpg,hand|shoulder|mixed,1,0,0,1,1,0,0,1,0,0,[],0.13094738,0,0
+IMG0001695.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001695.jpg,hip,0,0,1,0,0,0,0,1,0,0,[],0.2814774,0,0
+IMG0000765.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000765.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.23518498,0,0
+IMG0002584.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0002584.jpg,hand,1,0,0,0,0,1,1,0,1,0,"[{'label': 'fractured', 'xmin': 209, 'ymin': 121, 'xmax': 229, 'ymax': 139}]",0.93078285,1,1
+IMG0003090.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003090.jpg,hand,1,0,0,0,0,0,0,0,0,1,[],0.11248551,0,0
+IMG0002748.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002748.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.052813508,0,0
+IMG0003849.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003849.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.011280897,0,0
+IMG0004227.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0004227.jpg,hand,1,0,0,0,0,0,0,0,1,0,[],0.14922613,0,0
+IMG0003148.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003148.jpg,hand|shoulder|mixed,1,0,0,1,1,0,0,1,0,0,[],0.41598594,0,0
+IMG0001420.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001420.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.02402203,0,0
+IMG0002164.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002164.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.051251452,0,0
+IMG0002241.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002241.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.17242596,0,0
+IMG0001002.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001002.jpg,hand,1,0,0,0,0,0,0,0,1,0,[],0.42223847,0,0
+IMG0002731.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0002731.jpg,leg,0,1,0,0,0,1,1,0,0,1,"[{'label': 'fractured', 'xmin': 224, 'ymin': 204, 'xmax': 241, 'ymax': 235}]",0.04994214,0,1
+IMG0002066.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002066.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.08525525,0,0
+IMG0002330.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0002330.jpg,hand,1,0,0,0,0,1,1,1,0,0,"[{'label': 'fractured', 'xmin': 993, 'ymin': 1131, 'xmax': 1327, 'ymax': 1348}]",0.963223,1,1
+IMG0001574.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001574.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.09640761,0,0
+IMG0003969.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003969.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.079156175,0,0
+IMG0002461.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0002461.jpg,hand|shoulder|mixed,1,0,0,1,1,1,1,1,1,0,"[{'label': 'fractured', 'xmin': 59, 'ymin': 193, 'xmax': 83, 'ymax': 226}]",0.5413765,1,1
+IMG0001340.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001340.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.30448607,0,0
+IMG0000725.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000725.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.17628594,0,0
+IMG0000040.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000040.jpg,shoulder,0,0,0,1,0,0,0,1,0,0,[],0.5576654,1,0
+IMG0000890.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000890.jpg,hand|shoulder|mixed,1,0,0,1,1,0,0,1,0,0,[],0.21590792,0,0
+IMG0000269.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000269.jpg,leg,0,1,0,0,0,0,0,0,1,1,[],0.07379511,0,0
+IMG0002768.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0002768.jpg,leg|hip|mixed,0,1,1,0,1,1,1,1,0,0,"[{'label': 'fractured', 'xmin': 193, 'ymin': 117, 'xmax': 289, 'ymax': 228}]",0.82612914,1,1
+IMG0001993.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001993.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.10568051,0,0
+IMG0002423.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0002423.jpg,hand,1,0,0,0,0,1,1,1,0,0,"[{'label': 'fractured', 'xmin': 129, 'ymin': 136, 'xmax': 165, 'ymax': 173}]",0.02304349,0,1
+IMG0004130.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0004130.jpg,hand,1,0,0,0,0,0,0,0,1,0,[],0.28012085,0,0
+IMG0003715.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003715.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.016795535,0,0
+IMG0003300.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003300.jpg,leg,0,1,0,0,0,0,0,0,0,1,[],0.12661873,0,0
+IMG0001091.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001091.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.01781213,0,0
+IMG0003064.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003064.jpg,hand,1,0,0,0,0,0,0,0,1,0,[],0.38162866,0,0
+IMG0003843.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0003843.jpg,leg,0,1,0,0,0,1,1,1,0,0,"[{'label': 'fractured', 'xmin': 189, 'ymin': 219, 'xmax': 220, 'ymax': 292}]",0.999292,1,1
+IMG0003560.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003560.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.35163915,0,0
+IMG0003454.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003454.jpg,hand|shoulder|mixed,1,0,0,1,1,0,0,1,0,0,[],0.068133,0,0
+IMG0000936.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000936.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.05320746,0,0
+IMG0002050.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002050.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.0594041,0,0
+IMG0000727.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000727.jpg,hip,0,0,1,0,0,0,0,1,0,0,[],0.4061259,0,0
+IMG0001305.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001305.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.01284877,0,0
+IMG0003603.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003603.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.03335895,0,0
+IMG0001985.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001985.jpg,hand|shoulder|mixed,1,0,0,1,1,0,0,1,0,0,[],0.2931247,0,0
+IMG0000360.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000360.jpg,hand,1,0,0,0,0,0,0,0,0,1,[],0.0877832,0,0
+IMG0003755.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003755.jpg,hand|shoulder|mixed,1,0,0,1,1,0,0,1,0,0,[],0.3518806,0,0
+IMG0000783.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000783.jpg,hand,1,0,0,0,0,0,0,0,1,0,[],0.094162084,0,0
+IMG0003706.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003706.jpg,hand,1,0,0,0,0,0,0,0,1,0,[],0.458691,0,0
+IMG0002556.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0002556.jpg,leg|hip|mixed,0,1,1,0,1,1,1,1,0,0,"[{'label': 'fractured', 'xmin': 251, 'ymin': 253, 'xmax': 284, 'ymax': 278}]",0.89552075,1,1
+IMG0002632.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002632.jpg,hand|shoulder|mixed,1,0,0,1,1,0,0,1,0,0,[],0.047814596,0,0
+IMG0002713.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002713.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.010217133,0,0
+IMG0002609.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0002609.jpg,hand,1,0,0,0,0,1,2,1,0,0,"[{'label': 'fractured', 'xmin': 230, 'ymin': 113, 'xmax': 247, 'ymax': 166}, {'label': 'fractured', 'xmin': 243, 'ymin': 125, 'xmax': 270, 'ymax': 168}]",0.75947994,1,1
+IMG0000074.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000074.jpg,leg,0,1,0,0,0,0,0,0,0,1,[],0.054977536,0,0
+IMG0003585.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003585.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.09917128,0,0
+IMG0002638.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002638.jpg,leg,0,1,0,0,0,0,0,0,0,1,[],0.08485249,0,0
+IMG0001826.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001826.jpg,hip,0,0,1,0,0,0,0,1,0,0,[],0.008679521,0,0
+IMG0000247.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000247.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.17989084,0,0
+IMG0000704.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000704.jpg,leg,0,1,0,0,0,0,0,0,0,1,[],0.13040821,0,0
+IMG0004109.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0004109.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.06924143,0,0
+IMG0000569.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000569.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.11513281,0,0
+IMG0002536.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0002536.jpg,leg|hip|mixed,0,1,1,0,1,1,1,0,0,1,"[{'label': 'fractured', 'xmin': 225, 'ymin': 198, 'xmax': 242, 'ymax': 323}]",0.63388824,1,1
+IMG0000125.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000125.jpg,leg|hip|mixed,0,1,1,0,1,0,0,1,0,0,[],0.29589072,0,0
+IMG0000550.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000550.jpg,hip,0,0,1,0,0,0,0,1,0,0,[],0.042818718,0,0
+IMG0000415.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000415.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.038618613,0,0
+IMG0001438.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001438.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.04121399,0,0
+IMG0002569.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0002569.jpg,hand,1,0,0,0,0,1,2,0,1,0,"[{'label': 'fractured', 'xmin': 255, 'ymin': 207, 'xmax': 279, 'ymax': 221}, {'label': 'fractured', 'xmin': 99, 'ymin': 216, 'xmax': 115, 'ymax': 231}]",0.9993913,1,1
+IMG0004150.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0004150.jpg,leg,0,1,0,0,0,1,1,0,1,0,"[{'label': 'fractured', 'xmin': 196, 'ymin': 202, 'xmax': 213, 'ymax': 236}]",0.8551662,1,1
+IMG0000045.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000045.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.15370837,0,0
+IMG0001705.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001705.jpg,hand,1,0,0,0,0,0,0,0,1,0,[],0.5007405,1,0
+IMG0003683.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003683.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.39731526,0,0
+IMG0002492.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0002492.jpg,hand,1,0,0,0,0,1,1,0,1,0,"[{'label': 'fractured', 'xmin': 247, 'ymin': 193, 'xmax': 264, 'ymax': 225}]",0.80625874,1,1
+IMG0002587.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0002587.jpg,leg,0,1,0,0,0,1,2,1,1,0,"[{'label': 'fractured', 'xmin': 115, 'ymin': 89, 'xmax': 129, 'ymax': 118}, {'label': 'fractured', 'xmin': 296, 'ymin': 312, 'xmax': 313, 'ymax': 336}]",0.041151043,0,1
+IMG0001928.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001928.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.13793318,0,0
+IMG0000791.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000791.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.15452777,0,0
+IMG0000599.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0000599.jpg,hand,1,0,0,0,0,1,1,1,0,0,"[{'label': 'fractured', 'xmin': 281, 'ymin': 139, 'xmax': 315, 'ymax': 170}]",0.89564466,1,1
+IMG0002005.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002005.jpg,shoulder,0,0,0,1,0,0,0,1,0,0,[],0.096934214,0,0
+IMG0002991.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002991.jpg,leg|hip|mixed,0,1,1,0,1,0,0,1,0,0,[],0.24569917,0,0
+IMG0003855.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003855.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.112077735,0,0
+IMG0001302.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001302.jpg,hand,1,0,0,0,0,0,0,0,0,1,[],0.007794135,0,0
+IMG0003937.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003937.jpg,hand|shoulder|mixed,1,0,0,1,1,0,0,1,0,0,[],0.1569372,0,0
+IMG0002643.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002643.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.12164046,0,0
+IMG0002437.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0002437.jpg,leg,0,1,0,0,0,1,1,1,0,0,"[{'label': 'fractured', 'xmin': 158, 'ymin': 223, 'xmax': 172, 'ymax': 268}]",0.017023608,0,1
+IMG0002010.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002010.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.7340251,1,0
+IMG0000050.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000050.jpg,hand,1,0,0,0,0,0,0,0,1,0,[],0.13956304,0,0
+IMG0001763.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0001763.jpg,hand,1,0,0,0,0,1,1,0,1,0,"[{'label': 'fractured', 'xmin': 229, 'ymin': 261, 'xmax': 250, 'ymax': 285}]",0.6093333,1,1
+IMG0003389.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003389.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.058935124,0,0
+IMG0003893.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0003893.jpg,leg|hip|mixed,0,1,1,0,1,1,1,1,0,0,"[{'label': 'fractured', 'xmin': 106, 'ymin': 167, 'xmax': 150, 'ymax': 216}]",0.8871044,1,1
+IMG0000705.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000705.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.028548867,0,0
+IMG0001920.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001920.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.07581595,0,0
+IMG0000919.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000919.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.041848663,0,0
+IMG0000212.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000212.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.016404618,0,0
+IMG0003991.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003991.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.6289677,1,0
+IMG0003596.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003596.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.35739943,0,0
+IMG0001247.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001247.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.38463777,0,0
+IMG0000157.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000157.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.6695956,1,0
+IMG0003009.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003009.jpg,leg,0,1,0,0,0,0,0,0,0,1,[],0.06450917,0,0
+IMG0002845.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002845.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.05155157,0,0
+IMG0000286.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000286.jpg,leg,0,1,0,0,0,0,0,1,1,0,[],0.035899613,0,0
+IMG0002620.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0002620.jpg,shoulder,0,0,0,1,0,1,1,1,0,0,"[{'label': 'fractured', 'xmin': 164, 'ymin': 91, 'xmax': 195, 'ymax': 127}]",0.34282732,0,1
+IMG0002667.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002667.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.32123917,0,0
+IMG0001545.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001545.jpg,hand,1,0,0,0,0,0,0,0,1,0,[],0.0844325,0,0
+IMG0003757.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003757.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.02642671,0,0
+IMG0000120.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000120.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.02348933,0,0
+IMG0000148.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000148.jpg,hand|shoulder|mixed,1,0,0,1,1,0,0,1,1,0,[],0.88497436,1,0
+IMG0003139.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003139.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.06494184,0,0
+IMG0000149.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000149.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.00442144,0,0
+IMG0000825.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000825.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.066236675,0,0
+IMG0002723.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002723.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.017010486,0,0
+IMG0003325.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003325.jpg,hand|shoulder|mixed,1,0,0,1,1,0,0,1,0,0,[],0.7722172,1,0
+IMG0000833.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000833.jpg,hand,1,0,0,0,0,0,0,0,0,1,[],0.025764557,0,0
+IMG0002550.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0002550.jpg,hip,0,0,1,0,0,1,1,1,0,0,"[{'label': 'fractured', 'xmin': 91, 'ymin': 45, 'xmax': 146, 'ymax': 117}]",0.08682605,0,1
+IMG0002216.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002216.jpg,hand|shoulder|mixed,1,0,0,1,1,0,0,1,0,0,[],0.18425518,0,0
+IMG0003459.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0003459.jpg,leg,0,1,0,0,0,1,1,0,1,0,"[{'label': 'fractured', 'xmin': 152, 'ymin': 133, 'xmax': 198, 'ymax': 225}]",0.6378199,1,1
+IMG0001259.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001259.jpg,hand,1,0,0,0,0,0,0,1,1,0,[],0.3045956,0,0
+IMG0000542.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000542.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.01854022,0,0
+IMG0001482.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001482.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.072790295,0,0
+IMG0000416.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000416.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.39181218,0,0
+IMG0000516.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000516.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.021236105,0,0
+IMG0003110.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003110.jpg,hand,1,0,0,0,0,0,0,0,1,0,[],0.1614479,0,0
+IMG0001906.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001906.jpg,hand|shoulder|mixed,1,0,0,1,1,0,0,1,0,0,[],0.13209602,0,0
+IMG0002743.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002743.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.56064886,1,0
+IMG0000088.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000088.jpg,hand,1,0,0,0,0,0,0,1,1,0,[],0.7179149,1,0
+IMG0003600.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003600.jpg,hand|shoulder|mixed,1,0,0,1,1,0,0,1,0,0,[],0.2660128,0,0
+IMG0000719.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000719.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.38363153,0,0
+IMG0002451.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0002451.jpg,leg,0,1,0,0,0,1,1,1,0,0,"[{'label': 'fractured', 'xmin': 212, 'ymin': 201, 'xmax': 222, 'ymax': 245}]",0.5012936,1,1
+IMG0003983.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003983.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.08650602,0,0
+IMG0002546.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0002546.jpg,hand|shoulder|mixed,1,0,0,1,1,1,1,1,0,0,"[{'label': 'fractured', 'xmin': 80, 'ymin': 319, 'xmax': 96, 'ymax': 348}]",0.76401645,1,1
+IMG0001750.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001750.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.045866296,0,0
+IMG0000688.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000688.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.022585984,0,0
+IMG0001591.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001591.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.12894672,0,0
+IMG0002770.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002770.jpg,leg,0,1,0,0,0,0,0,0,0,1,[],0.060719628,0,0
+IMG0002502.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0002502.jpg,hand,1,0,0,0,0,1,1,0,1,0,"[{'label': 'fractured', 'xmin': 98, 'ymin': 137, 'xmax': 116, 'ymax': 160}]",0.18595034,0,1
+IMG0000083.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000083.jpg,leg,0,1,0,0,0,0,0,0,0,1,[],0.04096827,0,0
+IMG0003337.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003337.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.119567625,0,0
+IMG0001463.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001463.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.11501562,0,0
+IMG0001576.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001576.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.07667879,0,0
+IMG0000363.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000363.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.14335053,0,0
+IMG0001297.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001297.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.03295868,0,0
+IMG0000823.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000823.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.09059005,0,0
+IMG0002850.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002850.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.015423894,0,0
+IMG0001160.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001160.jpg,hip,0,0,1,0,0,0,0,1,0,0,[],0.009429432,0,0
+IMG0000423.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000423.jpg,hand,1,0,0,0,0,0,0,0,1,0,[],0.4377207,0,0
+IMG0000038.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000038.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.16251937,0,0
+IMG0003301.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0003301.jpg,hand,1,0,0,0,0,1,1,1,0,0,"[{'label': 'fractured', 'xmin': 215, 'ymin': 129, 'xmax': 227, 'ymax': 151}]",0.39223358,0,1
+IMG0000997.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000997.jpg,leg,0,1,0,0,0,0,0,0,0,1,[],0.13636106,0,0
+IMG0003272.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003272.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.023707652,0,0
+IMG0001734.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001734.jpg,shoulder,0,0,0,1,0,0,0,1,0,0,[],0.08332284,0,0
+IMG0000545.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000545.jpg,hip,0,0,1,0,0,0,0,1,0,0,[],0.27529252,0,0
+IMG0002056.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002056.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.04257096,0,0
+IMG0004070.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0004070.jpg,hand,1,0,0,0,0,0,0,0,1,0,[],0.263376,0,0
+IMG0000306.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000306.jpg,leg,0,1,0,0,0,0,0,1,1,0,[],0.07734217,0,0
+IMG0003480.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003480.jpg,hand,1,0,0,0,0,0,0,0,1,0,[],0.5704896,1,0
+IMG0002219.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002219.jpg,hand,1,0,0,0,0,0,0,1,1,0,[],0.5658311,1,0
+IMG0003818.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003818.jpg,hand|shoulder|mixed,1,0,0,1,1,0,0,1,0,0,[],0.15644671,0,0
+IMG0002658.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002658.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.043273196,0,0
+IMG0001436.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001436.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.09058166,0,0
+IMG0003306.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003306.jpg,leg,0,1,0,0,0,0,0,0,0,1,[],0.09165233,0,0
+IMG0003004.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003004.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.1873614,0,0
+IMG0000952.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000952.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.067214295,0,0
+IMG0003467.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0003467.jpg,leg,0,1,0,0,0,1,1,0,1,0,"[{'label': 'fractured', 'xmin': 180, 'ymin': 141, 'xmax': 203, 'ymax': 181}]",0.9998703,1,1
+IMG0001812.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001812.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.045399096,0,0
+IMG0000987.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000987.jpg,leg,0,1,0,0,0,0,0,0,0,1,[],0.09702273,0,0
+IMG0001242.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001242.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.019496387,0,0
+IMG0002361.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0002361.jpg,hand,1,0,0,0,0,1,1,1,0,0,"[{'label': 'fractured', 'xmin': 1234, 'ymin': 754, 'xmax': 1435, 'ymax': 849}]",0.5461968,1,1
+IMG0000411.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000411.jpg,leg,0,1,0,0,0,0,0,1,1,0,[],0.0026555639,0,0
+IMG0002661.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002661.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.03252717,0,0
+IMG0001540.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001540.jpg,hand|shoulder|mixed,1,0,0,1,1,0,0,1,0,0,[],0.25549346,0,0
+IMG0000967.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000967.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.031426784,0,0
+IMG0000561.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000561.jpg,hand,1,0,0,0,0,0,0,0,0,1,[],0.010653144,0,0
+IMG0003988.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003988.jpg,leg|hip|mixed,0,1,1,0,1,0,0,1,0,0,[],0.48467636,0,0
+IMG0000003.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000003.jpg,leg,0,1,0,0,0,0,0,0,1,1,[],0.13574624,0,0
+IMG0003503.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003503.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.3685346,0,0
+IMG0001468.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001468.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.05226476,0,0
+IMG0000391.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000391.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.042937726,0,0
+IMG0003231.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003231.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.04919844,0,0
+IMG0000081.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000081.jpg,hand,1,0,0,0,0,0,0,1,1,0,[],0.8703951,1,0
+IMG0001976.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001976.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.25101104,0,0
+IMG0001508.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001508.jpg,leg,0,1,0,0,0,0,0,1,1,0,[],0.0010819127,0,0
+IMG0001672.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001672.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.045687687,0,0
+IMG0000993.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000993.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.07437877,0,0
+IMG0002071.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002071.jpg,hip,0,0,1,0,0,0,0,1,0,0,[],0.09641243,0,0
+IMG0003614.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003614.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.033321515,0,0
+IMG0001344.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001344.jpg,hand,1,0,0,0,0,0,0,0,1,0,[],0.14935058,0,0
+IMG0000582.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000582.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.46409613,0,0
+IMG0002683.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002683.jpg,hand,1,0,0,0,0,0,0,0,1,0,[],0.4827438,0,0
+IMG0002517.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0002517.jpg,hand,1,0,0,0,0,1,1,0,1,0,"[{'label': 'fractured', 'xmin': 92, 'ymin': 136, 'xmax': 120, 'ymax': 172}]",0.19823408,0,1
+IMG0000072.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000072.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.06252816,0,0
+IMG0002913.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002913.jpg,hand|shoulder|mixed,1,0,0,1,1,0,0,1,1,0,[],0.6715183,1,0
+IMG0000787.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000787.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.037413016,0,0
+IMG0003123.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003123.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.08128824,0,0
+IMG0001024.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001024.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.0028315198,0,0
+IMG0001634.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001634.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.035660617,0,0
+IMG0000798.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000798.jpg,leg|hip|mixed,0,1,1,0,1,0,0,1,0,0,[],0.22231618,0,0
+IMG0000422.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000422.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.3609085,0,0
+IMG0001107.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001107.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.01379602,0,0
+IMG0001979.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001979.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.0965762,0,0
+IMG0000362.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000362.jpg,leg,0,1,0,0,0,0,0,0,0,1,[],0.0678848,0,0
+IMG0002102.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002102.jpg,hand,1,0,0,0,0,0,0,0,1,0,[],0.283718,0,0
+IMG0002821.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002821.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.22004166,0,0
+IMG0003718.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003718.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.052543912,0,0
+IMG0000122.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000122.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.18737224,0,0
+IMG0002233.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002233.jpg,leg,0,1,0,0,0,0,0,1,1,0,[],0.07641209,0,0
+IMG0001761.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001761.jpg,leg,0,1,0,0,0,0,0,1,1,0,[],0.1308504,0,0
+IMG0000085.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000085.jpg,leg,0,1,0,0,0,0,0,0,0,1,[],0.041818254,0,0
+IMG0001254.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001254.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.92201614,1,0
+IMG0000186.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000186.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.019547384,0,0
+IMG0002670.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002670.jpg,hand,1,0,0,0,0,0,0,0,0,1,[],0.081382334,0,0
+IMG0000587.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000587.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.29014507,0,0
+IMG0002205.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002205.jpg,hand,1,0,0,0,0,0,0,1,1,0,[],0.11012951,0,0
+IMG0003006.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003006.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.022468874,0,0
+IMG0001791.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001791.jpg,leg,0,1,0,0,0,0,0,0,0,1,[],0.067243375,0,0
+IMG0002038.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002038.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.3576236,0,0
+IMG0002290.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002290.jpg,hand,1,0,0,0,0,0,0,0,0,1,[],0.88226914,1,0
+IMG0000243.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000243.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.074624464,0,0
+IMG0000179.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000179.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.08163633,0,0
+IMG0003471.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003471.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.08265188,0,0
+IMG0000585.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000585.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.048379462,0,0
+IMG0001646.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001646.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.41119242,0,0
+IMG0003929.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003929.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.16181833,0,0
+IMG0000674.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000674.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.06356531,0,0
+IMG0000530.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000530.jpg,hand|shoulder|mixed,1,0,0,1,1,0,0,1,0,0,[],0.11296761,0,0
+IMG0002008.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002008.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.1012094,0,0
+IMG0002013.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002013.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.3567637,0,0
+IMG0003289.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003289.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.01903567,0,0
+IMG0000740.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000740.jpg,leg,0,1,0,0,0,0,0,0,0,1,[],0.101278566,0,0
+IMG0002715.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002715.jpg,hand|shoulder|mixed,1,0,0,1,1,0,0,1,0,0,[],0.096498415,0,0
+IMG0000133.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000133.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.07201661,0,0
+IMG0003364.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003364.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.026887672,0,0
+IMG0003409.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003409.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.03742078,0,0
+IMG0001698.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001698.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.21030094,0,0
+IMG0003105.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003105.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.015949802,0,0
+IMG0001927.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001927.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.058711093,0,0
+IMG0001651.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001651.jpg,hip,0,0,1,0,0,0,0,1,0,0,[],0.031840388,0,0
+IMG0003768.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003768.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.031045113,0,0
+IMG0004174.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0004174.jpg,hand,1,0,0,0,0,0,0,0,1,0,[],0.83616084,1,0
+IMG0003183.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0003183.jpg,leg,0,1,0,0,0,1,1,0,0,1,"[{'label': 'fractured', 'xmin': 130, 'ymin': 175, 'xmax': 189, 'ymax': 327}]",0.6069562,1,1
+IMG0003387.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003387.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.017894931,0,0
+IMG0004179.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0004179.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.27903512,0,0
+IMG0003540.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003540.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.030985087,0,0
+IMG0002112.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002112.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.18606852,0,0
+IMG0000141.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000141.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.12131912,0,0
+IMG0001139.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001139.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.13446057,0,0
+IMG0002530.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0002530.jpg,hand,1,0,0,0,0,1,1,0,0,1,"[{'label': 'fractured', 'xmin': 172, 'ymin': 135, 'xmax': 194, 'ymax': 155}]",0.064510554,0,1
+IMG0002921.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002921.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.08344119,0,0
+IMG0004010.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0004010.jpg,hand,1,0,0,0,0,1,2,0,1,0,"[{'label': 'fractured', 'xmin': 173, 'ymin': 151, 'xmax': 207, 'ymax': 179}, {'label': 'fractured', 'xmin': 201, 'ymin': 157, 'xmax': 222, 'ymax': 180}]",0.51277465,1,1
+IMG0003235.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003235.jpg,shoulder,0,0,0,1,0,0,0,1,0,0,[],0.10898913,0,0
+IMG0003953.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0003953.jpg,hand,1,0,0,0,0,1,1,0,0,1,"[{'label': 'fractured', 'xmin': 238, 'ymin': 195, 'xmax': 252, 'ymax': 224}]",0.8861081,1,1
+IMG0001106.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001106.jpg,hand|shoulder|mixed,1,0,0,1,1,0,0,1,0,0,[],0.17809017,0,0
+IMG0000513.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000513.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.8888488,1,0
+IMG0004108.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0004108.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.05389529,0,0
+IMG0003194.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003194.jpg,leg,0,1,0,0,0,0,0,0,0,1,[],0.10598732,0,0
+IMG0002180.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0002180.jpg,hip,0,0,1,0,0,1,1,1,0,0,"[{'label': 'fractured', 'xmin': 22, 'ymin': 189, 'xmax': 90, 'ymax': 268}]",0.4476331,0,1
+IMG0001970.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0001970.jpg,hand,1,0,0,0,0,1,1,1,0,0,"[{'label': 'fractured', 'xmin': 205, 'ymin': 165, 'xmax': 213, 'ymax': 215}]",0.9973133,1,1
+IMG0001933.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0001933.jpg,hand,1,0,0,0,0,1,1,1,0,0,"[{'label': 'fractured', 'xmin': 183, 'ymin': 181, 'xmax': 211, 'ymax': 201}]",0.6268578,1,1
+IMG0003205.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003205.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.024353608,0,0
+IMG0002747.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002747.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.027168512,0,0
+IMG0003314.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003314.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.1922051,0,0
+IMG0001819.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001819.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.27573386,0,0
+IMG0001692.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001692.jpg,leg,0,1,0,0,0,0,0,0,0,1,[],0.066675104,0,0
+IMG0002253.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002253.jpg,leg,0,1,0,0,0,0,0,1,1,0,[],0.0041593416,0,0
+IMG0000439.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000439.jpg,hand|shoulder|mixed,1,0,0,1,1,0,0,1,0,0,[],0.2574381,0,0
+IMG0002541.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0002541.jpg,leg|hip|mixed,0,1,1,0,1,1,1,1,0,0,"[{'label': 'fractured', 'xmin': 76, 'ymin': 138, 'xmax': 118, 'ymax': 181}]",0.78631306,1,1
+IMG0002376.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0002376.jpg,hand,1,0,0,0,0,1,1,0,1,0,"[{'label': 'fractured', 'xmin': 1353, 'ymin': 1344, 'xmax': 1421, 'ymax': 1433}]",0.7526559,1,1
+IMG0001783.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001783.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.018898537,0,0
+IMG0000774.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000774.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.0029609348,0,0
+IMG0003536.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003536.jpg,leg,0,1,0,0,0,0,0,0,0,1,[],0.068022944,0,0
+IMG0002754.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002754.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.036282785,0,0
+IMG0002200.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002200.jpg,leg,0,1,0,0,0,0,0,1,1,0,[],0.2541096,0,0
+IMG0003570.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003570.jpg,hand|shoulder|mixed,1,0,0,1,1,0,0,1,0,0,[],0.08459804,0,0
+IMG0000940.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000940.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.042346727,0,0
+IMG0003147.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0003147.jpg,leg,0,1,0,0,0,1,1,0,1,0,"[{'label': 'fractured', 'xmin': 182, 'ymin': 225, 'xmax': 217, 'ymax': 278}]",0.4045084,0,1
+IMG0000096.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000096.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.033009134,0,0
+IMG0000644.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000644.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.16681315,0,0
+IMG0002150.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002150.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.65128684,1,0
+IMG0003062.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003062.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.091997266,0,0
+IMG0001607.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001607.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.08105583,0,0
+IMG0002229.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002229.jpg,leg,0,1,0,0,0,0,0,1,1,0,[],0.047351737,0,0
+IMG0001748.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001748.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.044137854,0,0
+IMG0000326.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000326.jpg,leg,0,1,0,0,0,0,0,0,0,1,[],0.016825546,0,0
+IMG0003388.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003388.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.08202282,0,0
+IMG0001964.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0001964.jpg,hand|shoulder|mixed,1,0,0,1,1,1,1,1,0,0,"[{'label': 'fractured', 'xmin': 182, 'ymin': 83, 'xmax': 239, 'ymax': 127}]",0.46869832,0,1
+IMG0001374.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001374.jpg,hand|shoulder|mixed,1,0,0,1,1,0,0,1,1,0,[],0.15080285,0,0
+IMG0001143.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001143.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.048577975,0,0
+IMG0002659.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002659.jpg,hand,1,0,0,0,0,0,0,0,1,0,[],0.045263067,0,0
+IMG0001838.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001838.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.03616048,0,0
+IMG0003164.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0003164.jpg,hand,1,0,0,0,0,1,1,1,0,0,"[{'label': 'fractured', 'xmin': 183, 'ymin': 160, 'xmax': 206, 'ymax': 176}]",0.32782528,0,1
+IMG0001342.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001342.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.52306837,1,0
+IMG0004260.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0004260.jpg,hand,1,0,0,0,0,0,0,0,0,1,[],0.053612657,0,0
+IMG0000892.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000892.jpg,hand,1,0,0,0,0,0,0,0,0,1,[],0.05341431,0,0
+IMG0003363.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003363.jpg,leg|hip|mixed,0,1,1,0,1,0,0,1,0,0,[],0.23559125,0,0
+IMG0000118.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000118.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.014552159,0,0
+IMG0002064.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002064.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.76590526,1,0
+IMG0003299.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003299.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.11440822,0,0
+IMG0000058.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0000058.jpg,hand|shoulder|mixed,1,0,0,1,1,1,1,1,0,0,"[{'label': 'fractured', 'xmin': 1189, 'ymin': 1349, 'xmax': 1285, 'ymax': 1511}]",0.8569042,1,1
+IMG0000386.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000386.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.1726723,0,0
+IMG0003120.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003120.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.19708206,0,0
+IMG0002426.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0002426.jpg,leg,0,1,0,0,0,1,1,1,0,0,"[{'label': 'fractured', 'xmin': 226, 'ymin': 171, 'xmax': 243, 'ymax': 188}]",0.58048487,1,1
+IMG0002115.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002115.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.027217323,0,0
+IMG0004310.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0004310.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.111762024,0,0
+IMG0002411.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0002411.jpg,hand,1,0,0,0,0,1,2,1,1,0,"[{'label': 'fractured', 'xmin': 47, 'ymin': 211, 'xmax': 81, 'ymax': 242}, {'label': 'fractured', 'xmin': 274, 'ymin': 212, 'xmax': 312, 'ymax': 242}]",0.39154103,0,1
+IMG0002390.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0002390.jpg,leg,0,1,0,0,0,1,1,1,0,0,"[{'label': 'fractured', 'xmin': 186, 'ymin': 159, 'xmax': 268, 'ymax': 240}]",0.8013531,1,1
+IMG0004286.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0004286.jpg,hand|shoulder|mixed,1,0,0,1,1,0,0,1,0,0,[],0.38362855,0,0
+IMG0003662.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003662.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.1962053,0,0
+IMG0002544.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0002544.jpg,hip,0,0,1,0,0,1,1,1,0,0,"[{'label': 'fractured', 'xmin': 154, 'ymin': 242, 'xmax': 199, 'ymax': 289}]",0.67964596,1,1
+IMG0001400.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001400.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.12540545,0,0
+IMG0004189.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0004189.jpg,hand,1,0,0,0,0,0,0,0,1,0,[],0.48517114,0,0
+IMG0001528.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001528.jpg,hand|shoulder|mixed,1,0,0,1,1,0,0,1,0,0,[],0.724837,1,0
+IMG0000068.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000068.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.009241806,0,0
+IMG0000718.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000718.jpg,leg|hip|mixed,0,1,1,0,1,0,0,1,1,0,[],0.57981414,1,0
+IMG0001040.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001040.jpg,hand|shoulder|mixed,1,0,0,1,1,0,0,0,1,0,[],0.9152987,1,0
+IMG0000009.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000009.jpg,leg,0,1,0,0,0,0,0,0,0,1,[],0.04074794,0,0
+IMG0000812.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000812.jpg,leg,0,1,0,0,0,0,0,0,0,1,[],0.35943064,0,0
+IMG0000345.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000345.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.008966375,0,0
+IMG0002520.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0002520.jpg,leg,0,1,0,0,0,1,2,1,0,0,"[{'label': 'fractured', 'xmin': 201, 'ymin': 207, 'xmax': 237, 'ymax': 272}, {'label': 'fractured', 'xmin': 227, 'ymin': 176, 'xmax': 254, 'ymax': 209}]",0.9997297,1,1
+IMG0003637.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003637.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.36402708,0,0
+IMG0003168.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003168.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.051296104,0,0
+IMG0001458.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001458.jpg,hip,0,0,1,0,0,0,0,1,0,0,[],0.4385339,0,0
+IMG0003067.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003067.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.36563486,0,0
+IMG0002368.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0002368.jpg,leg,0,1,0,0,0,1,1,1,0,0,"[{'label': 'fractured', 'xmin': 330, 'ymin': 440, 'xmax': 853, 'ymax': 1067}]",0.99171937,1,1
+IMG0004356.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0004356.jpg,hand,1,0,0,0,0,1,1,1,0,0,"[{'label': 'fractured', 'xmin': 223, 'ymin': 76, 'xmax': 257, 'ymax': 110}]",0.22351521,0,1
+IMG0000344.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000344.jpg,hip,0,0,1,0,0,0,0,1,0,0,[],0.6042536,1,0
+IMG0003819.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0003819.jpg,hand|leg|mixed,1,1,0,0,1,1,1,1,0,0,"[{'label': 'fractured', 'xmin': 162, 'ymin': 236, 'xmax': 195, 'ymax': 264}]",0.35457376,0,1
+IMG0001815.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001815.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.013950633,0,0
+IMG0000920.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000920.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.28749752,0,0
+IMG0000005.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000005.jpg,leg,0,1,0,0,0,0,0,0,1,1,[],0.13574624,0,0
+IMG0001256.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001256.jpg,hand,1,0,0,0,0,0,0,0,0,1,[],0.059603892,0,0
+IMG0003620.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0003620.jpg,hand,1,0,0,0,0,1,1,0,1,0,"[{'label': 'fractured', 'xmin': 108, 'ymin': 375, 'xmax': 122, 'ymax': 400}]",0.7567275,1,1
+IMG0000254.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000254.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.024398925,0,0
+IMG0002171.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002171.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.20855792,0,0
+IMG0000784.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000784.jpg,hip,0,0,1,0,0,0,0,1,0,0,[],0.036019202,0,0
+IMG0003492.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003492.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.4613203,0,0
+IMG0000895.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000895.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.015525678,0,0
+IMG0001769.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001769.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.7079559,1,0
+IMG0001230.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001230.jpg,hip,0,0,1,0,0,0,0,1,0,0,[],0.031065922,0,0
+IMG0003780.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003780.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.080096915,0,0
+IMG0002708.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002708.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.009169947,0,0
+IMG0003074.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003074.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.13012557,0,0
+IMG0000556.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000556.jpg,leg,0,1,0,0,0,0,0,0,0,1,[],0.094322965,0,0
+IMG0000763.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0000763.jpg,hand,1,0,0,0,0,1,1,0,1,0,"[{'label': 'fractured', 'xmin': 304, 'ymin': 126, 'xmax': 332, 'ymax': 157}]",0.06751882,0,1
+IMG0003573.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003573.jpg,hand|shoulder|mixed,1,0,0,1,1,0,0,1,0,0,[],0.2674918,0,0
+IMG0002503.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0002503.jpg,hand|shoulder|mixed,1,0,0,1,1,1,1,1,0,0,"[{'label': 'fractured', 'xmin': 107, 'ymin': 282, 'xmax': 136, 'ymax': 325}]",0.24758744,0,1
+IMG0003119.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003119.jpg,leg,0,1,0,0,0,0,0,0,0,1,[],0.20854837,0,0
+IMG0000472.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0000472.jpg,leg,0,1,0,0,0,1,1,0,1,0,"[{'label': 'fractured', 'xmin': 133, 'ymin': 134, 'xmax': 173, 'ymax': 195}]",0.47071487,0,1
+IMG0002910.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002910.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.05776449,0,0
+IMG0003713.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0003713.jpg,hand,1,0,0,0,0,1,1,0,1,0,"[{'label': 'fractured', 'xmin': 156, 'ymin': 253, 'xmax': 170, 'ymax': 266}]",0.72502905,1,1
+IMG0002674.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002674.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.026675165,0,0
+IMG0001679.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001679.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.009316612,0,0
+IMG0000962.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000962.jpg,hip,0,0,1,0,0,0,0,1,0,0,[],0.031128742,0,0
+IMG0001807.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001807.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.03695742,0,0
+IMG0003199.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0003199.jpg,hand,1,0,0,0,0,1,2,1,0,0,"[{'label': 'fractured', 'xmin': 251, 'ymin': 166, 'xmax': 261, 'ymax': 179}, {'label': 'fractured', 'xmin': 261, 'ymin': 173, 'xmax': 270, 'ymax': 186}]",0.24901038,0,1
+IMG0002159.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002159.jpg,hand,1,0,0,0,0,0,0,0,1,0,[],0.48699695,0,0
+IMG0000270.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000270.jpg,hand,1,0,0,0,0,0,0,1,1,0,[],0.8447419,1,0
+IMG0001102.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001102.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.15639316,0,0
+IMG0003311.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0003311.jpg,hand,1,0,0,0,0,1,1,0,0,1,"[{'label': 'fractured', 'xmin': 198, 'ymin': 203, 'xmax': 217, 'ymax': 229}]",0.4377364,0,1
+IMG0001095.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001095.jpg,leg,0,1,0,0,0,0,0,0,0,1,[],0.02715736,0,0
+IMG0003491.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003491.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.51935667,1,0
+IMG0001898.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001898.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.012136069,0,0
+IMG0003346.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003346.jpg,shoulder,0,0,0,1,0,0,0,1,0,0,[],0.06312424,0,0
+IMG0000383.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000383.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.16646972,0,0
+IMG0003731.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003731.jpg,hand|shoulder|mixed,1,0,0,1,1,0,0,1,0,0,[],0.12988023,0,0
+IMG0003457.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003457.jpg,shoulder,0,0,0,1,0,0,0,1,0,0,[],0.18452217,0,0
+IMG0004228.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0004228.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.18196294,0,0
+IMG0000950.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000950.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.0054071564,0,0
+IMG0002263.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002263.jpg,hand,1,0,0,0,0,0,0,1,1,0,[],0.064658046,0,0
+IMG0003250.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003250.jpg,hip,0,0,1,0,0,0,0,1,0,0,[],0.07449424,0,0
+IMG0000988.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000988.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.0515335,0,0
+IMG0000235.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000235.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.11937495,0,0
+IMG0003206.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003206.jpg,leg,0,1,0,0,0,0,0,0,1,0,[],0.118033625,0,0
+IMG0003770.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0003770.jpg,hand,1,0,0,0,0,1,1,1,0,0,"[{'label': 'fractured', 'xmin': 142, 'ymin': 382, 'xmax': 159, 'ymax': 397}]",0.1553396,0,1
+IMG0001431.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001431.jpg,leg,0,1,0,0,0,0,0,0,0,1,[],0.045563605,0,0
+IMG0000447.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000447.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.27645957,0,0
+IMG0000061.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000061.jpg,leg,0,1,0,0,0,0,0,0,0,1,[],0.034481693,0,0
+IMG0003510.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0003510.jpg,hand,1,0,0,0,0,1,1,0,1,0,"[{'label': 'fractured', 'xmin': 204, 'ymin': 224, 'xmax': 226, 'ymax': 235}]",0.52225304,1,1
+IMG0000820.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000820.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.072783664,0,0
+IMG0003543.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003543.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.09328721,0,0
+IMG0000606.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000606.jpg,shoulder,0,0,0,1,0,0,0,1,0,0,[],0.09197709,0,0
+IMG0003758.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003758.jpg,leg,0,1,0,0,0,0,0,0,0,1,[],0.10221635,0,0
+IMG0001140.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001140.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.5145338,1,0
+IMG0000400.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000400.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.3722249,0,0
+IMG0001231.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001231.jpg,hip,0,0,1,0,0,0,0,1,0,0,[],0.087119386,0,0
+IMG0003468.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003468.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.22129406,0,0
+IMG0000478.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000478.jpg,hand,1,0,0,0,0,0,0,0,0,1,[],0.1628285,0,0
+IMG0002761.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002761.jpg,hand,1,0,0,0,0,0,0,1,0,0,[],0.06786993,0,0
+IMG0001733.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001733.jpg,shoulder,0,0,0,1,0,0,0,1,0,0,[],0.060032506,0,0
+IMG0003767.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0003767.jpg,leg|hip|mixed,0,1,1,0,1,1,2,1,0,0,"[{'label': 'fractured', 'xmin': 134, 'ymin': 224, 'xmax': 152, 'ymax': 293}, {'label': 'fractured', 'xmin': 137, 'ymin': 193, 'xmax': 190, 'ymax': 232}]",0.620754,1,1
+IMG0003351.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003351.jpg,hand,1,0,0,0,0,0,0,0,0,1,[],0.035435665,0,0
+IMG0003234.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0003234.jpg,hand,1,0,0,0,0,1,1,0,1,0,"[{'label': 'fractured', 'xmin': 200, 'ymin': 166, 'xmax': 230, 'ymax': 181}]",0.9975345,1,1
+IMG0001822.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001822.jpg,shoulder,0,0,0,1,0,0,0,1,0,0,[],0.080680706,0,0
+IMG0000626.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000626.jpg,hand,1,0,0,0,0,0,0,0,1,0,[],0.22312425,0,0
+IMG0002808.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0002808.jpg,hand|shoulder|mixed,1,0,0,1,1,0,0,1,0,0,[],0.43117306,0,0
+IMG0000770.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000770.jpg,shoulder,0,0,0,1,0,0,0,1,0,0,[],0.08142366,0,0
+IMG0001425.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0001425.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.1903093,0,0
+IMG0001934.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0001934.jpg,hand,1,0,0,0,0,1,1,0,1,0,"[{'label': 'fractured', 'xmin': 173, 'ymin': 166, 'xmax': 202, 'ymax': 198}]",0.30600786,0,1
+IMG0004208.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0004208.jpg,leg,0,1,0,0,0,1,1,0,1,0,"[{'label': 'fractured', 'xmin': 176, 'ymin': 210, 'xmax': 210, 'ymax': 246}]",0.99574125,1,1
+IMG0000468.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0000468.jpg,leg,0,1,0,0,0,1,2,0,1,0,"[{'label': 'fractured', 'xmin': 236, 'ymin': 80, 'xmax': 262, 'ymax': 129}, {'label': 'fractured', 'xmin': 267, 'ymin': 77, 'xmax': 281, 'ymax': 122}]",0.6955723,1,1
+IMG0003881.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0003881.jpg,hand,1,0,0,0,0,0,0,0,0,1,[],0.024421101,0,0
+IMG0000881.jpg,fracatlas\extracted\FracAtlas\images\Non_fractured\IMG0000881.jpg,leg,0,1,0,0,0,0,0,1,0,0,[],0.051669177,0,0
+IMG0003294.jpg,fracatlas\extracted\FracAtlas\images\Fractured\IMG0003294.jpg,hand,1,0,0,0,0,1,1,0,1,0,"[{'label': 'fractured', 'xmin': 180, 'ymin': 173, 'xmax': 216, 'ymax': 204}]",0.24316649,0,1

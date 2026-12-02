@@ -1,0 +1,300 @@
+.hospitals-page {
+  min-height: 100vh;
+  background: #f7f9fc;
+}
+
+.hospital-header {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.hospital-header-icon {
+  width: 58px;
+  height: 58px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+  border: 1px solid #e4e9f0;
+  font-size: 24px;
+}
+
+.hospital-header h1 {
+  margin: 0;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.hospital-header p {
+  margin: 5px 0 0;
+  color: #687386;
+}
+
+.hospital-search-card {
+  border: 1px solid #e5e9f0;
+  border-radius: 16px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.04);
+}
+
+.search-title {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  margin-bottom: 24px;
+}
+
+.search-title > svg {
+  margin-top: 4px;
+  font-size: 22px;
+}
+
+.search-title h5 {
+  margin: 0;
+  font-weight: 700;
+}
+
+.search-title p {
+  margin: 4px 0 0;
+  color: #727c8e;
+}
+
+.hospital-search-card textarea {
+  resize: vertical;
+  border-radius: 10px;
+  border: 1px solid #dce2ea;
+  padding: 12px;
+}
+
+.hospital-search-card textarea:focus {
+  box-shadow: none;
+}
+
+.hospital-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.find-hospital-btn {
+  border: none;
+  border-radius: 9px;
+  padding: 11px 20px;
+  font-weight: 600;
+}
+
+.location-info {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 13px;
+  background: #ffffff;
+  border: 1px solid #e3e7ed;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+.recommendation-card {
+  border: 1px solid #e4e8ef;
+  border-radius: 16px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.035);
+}
+
+.recommendation-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.recommendation-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f0f4f8;
+  font-size: 19px;
+}
+
+.recommendation-header small {
+  color: #7b8494;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+}
+
+.recommendation-header h4 {
+  margin: 2px 0 0;
+  font-weight: 700;
+}
+
+.recommendation-item {
+  padding: 14px;
+  border-radius: 10px;
+  background: #f8fafc;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.recommendation-item span {
+  color: #687386;
+}
+
+.recommendation-item strong {
+  font-weight: 700;
+}
+
+.recommendation-reason {
+  display: flex;
+  gap: 8px;
+  padding-top: 10px;
+  border-top: 1px solid #edf0f4;
+  color: #596476;
+}
+
+.results-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.results-heading h3 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.results-heading p {
+  margin: 4px 0 0;
+  color: #7b8494;
+}
+
+.results-heading > svg {
+  font-size: 25px;
+}
+
+.hospital-card {
+  border: 1px solid #e3e7ed;
+  border-radius: 15px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.035);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.hospital-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 9px 25px rgba(0, 0, 0, 0.07);
+}
+
+.hospital-card-top {
+  display: flex;
+  gap: 14px;
+}
+
+.hospital-icon {
+  width: 46px;
+  height: 46px;
+  min-width: 46px;
+  border-radius: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f3f6f9;
+  font-size: 18px;
+}
+
+.hospital-main {
+  min-width: 0;
+}
+
+.hospital-main h4 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.hospital-address {
+  display: flex;
+  gap: 6px;
+  margin-top: 7px;
+  color: #727c8e;
+  font-size: 14px;
+}
+
+.hospital-address svg {
+  margin-top: 3px;
+  min-width: 12px;
+}
+
+.hospital-meta {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid #edf0f4;
+}
+
+.hospital-meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: #657083;
+  font-size: 14px;
+}
+
+.hospital-buttons {
+  display: flex;
+  gap: 9px;
+  margin-top: 18px;
+}
+
+.hospital-buttons .btn {
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+@media (max-width: 576px) {
+  .hospital-header h1 {
+    font-size: 24px;
+  }
+
+  .hospital-actions {
+    flex-direction: column;
+  }
+
+  .hospital-actions .btn {
+    width: 100%;
+  }
+
+  .hospital-buttons {
+    flex-direction: column;
+  }
+
+  .hospital-buttons .btn {
+    width: 100%;
+  }
+
+  .recommendation-reason {
+    flex-direction: column;
+  }
+}
+
+/* Custom Leaflet SVG Markers */
+.custom-hospital-marker,
+.custom-hospital-marker-selected {
+  background: transparent !important;
+  border: none !important;
+}
+
+.custom-hospital-marker:hover div {
+  transform: scale(1.18);
+  box-shadow: 0 5px 16px rgba(220, 38, 38, 0.55);
+}

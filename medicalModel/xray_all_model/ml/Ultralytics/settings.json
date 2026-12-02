@@ -1,0 +1,19 @@
+{
+  "settings_version": "0.0.8",
+  "datasets_dir": "G:\\capstoreproject\\medicalModel\\xray_all_model\\ml\\datasets",
+  "weights_dir": "weights",
+  "runs_dir": "runs",
+  "uuid": "105dae1e209e51b73f70ad4a9c33335f46082bab635ea85ec02f26ce7920e008",
+  "sync": true,
+  "api_key": "",
+  "openai_api_key": "",
+  "clearml": true,
+  "comet": true,
+  "dvc": true,
+  "mlflow": true,
+  "raytune": true,
+  "tensorboard": false,
+  "wandb": false,
+  "vscode_msg": true,
+  "openvino_msg": true
+}

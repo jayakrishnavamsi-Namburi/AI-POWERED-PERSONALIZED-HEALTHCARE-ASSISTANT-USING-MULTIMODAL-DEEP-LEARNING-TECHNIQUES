@@ -1,0 +1,13 @@
+Specification,ResNet-18 (Body Part),ResNet-50 (Fracture Classification),Current Available Machine Specs,Status / Source Evidence
+CPU,13th Gen Intel Core i5-1335U,13th Gen Intel Core i5-1335U,13th Gen Intel Core i5-1335U (10 Cores: 2P+8E),Verified (Ultralytics log & platform detection)
+Logical Processors,12,12,12 threads,Verified (os.cpu_count = 12)
+GPU,None (CPU execution),None (CPU execution),None (No CUDA device detected),Verified (torch.cuda.is_available() is False)
+GPU memory,N/A,N/A,N/A,Verified (No GPU memory allocated)
+RAM,15.72 GB (~16 GB),15.72 GB (~16 GB),15.72 GB Total (~16 GB),Verified (GlobalMemoryStatusEx detection)
+Training device,CPU,CPU,CPU,Verified (Code: torch.device('cpu'), Summary: 'device': 'cpu')
+Python version,3.10.11,3.10.11,3.10.11,Verified (sys.version)
+PyTorch version,2.13.0+cpu,2.13.0+cpu,2.13.0+cpu,Verified (torch.__version__)
+Torchvision version,0.18.0+cpu,0.18.0+cpu,0.18.0+cpu,Verified (torchvision.__version__)
+CUDA version,N/A (CPU build),N/A (CPU build),N/A (CPU build),Verified (torch.version.cuda is None)
+DataLoader Workers,0 (num_workers=0),0 (num_workers=0),0,Verified (training script code)
+Training duration,~12 minutes,~45 minutes (19 epochs),N/A,Verified (training logs & timestamps)

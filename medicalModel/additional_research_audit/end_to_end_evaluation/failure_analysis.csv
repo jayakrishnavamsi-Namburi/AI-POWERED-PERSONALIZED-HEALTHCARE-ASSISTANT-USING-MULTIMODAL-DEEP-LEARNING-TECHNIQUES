@@ -1,0 +1,98 @@
+image_id,failure_reasons,stage1_failed,stage2_failed,stage3_failed,cascading_error_from_stage2
+IMG0000092.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Knee' | Stage 2 Miss: False Negative (prob=0.0508) | Stage 3 Skipped due to Stage 2 False Negative (Cascading Error),True,True,True,True
+IMG0000443.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Lower Leg' | Stage 3 Miss: TP boxes = 0 / 1,True,False,True,False
+IMG0000454.jpg,Stage 3 Miss: TP boxes = 0 / 1,False,False,True,False
+IMG0000466.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Thigh',True,False,False,False
+IMG0000468.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Ankle',True,False,False,False
+IMG0000751.jpg,Stage 2 Miss: False Negative (prob=0.3953) | Stage 3 Skipped due to Stage 2 False Negative (Cascading Error),False,True,True,True
+IMG0000762.jpg,Stage 2 Miss: False Negative (prob=0.245) | Stage 3 Skipped due to Stage 2 False Negative (Cascading Error),False,True,True,True
+IMG0001151.jpg,Stage 2 Miss: False Negative (prob=0.1476) | Stage 3 Skipped due to Stage 2 False Negative (Cascading Error),False,True,True,True
+IMG0001198.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Elbow' | Stage 3 Miss: TP boxes = 0 / 1,True,False,True,False
+IMG0001200.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Others' | Stage 2 Miss: False Negative (prob=0.3895) | Stage 3 Skipped due to Stage 2 False Negative (Cascading Error),True,True,True,True
+IMG0001364.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Elbow' | Stage 2 Miss: False Negative (prob=0.2276) | Stage 3 Skipped due to Stage 2 False Negative (Cascading Error),True,True,True,True
+IMG0001392.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Elbow' | Stage 2 Miss: False Negative (prob=0.3213) | Stage 3 Skipped due to Stage 2 False Negative (Cascading Error),True,True,True,True
+IMG0001441.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Others',True,False,False,False
+IMG0001571.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Others' | Stage 3 Miss: TP boxes = 0 / 1,True,False,True,False
+IMG0001639.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Elbow',True,False,False,False
+IMG0001640.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Elbow' | Stage 3 Miss: TP boxes = 0 / 1,True,False,True,False
+IMG0001780.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Elbow' | Stage 3 Miss: TP boxes = 0 / 2,True,False,True,False
+IMG0001964.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Shoulder' | Stage 2 Miss: False Negative (prob=0.4687) | Stage 3 Skipped due to Stage 2 False Negative (Cascading Error),True,True,True,True
+IMG0002123.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Elbow' | Stage 3 Miss: TP boxes = 0 / 1,True,False,True,False
+IMG0002180.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Others' | Stage 2 Miss: False Negative (prob=0.4476) | Stage 3 Skipped due to Stage 2 False Negative (Cascading Error),True,True,True,True
+IMG0002303.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Elbow' | Stage 3 Miss: TP boxes = 0 / 1,True,False,True,False
+IMG0002307.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Ankle' | Stage 2 Miss: False Negative (prob=0.4119) | Stage 3 Skipped due to Stage 2 False Negative (Cascading Error),True,True,True,True
+IMG0002311.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Others' | Stage 2 Miss: False Negative (prob=0.1876) | Stage 3 Skipped due to Stage 2 False Negative (Cascading Error),True,True,True,True
+IMG0002319.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Others',True,False,False,False
+IMG0002340.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Pelvis' | Stage 2 Miss: False Negative (prob=0.1717) | Stage 3 Skipped due to Stage 2 False Negative (Cascading Error),True,True,True,True
+IMG0002347.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Ankle' | Stage 2 Miss: False Negative (prob=0.3955) | Stage 3 Skipped due to Stage 2 False Negative (Cascading Error),True,True,True,True
+IMG0002358.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Others' | Stage 3 Miss: TP boxes = 0 / 1,True,False,True,False
+IMG0002360.jpg,Stage 3 Miss: TP boxes = 0 / 1,False,False,True,False
+IMG0002361.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Others',True,False,False,False
+IMG0002367.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Hip' | Stage 3 Miss: TP boxes = 0 / 1,True,False,True,False
+IMG0002368.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Hip' | Stage 3 Miss: TP boxes = 0 / 1,True,False,True,False
+IMG0002369.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Others' | Stage 3 Miss: TP boxes = 0 / 1,True,False,True,False
+IMG0002372.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Others',True,False,False,False
+IMG0002377.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Others',True,False,False,False
+IMG0002378.jpg,Stage 3 Miss: TP boxes = 0 / 2,False,False,True,False
+IMG0002394.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Elbow',True,False,False,False
+IMG0002396.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Ankle' | Stage 3 Miss: TP boxes = 0 / 1,True,False,True,False
+IMG0002413.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Others' | Stage 2 Miss: False Negative (prob=0.4102) | Stage 3 Skipped due to Stage 2 False Negative (Cascading Error),True,True,True,True
+IMG0002414.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Elbow' | Stage 2 Miss: False Negative (prob=0.4212) | Stage 3 Skipped due to Stage 2 False Negative (Cascading Error),True,True,True,True
+IMG0002417.jpg,Stage 3 Miss: TP boxes = 0 / 2,False,False,True,False
+IMG0002418.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Knee' | Stage 3 Miss: TP boxes = 0 / 2,True,False,True,False
+IMG0002420.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Elbow' | Stage 2 Miss: False Negative (prob=0.2653) | Stage 3 Skipped due to Stage 2 False Negative (Cascading Error),True,True,True,True
+IMG0002425.jpg,Stage 3 Miss: TP boxes = 0 / 2,False,False,True,False
+IMG0002428.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Others' | Stage 2 Miss: False Negative (prob=0.1282) | Stage 3 Skipped due to Stage 2 False Negative (Cascading Error),True,True,True,True
+IMG0002440.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Others' | Stage 3 Miss: TP boxes = 0 / 2,True,False,True,False
+IMG0002444.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Ankle' | Stage 3 Miss: TP boxes = 0 / 2,True,False,True,False
+IMG0002466.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Elbow' | Stage 2 Miss: False Negative (prob=0.3702) | Stage 3 Skipped due to Stage 2 False Negative (Cascading Error),True,True,True,True
+IMG0002467.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Cervical Spine' | Stage 3 Miss: TP boxes = 0 / 2,True,False,True,False
+IMG0002476.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Others',True,False,False,False
+IMG0002488.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Others' | Stage 3 Miss: TP boxes = 0 / 1,True,False,True,False
+IMG0002492.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Elbow' | Stage 3 Miss: TP boxes = 0 / 1,True,False,True,False
+IMG0002496.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Elbow',True,False,False,False
+IMG0002507.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Ankle' | Stage 3 Miss: TP boxes = 0 / 1,True,False,True,False
+IMG0002511.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Hip',True,False,False,False
+IMG0002514.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Lower Leg',True,False,False,False
+IMG0002517.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Elbow' | Stage 2 Miss: False Negative (prob=0.1982) | Stage 3 Skipped due to Stage 2 False Negative (Cascading Error),True,True,True,True
+IMG0002523.jpg,Stage 1 Miss: GT 'leg' vs Pred 'Hip' | Stage 3 Miss: TP boxes = 0 / 2,True,False,True,False
+IMG0002533.jpg,Stage 2 Miss: False Negative (prob=0.1283) | Stage 3 Skipped due to Stage 2 False Negative (Cascading Error),False,True,True,True
+IMG0002549.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Pelvis' | Stage 3 Miss: TP boxes = 0 / 1,True,False,True,False
+IMG0002556.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Pelvis' | Stage 3 Miss: TP boxes = 0 / 1,True,False,True,False
+IMG0002575.jpg,Stage 3 Miss: TP boxes = 0 / 2,False,False,True,False
+IMG0002578.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Others',True,False,False,False
+IMG0002605.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Elbow',True,False,False,False
+IMG0002610.jpg,Stage 3 Miss: TP boxes = 0 / 1,False,False,True,False
+IMG0002615.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Others',True,False,False,False
+IMG0002617.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Ankle' | Stage 2 Miss: False Negative (prob=0.1445) | Stage 3 Skipped due to Stage 2 False Negative (Cascading Error),True,True,True,True
+IMG0002621.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Others' | Stage 2 Miss: False Negative (prob=0.2136) | Stage 3 Skipped due to Stage 2 False Negative (Cascading Error),True,True,True,True
+IMG0002886.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Elbow' | Stage 3 Miss: TP boxes = 0 / 1,True,False,True,False
+IMG0002946.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Elbow' | Stage 3 Miss: TP boxes = 0 / 1,True,False,True,False
+IMG0003164.jpg,Stage 2 Miss: False Negative (prob=0.3278) | Stage 3 Skipped due to Stage 2 False Negative (Cascading Error),False,True,True,True
+IMG0003172.jpg,Stage 3 Miss: TP boxes = 0 / 1,False,False,True,False
+IMG0003183.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Knee' | Stage 3 Miss: TP boxes = 0 / 1,True,False,True,False
+IMG0003255.jpg,Stage 3 Miss: TP boxes = 0 / 1,False,False,True,False
+IMG0003279.jpg,Stage 2 Miss: False Negative (prob=0.2624) | Stage 3 Skipped due to Stage 2 False Negative (Cascading Error),False,True,True,True
+IMG0003297.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Knee' | Stage 2 Miss: False Negative (prob=0.3096) | Stage 3 Skipped due to Stage 2 False Negative (Cascading Error),True,True,True,True
+IMG0003311.jpg,Stage 2 Miss: False Negative (prob=0.4377) | Stage 3 Skipped due to Stage 2 False Negative (Cascading Error),False,True,True,True
+IMG0003381.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Elbow',True,False,False,False
+IMG0003398.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Elbow',True,False,False,False
+IMG0003459.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Ankle' | Stage 3 Miss: TP boxes = 0 / 1,True,False,True,False
+IMG0003466.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Lower Leg',True,False,False,False
+IMG0003569.jpg,Stage 3 Miss: TP boxes = 0 / 1,False,False,True,False
+IMG0003625.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Elbow' | Stage 2 Miss: False Negative (prob=0.1362) | Stage 3 Skipped due to Stage 2 False Negative (Cascading Error),True,True,True,True
+IMG0003712.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Elbow',True,False,False,False
+IMG0003786.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Others',True,False,False,False
+IMG0003844.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Ankle' | Stage 3 Miss: TP boxes = 0 / 1,True,False,True,False
+IMG0003924.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Others' | Stage 3 Miss: TP boxes = 0 / 1,True,False,True,False
+IMG0004007.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Elbow',True,False,False,False
+IMG0004044.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Others' | Stage 3 Miss: TP boxes = 0 / 1,True,False,True,False
+IMG0004071.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Lower Leg',True,False,False,False
+IMG0004117.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Elbow',True,False,False,False
+IMG0004187.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Elbow',True,False,False,False
+IMG0004262.jpg,Stage 2 Miss: False Negative (prob=0.4087) | Stage 3 Skipped due to Stage 2 False Negative (Cascading Error),False,True,True,True
+IMG0004266.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Lower Leg' | Stage 3 Miss: TP boxes = 0 / 1,True,False,True,False
+IMG0004333.jpg,Stage 3 Miss: TP boxes = 0 / 1,False,False,True,False
+IMG0004337.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Chest' | Stage 2 Miss: False Negative (prob=0.2365) | Stage 3 Skipped due to Stage 2 False Negative (Cascading Error),True,True,True,True
+IMG0004349.jpg,Stage 1 Miss: GT 'hand|shoulder|mixed' vs Pred 'Others' | Stage 2 Miss: False Negative (prob=0.0369) | Stage 3 Skipped due to Stage 2 False Negative (Cascading Error),True,True,True,True
+IMG0004369.jpg,Stage 1 Miss: GT 'hand' vs Pred 'Others' | Stage 3 Miss: TP boxes = 0 / 1,True,False,True,False

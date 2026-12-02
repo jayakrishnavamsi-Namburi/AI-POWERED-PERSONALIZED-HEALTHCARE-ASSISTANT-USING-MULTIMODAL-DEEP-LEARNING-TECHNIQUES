@@ -1,0 +1,23 @@
+Hyperparameter,ResNet-18 (Body Part),ResNet-50 (FracAtlas Fracture),YOLO11s (Fracture Localization)
+Model Architecture,ResNet-18 (torchvision.models.resnet18),ResNet-50 (torchvision.models.resnet50),YOLO11s (ultralytics.models.yolo.detect)
+Pretrained Weights,ResNet18_Weights.DEFAULT (ImageNet-1K),ResNet50_Weights.DEFAULT (ImageNet-1K),yolo11s.pt (COCO Pretrained)
+Dataset Name,UNIFESP X-ray Dataset,FracAtlas Dataset,FracAtlas YOLO (Fractured BBox Subset)
+Input Image Size,"224 x 224","320 x 320","1024 x 1024"
+Number of Epochs,"10 total (Stage 1: 5 head, Stage 2: 5 fine-tune)","25 max (Stage 1: 5 head, Stage 2: 20 fine-tune; Early stopped at best Epoch 13, 19 total)",10 epochs
+Batch Size,8,16,2
+Optimizer,Adam (torch.optim.Adam),Adam (torch.optim.Adam),auto (SGD / AdamW via Ultralytics)
+Learning Rate,"Stage 1: 1e-3 (0.001), Stage 2: 1e-5 (0.00001)","Stage 1: 1e-3 (0.001), Stage 2: 1e-5 (0.00001)","lr0 = 0.01, lrf = 0.01 (final LR = 0.0001)"
+Momentum,Default (0.9 in PyTorch Adam betas),Default (0.9 in PyTorch Adam betas),0.937 (warmup_momentum = 0.8)
+Weight Decay,0.0 (default Adam),1e-4 (0.0001),0.0005
+Warmup Epochs,N/A,N/A,3.0 epochs
+Patience (Early Stopping),None (trained full 10 epochs),6 epochs (stopped at epoch 19; best epoch 13),10 epochs
+Workers,0,0,0
+Learning Rate Scheduler,None (fixed LR per stage),Plateau / Validation F1 monitoring,Linear / Cosine LR decay
+Loss Function,"nn.BCEWithLogitsLoss(pos_weight=pos_weights) (Multi-label BCE)","nn.BCEWithLogitsLoss() with pos_weight=negative/positive","YOLO detection loss (box_loss, cls_loss, dfl_loss)"
+Data Augmentation,"Grayscale conversion, resize to (224, 224), 3-channel repetition, ToTensor","RandomHorizontalFlip, RandomRotation(15), ColorJitter, Affine, Resize(320, 320), Normalize(ImageNet mean/std)","mosaic=0.3, close_mosaic=10, fliplr=0.5, hsv_h=0.015, hsv_s=0.7, hsv_v=0.4, translate=0.1, scale=0.5"
+Random Seed,42,42,42
+Train / Val / Test Split,"Train: 1,217 (70%), Val: 262 (15%), Test: 259 (15%)","Train: 2,857 (70%), Val: 611 (15%), Test: 615 (15%)","Train: 501 (70%), Val: 107 (15%), Test: 109 (15%)"
+Hardware,CPU (Intel Core i5-1335U) / CUDA compatible,CPU (Intel Core i5-1335U) / CUDA compatible,CPU (Intel Core i5-1335U) / CUDA compatible
+Training Duration,~12 minutes (historical log),~45 minutes (historical run to epoch 19),"12,669.7 seconds (~3.52 hours)"
+Primary Saved Checkpoint,models/body_part_resnet18.pth,models/fracture_fracatlas_resnet50_v3_best.pth,runs/fracatlas_localization/yolo11s_1024_test/weights/best.pt
+Secondary Checkpoint(s),None,models/fracture_fracatlas_resnet50_v3.pth (epoch 19),runs/fracatlas_localization/yolo11n_fracatlas/weights/best.pt (YOLO11n baseline)

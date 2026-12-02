@@ -1,0 +1,30 @@
+RESNET-50 FRACTURE CLASSIFICATION EVALUATION
+============================================================
+
+Total Test Images: 506
+
+METRICS
+------------------------------------------------------------
+Accuracy  : 0.9881 (98.81%)
+Precision : 0.9915 (99.15%)
+Recall    : 0.9832 (98.32%)
+F1-Score  : 0.9873 (98.73%)
+Error Rate: 0.0119 (1.19%)
+
+CONFUSION MATRIX
+------------------------------------------------------------
+True Positive : 234
+True Negative : 266
+False Positive: 2
+False Negative: 4
+
+CLASSIFICATION REPORT
+------------------------------------------------------------
+               precision    recall  f1-score   support
+
+NOT FRACTURED       0.99      0.99      0.99       268
+    FRACTURED       0.99      0.98      0.99       238
+
+     accuracy                           0.99       506
+    macro avg       0.99      0.99      0.99       506
+ weighted avg       0.99      0.99      0.99       506

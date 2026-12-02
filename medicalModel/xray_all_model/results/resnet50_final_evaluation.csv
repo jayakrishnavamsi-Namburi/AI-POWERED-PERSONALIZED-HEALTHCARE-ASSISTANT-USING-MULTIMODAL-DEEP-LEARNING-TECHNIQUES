@@ -1,0 +1,16 @@
+metric,value,denominator
+Accuracy (Th=0.50),0.8218954248366013,612 total images
+Precision (Th=0.50),0.49624060150375937,133 predicted positive
+Recall / Sensitivity (Th=0.50),0.6111111111111112,108 true fractured
+Specificity (Th=0.50),0.8670634920634921,504 true normal
+F1-Score (Th=0.50),0.5477178423236515,612 total images
+ROC-AUC,0.8154210758377426,612 total images
+PR-AUC,0.5736980025967944,612 total images
+True Positives (TP),66.0,108 true fractured
+True Negatives (TN),437.0,504 true normal
+False Positives (FP),67.0,504 true normal
+False Negatives (FN),42.0,108 true fractured
+Accuracy (Th=0.60),0.8496732026143791,612 total images
+Precision (Th=0.60),0.6142857142857143,70 predicted positive
+Recall (Th=0.60),0.39814814814814814,108 true fractured
+F1-Score (Th=0.60),0.48314606741573035,612 total images

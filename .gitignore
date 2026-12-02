@@ -1,0 +1,79 @@
+# =====================================
+# NODE.JS DEPENDENCIES & BUILDS
+# =====================================
+**/node_modules/
+**/dist/
+**/build/
+**/.vite/
+**/coverage/
+**/npm-debug.log*
+
+# =====================================
+# PYTHON ENVIRONMENTS & CACHE
+# =====================================
+**/.venv/
+**/venv/
+**/xray_env/
+**/xray_all_env/
+**/mri_env/
+**/site-packages/
+**/__pycache__/
+**/.pytest_cache/
+**/*.pyc
+
+# =====================================
+# DATASETS, ARCHIVES & UNUSED PACKAGES
+# =====================================
+medicalModel/xray_all_model/dataset/
+medicalModel/xray_all_model/external_test/
+medicalModel/xray_all_model/fracatlas/
+medicalModel/xray_all_model/fracatlas_unified/
+medicalModel/xray_all_model/fracatlas_yolo/
+medicalModel/xray_all_model/fracatlas_yolo_unified/
+medicalModel/xray_all_model/fracture_dataset/
+medicalModel/xray_all_model/results/api_predictions/
+medicalModel/xray_all_model/yolo_config/
+
+MRI/dataset/
+MRI/archive (3)/
+MRI/archive (3).zip
+MediScan_AI_Package/
+**/*.zip
+
+# =====================================
+# UNUSED / >100MB MODEL CHECKPOINTS
+# (Active inference models kept: body_part_resnet18.pth,
+#  fracture_fracatlas_resnet18.pth, yolo11n_fracatlas/weights/best.pt,
+#  MRI/models/best_mri_efficientnet.keras)
+# =====================================
+medicalModel/xray_all_model/model.onnx
+medicalModel/xray_all_model/yolo11n.pt
+medicalModel/xray_all_model/yolo11s.pt
+medicalModel/xray_all_model/models/fracture_fracatlas_resnet18_best.pth
+medicalModel/xray_all_model/models/fracture_fracatlas_resnet50_v3.pth
+medicalModel/xray_all_model/models/fracture_fracatlas_resnet50_v3_best.pth
+medicalModel/xray_all_model/models/fracture_resnet18.pth
+medicalModel/xray_all_model/models/fracture_resnet50_leakage_fixed_best.pth
+medicalModel/xray_all_model/runs/fracatlas_localization/yolo11s_*/
+medicalModel/xray_all_model/runs/fracatlas_localization/yolo11n_fracatlas/weights/last.pt
+
+MRI/models/best_mri_cnn.keras
+MRI/models/mri_cnn_final.keras
+MRI/models/mri_efficientnet_final.keras
+
+# =====================================
+# ENVIRONMENT VARIABLES
+# =====================================
+**/.env
+**/.env.*
+!**/.env.example
+
+# =====================================
+# PRIVATE DATA AND GENERATED FILES
+# =====================================
+**/uploads/
+**/patient_data/
+**/logs/
+**/tmp/
+.DS_Store
+Thumbs.db

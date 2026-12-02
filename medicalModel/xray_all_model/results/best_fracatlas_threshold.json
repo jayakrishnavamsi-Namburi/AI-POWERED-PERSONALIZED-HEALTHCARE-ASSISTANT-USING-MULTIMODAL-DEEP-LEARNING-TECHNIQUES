@@ -1,0 +1,14 @@
+{
+    "model": "FracAtlas ResNet18 Model 2-v2",
+    "threshold_selection": "validation_set",
+    "validation_csv": "fracatlas\\prepared\\val.csv",
+    "best_threshold": 0.5500000000000002,
+    "validation_accuracy": 0.8723404255319149,
+    "validation_precision": 0.6355140186915887,
+    "validation_recall": 0.6355140186915887,
+    "validation_f1": 0.6355140186915887,
+    "true_negatives": 465,
+    "false_positives": 39,
+    "false_negatives": 39,
+    "true_positives": 68
+}

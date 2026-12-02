@@ -1,0 +1,33 @@
+{
+    "model": "ResNet-50",
+    "checkpoint": "G:\\capstoreproject\\medicalModel\\xray_all_model\\models\\fracture_resnet50_leakage_fixed_best.pth",
+    "best_epoch": 6,
+    "optimal_threshold": 0.6,
+    "test_threshold_0_50": {
+        "accuracy": 0.8218954248366013,
+        "precision": 0.49624060150375937,
+        "recall": 0.6111111111111112,
+        "specificity": 0.8670634920634921,
+        "f1": 0.5477178423236515,
+        "roc_auc": 0.8154210758377426,
+        "pr_auc": 0.5736980025967944,
+        "tn": 437,
+        "fp": 67,
+        "fn": 42,
+        "tp": 66,
+        "total": 612
+    },
+    "test_threshold_opt": {
+        "threshold": 0.6,
+        "accuracy": 0.8496732026143791,
+        "precision": 0.6142857142857143,
+        "recall": 0.39814814814814814,
+        "specificity": 0.9464285714285714,
+        "f1": 0.48314606741573035,
+        "tn": 477,
+        "fp": 27,
+        "fn": 65,
+        "tp": 43,
+        "total": 612
+    }
+}

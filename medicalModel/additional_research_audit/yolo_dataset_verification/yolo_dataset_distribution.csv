@@ -1,0 +1,5 @@
+Split,Number of Images,Number of Labels,Fracture Instances
+Train,501,501,661
+Val,107,107,131
+Test,109,109,130
+Total,717,717,922

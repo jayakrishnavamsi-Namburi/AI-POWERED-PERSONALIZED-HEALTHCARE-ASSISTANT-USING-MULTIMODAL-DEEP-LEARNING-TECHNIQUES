@@ -1,0 +1,5 @@
+Component,Mean_Latency_ms,Median_Latency_ms,P95_Latency_ms,Throughput_img_per_sec
+Stage 1 (ResNet-18 Body Part),38.55,30.87,69.83,25.94
+Stage 2 (ResNet-50 Fracture),146.01,124.05,230.53,6.85
+Stage 3 (YOLO11s Localization),379.79,333.77,563.15,2.63
+Total End-to-End Pipeline,452.66,469.22,807.41,2.21

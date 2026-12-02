@@ -1,0 +1,3 @@
+image_path,actual,prediction,fracture_probability,confidence
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\IMG0000246.jpg,NOT FRACTURED,FRACTURED,0.649745,0.649745
+fracture_dataset\archive (1)\Bone_Fracture_Binary_Classification\Bone_Fracture_Binary_Classification\test\not fractured\IMG0004178.jpg,NOT FRACTURED,FRACTURED,0.583135,0.583135

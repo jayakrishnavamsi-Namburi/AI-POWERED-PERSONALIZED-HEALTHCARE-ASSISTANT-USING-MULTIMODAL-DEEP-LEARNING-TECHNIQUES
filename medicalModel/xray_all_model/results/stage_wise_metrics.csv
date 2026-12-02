@@ -1,0 +1,11 @@
+stage,metric,value,denominator
+Stage 1: ResNet-18 Body Part,Anatomical Accuracy (Mapped),0.0018587360594795538,538 evaluable images
+Stage 2: ResNet-50 Fracture,Accuracy,0.8218954248366013,612 test images
+Stage 2: ResNet-50 Fracture,Precision,0.49624060150375937,133 predicted positive
+Stage 2: ResNet-50 Fracture,Recall (Sensitivity),0.6111111111111112,108 true fractured
+Stage 2: ResNet-50 Fracture,F1-Score,0.5477178423236515,612 test images
+Stage 2: ResNet-50 Fracture,Specificity,0.8670634920634921,504 true normal
+Stage 3: YOLO11s Localization,Localization Hit Rate @ IoU>=0.50,0.28703703703703703,108 true fractured
+End-to-End Pipeline,Joint Success Rate (Overall),0.7647058823529411,612 test images
+End-to-End Pipeline,Joint Success Rate (Fractured),0.28703703703703703,108 true fractured
+End-to-End Pipeline,Joint Success Rate (Normal),0.8670634920634921,504 true normal

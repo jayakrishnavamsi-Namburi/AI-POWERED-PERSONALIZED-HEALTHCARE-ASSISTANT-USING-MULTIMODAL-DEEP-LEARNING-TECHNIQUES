@@ -1,0 +1,350 @@
+Index,Actual,Predicted,Confidence,Correct
+0,Chest,Chest,98.828995,True
+1,Cervical Spine,Cervical Spine,96.40812,True
+2,Chest,Chest,97.953415,True
+3,Feet,Feet,99.240944,True
+4,Chest,Chest,94.91159,True
+5,Abdomen,Abdomen,99.42511,True
+6,Chest,Chest,85.04854,True
+7,"Pelvis, Thigh",Pelvis,95.00326,True
+8,Chest,Chest,98.00357,True
+9,Thoracic Spine,Thoracic Spine,99.10025,True
+10,Ankle,Ankle,98.97643,True
+11,Chest,Chest,98.11856,True
+12,Chest,Chest,95.34321,True
+13,"Hand, Wrist",Hand,98.832085,True
+14,Others,Feet,98.51572,False
+15,Feet,Feet,99.85875,True
+16,Chest,Chest,96.05357,True
+17,Chest,Chest,98.72864,True
+18,Pelvis,Pelvis,91.5163,True
+19,"Hand, Wrist",Hand,94.02237,True
+20,Chest,Chest,99.00459,True
+21,Feet,Feet,99.41902,True
+22,Others,Others,99.492195,True
+23,Knee,Knee,94.538376,True
+24,Feet,Feet,97.60578,True
+25,Chest,Chest,98.09158,True
+26,Cervical Spine,Cervical Spine,99.52304,True
+27,Chest,Chest,98.43988,True
+28,Abdomen,Abdomen,99.58603,True
+29,Chest,Chest,99.76133,True
+30,"Hand, Wrist",Hand,98.991135,True
+31,Knee,Knee,95.502716,True
+32,Hand,Feet,92.31386,False
+33,Chest,Chest,99.09636,True
+34,Chest,Chest,97.96569,True
+35,Ankle,Ankle,99.534744,True
+36,Chest,Chest,93.822784,True
+37,Knee,Knee,97.83594,True
+38,Knee,Knee,99.60522,True
+39,Lumbar Spine,Lumbar Spine,96.946945,True
+40,Shoulder,Shoulder,93.103294,True
+41,Others,Pelvis,98.06841,False
+42,Knee,Knee,99.496124,True
+43,"Lumbar Spine, Thoracic Spine",Lumbar Spine,99.85234,True
+44,Chest,Chest,99.35596,True
+45,Hand,Hand,99.88426,True
+46,Cervical Spine,Cervical Spine,99.51532,True
+47,Chest,Shoulder,59.902447,False
+48,Abdomen,Abdomen,91.20062,True
+49,Wrist,Wrist,99.5017,True
+50,Others,Thoracic Spine,99.20066,False
+51,Skull,Skull,97.722786,True
+52,Chest,Chest,99.30081,True
+53,Abdomen,Abdomen,94.98549,True
+54,Chest,Chest,99.49622,True
+55,Chest,Chest,99.16711,True
+56,Chest,Chest,89.42361,True
+57,Cervical Spine,Cervical Spine,99.39069,True
+58,"Abdomen, Chest",Abdomen,96.01809,True
+59,Chest,Chest,98.888954,True
+60,Abdomen,Abdomen,96.05282,True
+61,Chest,Chest,99.13648,True
+62,Chest,Chest,98.179985,True
+63,Finger,Finger,95.28979,True
+64,Shoulder,Shoulder,96.4226,True
+65,Chest,Chest,83.319435,True
+66,Others,Others,95.13674,True
+67,Shoulder,Shoulder,96.626495,True
+68,Chest,Chest,93.41401,True
+69,"Lumbar Spine, Thoracic Spine",Lumbar Spine,98.89608,True
+70,Chest,Chest,97.85246,True
+71,Feet,Feet,99.88814,True
+72,Chest,Chest,92.38267,True
+73,Feet,Feet,99.495346,True
+74,Chest,Chest,89.76572,True
+75,Wrist,Wrist,95.2726,True
+76,"Hand, Wrist",Hand,99.128654,True
+77,Chest,Chest,97.40102,True
+78,Chest,Chest,86.87975,True
+79,Ankle,Ankle,77.91274,True
+80,Chest,Chest,96.95046,True
+81,Chest,Chest,97.18873,True
+82,Forearm,Lower Leg,99.20828,False
+83,Chest,Chest,97.35748,True
+84,Cervical Spine,Cervical Spine,99.88203,True
+85,Chest,Chest,95.13617,True
+86,Feet,Others,66.536674,False
+87,Pelvis,Pelvis,94.97935,True
+88,Chest,Chest,91.2757,True
+89,Chest,Chest,74.612175,True
+90,Chest,Chest,97.68324,True
+91,Chest,Chest,98.03969,True
+92,Others,Others,97.653564,True
+93,Chest,Chest,95.906746,True
+94,Chest,Chest,91.0077,True
+95,Ankle,Ankle,97.936066,True
+96,Shoulder,Shoulder,99.739395,True
+97,Chest,Chest,98.84601,True
+98,"Abdomen, Chest",Thoracic Spine,70.44038,False
+99,Chest,Chest,96.626495,True
+100,Chest,Chest,96.18909,True
+101,Chest,Chest,98.6541,True
+102,Chest,Chest,98.8765,True
+103,Chest,Chest,98.53214,True
+104,Shoulder,Shoulder,94.10576,True
+105,Abdomen,Abdomen,97.86815,True
+106,Chest,Chest,99.80483,True
+107,"Hand, Wrist",Wrist,99.82243,True
+108,Hip,Hip,81.91956,True
+109,Chest,Clavicles,36.88715,False
+110,Chest,Chest,94.21605,True
+111,Chest,Chest,94.442924,True
+112,Pelvis,Pelvis,99.34914,True
+113,Thoracic Spine,Lumbar Spine,97.40041,False
+114,Wrist,Wrist,99.73282,True
+115,Pelvis,Pelvis,99.69344,True
+116,Wrist,Elbow,91.632835,False
+117,Knee,Knee,99.282715,True
+118,Elbow,Elbow,81.23483,True
+119,"Hand, Wrist",Hand,98.86059,True
+120,Wrist,Wrist,98.33251,True
+121,Chest,Chest,67.643166,True
+122,Chest,Chest,99.683014,True
+123,Chest,Chest,97.40461,True
+124,Sinus,Sinus,95.5609,True
+125,Chest,Chest,94.45704,True
+126,Chest,Chest,94.639,True
+127,Chest,Chest,96.50082,True
+128,Chest,Chest,96.07574,True
+129,Shoulder,Shoulder,94.27911,True
+130,Others,Others,85.82817,True
+131,Abdomen,Abdomen,99.82892,True
+132,Chest,Chest,99.522026,True
+133,Lower Leg,Lower Leg,97.8811,True
+134,Sinus,Sinus,95.47046,True
+135,Chest,Chest,98.19008,True
+136,Hip,Wrist,37.932583,False
+137,Chest,Chest,95.22754,True
+138,Chest,Chest,98.37643,True
+139,Chest,Chest,99.5944,True
+140,Others,Others,80.28933,True
+141,Knee,Knee,99.66942,True
+142,Chest,Chest,92.28028,True
+143,Knee,Knee,98.33572,True
+144,Others,Cervical Spine,99.97134,False
+145,Abdomen,Others,87.15841,False
+146,Knee,Clavicles,71.83159,False
+147,Others,Feet,89.65589,False
+148,Chest,Chest,67.84706,True
+149,Chest,Chest,91.31202,True
+150,"Lumbar Spine, Thoracic Spine",Lumbar Spine,98.11517,True
+151,Chest,Chest,99.4647,True
+152,Chest,Chest,99.75733,True
+153,Chest,Clavicles,63.392853,False
+154,Feet,Feet,99.87537,True
+155,Sinus,Sinus,97.35274,True
+156,Cervical Spine,Cervical Spine,99.223434,True
+157,"Ankle, Knee, Lower Leg",Lower Leg,88.95517,True
+158,Cervical Spine,Cervical Spine,97.16202,True
+159,Chest,Chest,97.81018,True
+160,Chest,Chest,97.85635,True
+161,Feet,Feet,99.36976,True
+162,"Knee, Lower Leg",Knee,97.49599,True
+163,Elbow,Knee,92.90042,False
+164,Others,Others,98.911285,True
+165,Others,Abdomen,98.5698,False
+166,Cervical Spine,Cervical Spine,99.339806,True
+167,Chest,Chest,99.244225,True
+168,Chest,Chest,99.480804,True
+169,Chest,Shoulder,73.46948,False
+170,Feet,Feet,99.725815,True
+171,Chest,Chest,99.51364,True
+172,Chest,Chest,98.54986,True
+173,Chest,Chest,83.88539,True
+174,Abdomen,Abdomen,97.78777,True
+175,"Ankle, Knee, Lower Leg",Knee,99.303345,True
+176,Wrist,Wrist,93.70532,True
+177,Chest,Chest,99.92064,True
+178,Chest,Chest,83.4504,True
+179,"Lumbar Spine, Thoracic Spine",Lumbar Spine,99.87462,True
+180,Chest,Chest,97.88675,True
+181,Skull,Skull,99.63566,True
+182,Chest,Chest,96.161575,True
+183,Chest,Chest,97.75875,True
+184,Others,Others,98.42566,True
+185,Chest,Chest,96.584114,True
+186,Cervical Spine,Cervical Spine,99.298874,True
+187,Chest,Chest,98.02459,True
+188,Others,Others,99.783585,True
+189,Chest,Chest,91.96271,True
+190,Chest,Chest,98.96058,True
+191,Chest,Chest,70.20087,True
+192,Chest,Chest,93.39612,True
+193,Chest,Chest,97.53213,True
+194,Shoulder,Shoulder,98.191055,True
+195,Pelvis,Pelvis,98.637146,True
+196,Wrist,Wrist,99.301025,True
+197,Chest,Chest,96.80563,True
+198,Pelvis,Pelvis,99.54609,True
+199,Chest,Chest,95.37499,True
+200,Knee,Knee,88.90963,True
+201,Chest,Chest,96.392006,True
+202,Abdomen,Abdomen,99.34007,True
+203,"Hand, Wrist",Wrist,99.385765,True
+204,"Lumbar Spine, Thoracic Spine",Lumbar Spine,99.804016,True
+205,Wrist,Wrist,99.054,True
+206,Elbow,Elbow,90.22024,True
+207,Chest,Chest,98.764275,True
+208,Chest,Chest,96.70625,True
+209,Pelvis,Pelvis,96.50834,True
+210,Chest,Chest,96.74288,True
+211,Chest,Chest,95.55524,True
+212,Chest,Chest,97.75595,True
+213,Chest,Chest,98.22809,True
+214,"Lumbar Spine, Thoracic Spine",Thoracic Spine,98.84073,True
+215,"Hand, Wrist",Wrist,99.735405,True
+216,Chest,Chest,89.00472,True
+217,Ankle,Ankle,99.7753,True
+218,Chest,Chest,81.02132,True
+219,Chest,Chest,99.82047,True
+220,Lower Leg,Lower Leg,99.88298,True
+221,Chest,Chest,99.18015,True
+222,Chest,Chest,92.38073,True
+223,Chest,Chest,96.69744,True
+224,Others,Others,99.5191,True
+225,Chest,Chest,93.6695,True
+226,"Abdomen, Chest",Thoracic Spine,70.72799,False
+227,Chest,Chest,98.027336,True
+228,Others,Others,98.749405,True
+229,Others,Others,99.493935,True
+230,Chest,Chest,65.99006,True
+231,Feet,Feet,99.67718,True
+232,Abdomen,Abdomen,90.46596,True
+233,Chest,Chest,90.24171,True
+234,Chest,Chest,97.03362,True
+235,Chest,Chest,98.35171,True
+236,Hand,Hand,94.89946,True
+237,Lumbar Spine,Lumbar Spine,99.37087,True
+238,Chest,Chest,97.132645,True
+239,Chest,Chest,94.988174,True
+240,Wrist,Wrist,94.810165,True
+241,Chest,Chest,96.20807,True
+242,Lumbar Spine,Lumbar Spine,99.43081,True
+243,Chest,Chest,94.11201,True
+244,Chest,Chest,96.364365,True
+245,Chest,Chest,97.39663,True
+246,Hand,Hand,99.15642,True
+247,"Lumbar Spine, Thoracic Spine",Abdomen,89.20769,False
+248,Chest,Chest,82.16916,True
+249,Abdomen,Abdomen,92.865105,True
+250,Others,Thoracic Spine,99.13742,False
+251,Lumbar Spine,Lumbar Spine,90.00748,True
+252,Feet,Feet,99.85288,True
+253,Chest,Chest,73.40956,True
+254,Chest,Chest,97.22062,True
+255,Skull,Skull,98.302185,True
+256,Feet,Feet,98.93969,True
+257,"Hip, Thigh",Thigh,99.26877,True
+258,Chest,Chest,98.011215,True
+259,Chest,Chest,80.23414,True
+260,Wrist,Ankle,98.76254,False
+261,Others,Others,88.851074,True
+262,Feet,Feet,97.90602,True
+263,Hip,Pelvis,97.38932,False
+264,Hip,Hip,96.111916,True
+265,Chest,Chest,99.31698,True
+266,Hip,Hip,95.16565,True
+267,Knee,Knee,99.63993,True
+268,Chest,Chest,59.35763,True
+269,Finger,Finger,96.6048,True
+270,Wrist,Wrist,99.21487,True
+271,Knee,Knee,82.36582,True
+272,Cervical Spine,Cervical Spine,85.32501,True
+273,Chest,Chest,98.587326,True
+274,Chest,Chest,98.710754,True
+275,Knee,Knee,99.39674,True
+276,Chest,Chest,98.14217,True
+277,Lumbar Spine,Lumbar Spine,99.93271,True
+278,Chest,Chest,99.843994,True
+279,Feet,Feet,95.85891,True
+280,Chest,Chest,98.79226,True
+281,Chest,Chest,99.50724,True
+282,Chest,Chest,98.9379,True
+283,Chest,Chest,87.54413,True
+284,Chest,Chest,97.981636,True
+285,Feet,Feet,99.87822,True
+286,Chest,Chest,91.27349,True
+287,Pelvis,Pelvis,96.15973,True
+288,Chest,Chest,98.78491,True
+289,Pelvis,Pelvis,98.49743,True
+290,Pelvis,Pelvis,97.71013,True
+291,Ankle,Ankle,99.55579,True
+292,Chest,Chest,97.10355,True
+293,Chest,Chest,96.04161,True
+294,Abdomen,Abdomen,98.97986,True
+295,Chest,Chest,93.625885,True
+296,Cervical Spine,Cervical Spine,98.597275,True
+297,Others,Others,89.008644,True
+298,Chest,Chest,97.84049,True
+299,Chest,Chest,98.243744,True
+300,Chest,Chest,94.881485,True
+301,Hand,Hand,99.57663,True
+302,Chest,Chest,95.47897,True
+303,Wrist,Wrist,81.55626,True
+304,Cervical Spine,Cervical Spine,99.3665,True
+305,Chest,Chest,97.60128,True
+306,"Lumbar Spine, Thoracic Spine",Lumbar Spine,99.78264,True
+307,Cervical Spine,Lumbar Spine,96.732025,False
+308,Others,Others,98.34136,True
+309,"Hand, Wrist",Hand,99.29963,True
+310,Cervical Spine,Cervical Spine,99.3993,True
+311,Thoracic Spine,Thoracic Spine,99.954895,True
+312,Chest,Chest,74.73182,True
+313,Pelvis,Pelvis,95.652725,True
+314,Chest,Chest,98.93612,True
+315,Cervical Spine,Cervical Spine,99.81536,True
+316,Lower Leg,Lower Leg,75.39279,True
+317,Chest,Chest,96.36072,True
+318,Chest,Chest,97.50473,True
+319,Abdomen,Abdomen,97.44428,True
+320,Sinus,Sinus,99.12885,True
+321,Chest,Lumbar Spine,61.525066,False
+322,Chest,Chest,96.97333,True
+323,Others,Others,98.94397,True
+324,Sinus,Skull,98.39498,False
+325,Feet,Feet,97.451256,True
+326,Chest,Chest,91.58925,True
+327,Feet,Feet,96.02561,True
+328,Chest,Chest,82.49902,True
+329,Hand,Wrist,97.53294,False
+330,Chest,Chest,99.02135,True
+331,Chest,Chest,99.232376,True
+332,Chest,Chest,93.793495,True
+333,Ankle,Ankle,98.92175,True
+334,Chest,Chest,99.40439,True
+335,Wrist,Wrist,90.628334,True
+336,Chest,Chest,95.55602,True
+337,Chest,Chest,99.59816,True
+338,Chest,Chest,91.65668,True
+339,"Hand, Wrist",Wrist,98.97733,True
+340,Sinus,Sinus,99.12331,True
+341,Cervical Spine,Cervical Spine,99.71059,True
+342,Knee,Knee,97.77265,True
+343,Wrist,Wrist,90.97453,True
+344,Abdomen,Abdomen,97.650734,True
+345,Abdomen,Abdomen,99.92914,True
+346,Lumbar Spine,Lumbar Spine,93.40491,True
+347,Chest,Chest,90.18612,True
+348,Clavicles,Clavicles,98.73204,True

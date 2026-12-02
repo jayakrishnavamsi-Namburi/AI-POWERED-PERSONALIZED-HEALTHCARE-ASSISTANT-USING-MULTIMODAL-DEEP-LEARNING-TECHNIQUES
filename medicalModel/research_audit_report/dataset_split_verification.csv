@@ -1,0 +1,5 @@
+Model,Dataset,Training,Validation,Testing,Total,Notes
+ResNet-18,UNIFESP X-ray Body Part,1217,262,259,1738,"DICOM format, 22 body part classes. Stratified split (70/15/15). Initial 80/20 split was 1389 train / 349 val."
+ResNet-50,FracAtlas Fracture Classification,2857,611,615,4083,"Full FracAtlas dataset (70/15/15). Test set consists of 506 non-fractured and 109 fractured images."
+ResNet-18 (Legacy Paper Run),Kaggle Bone Fracture Binary Classification,9246,829,506,10581,"Source of the 506 images (268 non-fractured, 238 fractured) mistakenly reported as ResNet-50 test in paper."
+YOLO11s,FracAtlas YOLO (Fractured Subset),501,107,109,717,"Images with fracture annotations. Test split has 109 images containing 130 ground-truth fracture instances."

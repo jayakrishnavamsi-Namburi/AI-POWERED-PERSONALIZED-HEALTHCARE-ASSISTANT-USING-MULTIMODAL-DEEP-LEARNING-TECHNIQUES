@@ -1,0 +1,5 @@
+Stage,Eligible_Images,Successfully_Executed,Correct_Predictions,Incorrect_Predictions,Accuracy_or_Success_Rate
+Stage 1 (ResNet-18 Body Part),109,109,31,78,0.2844
+Stage 2 (ResNet-50 Fracture Class),109,109,79,30,0.7248
+Stage 3 (YOLO11s Localization - Cascaded),109,79,37,72,0.3394
+Complete Pipeline (All 3 Stages Correct),109,109,12,97,0.1101

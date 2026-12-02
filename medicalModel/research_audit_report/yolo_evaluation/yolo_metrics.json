@@ -1,0 +1,16 @@
+{
+    "model": "YOLO11s",
+    "checkpoint": "G:\\capstoreproject\\medicalModel\\xray_all_model\\runs\\fracatlas_localization\\yolo11s_1024_test\\weights\\best.pt",
+    "task": "Fracture Detection (Bounding Box Localization)",
+    "dataset": "FracAtlas YOLO",
+    "data_yaml": "G:\\capstoreproject\\medicalModel\\xray_all_model\\fracatlas_yolo\\data.yaml",
+    "input_image_size": 1024,
+    "total_test_images": 109,
+    "total_ground_truth_instances": 130,
+    "total_predicted_instances_conf025": 53,
+    "precision": 0.3813373410161259,
+    "recall": 0.36153846153846153,
+    "map50": 0.3114702113949762,
+    "map50_95": 0.12070210204667028,
+    "val_run_dir": "G:\\capstoreproject\\medicalModel\\research_audit_report\\yolo_evaluation\\val_run"
+}

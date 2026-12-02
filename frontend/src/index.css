@@ -1,0 +1,485 @@
+/* ============================================================
+   HealthAI - Global Design System
+   Theme: Minimal, Elegant & Professional Healthcare SaaS
+   Color Palette:
+     - Deep Navy Blue: #0A2540 (Primary)
+     - Medical Blue:   #1E6091 (Secondary / #0284C7)
+     - Teal:           #0D9488 (Accent)
+     - White:          #FFFFFF (Main Background)
+     - Light Gray:     #F8FAFC / #F1F5F9 / #E2E8F0 (Secondary / Border)
+============================================================ */
+
+:root {
+  --color-navy: #0A2540;
+  --color-navy-dark: #061626;
+  --color-navy-light: #153A60;
+
+  --color-primary: #0A2540;
+  --color-primary-light: #2563EB;
+  --color-primary-subtle: #EFF6FF;
+  --color-bg: #FFFFFF;
+  --color-text: #0F172A;
+  --color-text-secondary: #475569;
+  --color-danger-subtle: #FEF2F2;
+
+  --color-medical: #1E6091;
+  --color-medical-light: #E0F2FE;
+  --color-medical-hover: #164E74;
+  --color-blue-accent: #0284C7;
+
+  --color-teal: #0D9488;
+  --color-teal-light: #F0FDFA;
+  --color-teal-hover: #0F766E;
+
+  --color-white: #FFFFFF;
+  --color-bg-subtle: #F8FAFC;
+  --color-bg-muted: #F1F5F9;
+
+  --color-border: #E2E8F0;
+  --color-border-hover: #CBD5E1;
+
+  --color-text-main: #0F172A;
+  --color-text-muted: #64748B;
+  --color-text-light: #94A3B8;
+
+  --color-success: #10B981;
+  --color-success-bg: #ECFDF5;
+  --color-warning: #F59E0B;
+  --color-warning-bg: #FFFBEB;
+  --color-danger: #EF4444;
+  --color-danger-bg: #FEF2F2;
+
+  --font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+  --radius-full: 9999px;
+
+  --shadow-xs: 0 1px 2px 0 rgba(10, 37, 64, 0.04);
+  --shadow-sm: 0 2px 4px 0 rgba(10, 37, 64, 0.06);
+  --shadow-md: 0 4px 12px -2px rgba(10, 37, 64, 0.08);
+  --shadow-lg: 0 10px 24px -4px rgba(10, 37, 64, 0.1);
+  --shadow-focus: 0 0 0 3px rgba(30, 96, 145, 0.2);
+
+  --transition-fast: 0.15s ease;
+  --transition-normal: 0.25s ease;
+}
+
+/* ============================================================
+   RESET & BASE STYLES
+============================================================ */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--color-bg-subtle);
+  color: var(--color-text-main);
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+a {
+  color: var(--color-medical);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+a:hover {
+  color: var(--color-medical-hover);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--color-navy);
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.015em;
+}
+
+p {
+  color: var(--color-text-muted);
+}
+
+/* ============================================================
+   LAYOUT HELPERS
+============================================================ */
+
+.page-container {
+  min-height: calc(100vh - 72px);
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content {
+  flex: 1;
+}
+
+.site-container {
+  width: 100%;
+  max-width: 1240px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+/* ============================================================
+   CARDS & CONTAINERS
+============================================================ */
+
+.health-card {
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-xs);
+  transition: all var(--transition-normal);
+  overflow: hidden;
+}
+
+.health-card:hover {
+  border-color: var(--color-border-hover);
+  box-shadow: var(--shadow-md);
+}
+
+.health-card-body {
+  padding: 24px;
+}
+
+.health-card-header {
+  padding: 20px 24px;
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-white);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.health-card-footer {
+  padding: 16px 24px;
+  border-top: 1px solid var(--color-border);
+  background: var(--color-bg-subtle);
+}
+
+/* ============================================================
+   BUTTONS
+============================================================ */
+
+.health-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-family: var(--font-family);
+  font-size: 0.9375rem;
+  font-weight: 500;
+  padding: 10px 20px;
+  border-radius: var(--radius-md);
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.health-btn:focus-visible {
+  outline: none;
+  box-shadow: var(--shadow-focus);
+}
+
+.health-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+.health-btn-primary {
+  background: var(--color-navy);
+  color: var(--color-white) !important;
+  border-color: var(--color-navy);
+}
+
+.health-btn-primary:hover {
+  background: var(--color-navy-dark);
+  border-color: var(--color-navy-dark);
+  transform: translateY(-1px);
+}
+
+.health-btn-medical {
+  background: var(--color-medical);
+  color: var(--color-white) !important;
+  border-color: var(--color-medical);
+}
+
+.health-btn-medical:hover {
+  background: var(--color-medical-hover);
+  border-color: var(--color-medical-hover);
+  transform: translateY(-1px);
+}
+
+.health-btn-teal {
+  background: var(--color-teal);
+  color: var(--color-white) !important;
+  border-color: var(--color-teal);
+}
+
+.health-btn-teal:hover {
+  background: var(--color-teal-hover);
+  border-color: var(--color-teal-hover);
+  transform: translateY(-1px);
+}
+
+.health-btn-outline {
+  background: transparent;
+  color: var(--color-navy) !important;
+  border-color: var(--color-border);
+}
+
+.health-btn-outline:hover {
+  background: var(--color-bg-muted);
+  border-color: var(--color-border-hover);
+}
+
+.health-btn-ghost {
+  background: transparent;
+  color: var(--color-text-muted) !important;
+  border-color: transparent;
+}
+
+.health-btn-ghost:hover {
+  background: var(--color-bg-muted);
+  color: var(--color-navy) !important;
+}
+
+.health-btn-sm {
+  padding: 6px 14px;
+  font-size: 0.875rem;
+  border-radius: var(--radius-sm);
+}
+
+.health-btn-lg {
+  padding: 14px 28px;
+  font-size: 1.0625rem;
+  border-radius: var(--radius-md);
+}
+
+/* ============================================================
+   BADGES & PILLS
+============================================================ */
+
+.health-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.health-badge-primary {
+  background: var(--color-navy-light);
+  color: var(--color-white);
+}
+
+.health-badge-medical {
+  background: var(--color-medical-light);
+  color: var(--color-medical);
+}
+
+.health-badge-teal {
+  background: var(--color-teal-light);
+  color: var(--color-teal);
+}
+
+.health-badge-gray {
+  background: var(--color-bg-muted);
+  color: var(--color-text-muted);
+}
+
+.health-badge-success {
+  background: var(--color-success-bg);
+  color: var(--color-success);
+}
+
+.health-badge-warning {
+  background: var(--color-warning-bg);
+  color: var(--color-warning);
+}
+
+.health-badge-danger {
+  background: var(--color-danger-bg);
+  color: var(--color-danger);
+}
+
+/* ============================================================
+   FORMS & INPUTS
+============================================================ */
+
+.health-form-group {
+  margin-bottom: 20px;
+}
+
+.health-label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--color-navy);
+  margin-bottom: 6px;
+}
+
+.health-input, .health-select, .health-textarea {
+  width: 100%;
+  font-family: var(--font-family);
+  font-size: 0.9375rem;
+  padding: 10px 14px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-white);
+  color: var(--color-text-main);
+  transition: all var(--transition-fast);
+}
+
+.health-input:focus, .health-select:focus, .health-textarea:focus {
+  outline: none;
+  border-color: var(--color-medical);
+  box-shadow: var(--shadow-focus);
+}
+
+.health-input::placeholder, .health-textarea::placeholder {
+  color: var(--color-text-light);
+}
+
+.health-input:disabled, .health-select:disabled, .health-textarea:disabled {
+  background-color: var(--color-bg-muted);
+  cursor: not-allowed;
+}
+
+/* ============================================================
+   ALERTS
+============================================================ */
+
+.health-alert {
+  padding: 14px 18px;
+  border-radius: var(--radius-md);
+  font-size: 0.875rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 20px;
+  border: 1px solid transparent;
+}
+
+.health-alert-info {
+  background: var(--color-medical-light);
+  color: var(--color-medical);
+  border-color: #BAE6FD;
+}
+
+.health-alert-success {
+  background: var(--color-success-bg);
+  color: #065F46;
+  border-color: #A7F3D0;
+}
+
+.health-alert-warning {
+  background: var(--color-warning-bg);
+  color: #92400E;
+  border-color: #FDE68A;
+}
+
+.health-alert-danger {
+  background: var(--color-danger-bg);
+  color: #991B1B;
+  border-color: #FECACA;
+}
+
+/* ============================================================
+   BOOTSTRAP OVERRIDES TO MATCH HEALTHCARE SAAS PALETTE
+============================================================ */
+
+.btn-primary {
+  background-color: var(--color-navy) !important;
+  border-color: var(--color-navy) !important;
+  color: var(--color-white) !important;
+}
+
+.btn-primary:hover, .btn-primary:focus {
+  background-color: var(--color-navy-dark) !important;
+  border-color: var(--color-navy-dark) !important;
+}
+
+.btn-outline-primary {
+  color: var(--color-navy) !important;
+  border-color: var(--color-border) !important;
+  background-color: transparent !important;
+}
+
+.btn-outline-primary:hover {
+  background-color: var(--color-bg-muted) !important;
+  border-color: var(--color-border-hover) !important;
+  color: var(--color-navy) !important;
+}
+
+.text-primary {
+  color: var(--color-medical) !important;
+}
+
+.bg-primary {
+  background-color: var(--color-navy) !important;
+}
+
+.border-primary {
+  border-color: var(--color-medical) !important;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .site-container {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+}
+
+/* Global Markdown Content Styling */
+.markdown-content {
+  color: inherit;
+  font-size: inherit;
+  line-height: inherit;
+}
+
+.markdown-content p {
+  margin: 0 0 8px 0;
+}
+
+.markdown-content p:last-child {
+  margin-bottom: 0;
+}
+
+.markdown-content ul,
+.markdown-content ol {
+  margin: 4px 0 8px 0;
+  padding-left: 20px;
+}
+
+.markdown-content li {
+  margin-bottom: 4px;
+}
+
+.markdown-content strong {
+  font-weight: 700;
+}
+

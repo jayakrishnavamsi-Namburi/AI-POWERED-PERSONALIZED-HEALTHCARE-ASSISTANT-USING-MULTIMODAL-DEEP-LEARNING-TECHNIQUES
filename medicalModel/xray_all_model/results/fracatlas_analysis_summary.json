@@ -1,0 +1,20 @@
+{
+    "model": "FracAtlas ResNet18 Model 2-v2",
+    "model_path": "models\\fracture_fracatlas_resnet18.pth",
+    "test_csv": "fracatlas\\prepared\\test.csv",
+    "device": "cpu",
+    "total_images": 615,
+    "fractured_images": 109,
+    "not_fractured_images": 506,
+    "best_threshold_on_test": 0.6200000000000001,
+    "accuracy": 0.8943089430894309,
+    "precision": 0.7115384615384616,
+    "recall": 0.6788990825688074,
+    "f1": 0.6948356807511737,
+    "roc_auc": 0.8941871849729848,
+    "pr_auc": 0.7563677955715152,
+    "true_negatives": 476,
+    "false_positives": 30,
+    "false_negatives": 35,
+    "true_positives": 74
+}

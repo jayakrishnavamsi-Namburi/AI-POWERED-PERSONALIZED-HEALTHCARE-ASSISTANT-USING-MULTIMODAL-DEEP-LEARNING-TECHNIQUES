@@ -1,0 +1,10 @@
+metric,value,denominator
+mAP@50,0.32893337666865186,108 test images (128 ground truth fractures)
+mAP@50-95,0.1302882812084531,108 test images (128 ground truth fractures)
+Precision (B),0.65,Predicted bounding boxes (conf >= 0.25)
+Recall (B),0.40625,128 ground truth fractures
+Test Images Evaluated,108.0,108 held-out test images
+Ground Truth Fracture Instances,128.0,128 annotated bounding boxes
+Training Images Used,499.0,499 fractured train images
+Training Instances Used,648.0,648 annotated bounding boxes
+Cross-Split Leakage,0.0,0 images overlapping with train/val

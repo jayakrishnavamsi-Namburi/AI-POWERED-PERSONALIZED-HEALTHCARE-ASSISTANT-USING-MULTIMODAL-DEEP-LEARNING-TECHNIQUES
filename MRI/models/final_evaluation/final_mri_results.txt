@@ -1,0 +1,50 @@
+MRI BRAIN TUMOR CLASSIFICATION
+EfficientNetB0
+=================================================================
+
+Test Images: 1600
+
+OVERALL METRICS
+-----------------------------------------------------------------
+Accuracy  : 91.44%
+Precision : 91.65%
+Recall    : 91.44%
+F1-Score  : 91.25%
+
+ROC-AUC
+-----------------------------------------------------------------
+glioma: 0.9606
+meningioma: 0.9835
+notumor: 0.9986
+pituitary: 0.9997
+
+Macro-Average AUC: 0.9856
+
+AVERAGE PRECISION
+-----------------------------------------------------------------
+glioma: 0.9390
+meningioma: 0.9400
+notumor: 0.9952
+pituitary: 0.9991
+
+Macro-Average AP: 0.9683
+
+CLASSIFICATION REPORT
+-----------------------------------------------------------------
+              precision    recall  f1-score   support
+
+      glioma     0.9554    0.8025    0.8723       400
+  meningioma     0.8909    0.8575    0.8739       400
+     notumor     0.9366    0.9975    0.9661       400
+   pituitary     0.8830    1.0000    0.9379       400
+
+    accuracy                         0.9144      1600
+   macro avg     0.9165    0.9144    0.9125      1600
+weighted avg     0.9165    0.9144    0.9125      1600
+
+
+CONFUSION MATRIX
+[[321  42  21  16]
+ [ 14 343   6  37]
+ [  1   0 399   0]
+ [  0   0   0 400]]
